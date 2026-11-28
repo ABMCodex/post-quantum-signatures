@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-15-c04068e715c6-df1e2f35cf1c",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 15,
+      "head": "c04068e715c6f4173175decea17aa2c4089ef1fc",
+      "wallet": "0x90e1644d995B2488d4a2Bf24b88D67e04A3F9D5d",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "7957c63a0d4ee6e88755c153c8b19348236ccf14",
+      "evidenceKind": "research-note",
+      "verification": "not-formal",
+      "title": "A shared chain vector cannot aggregate N messages for free",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-15-c04068e715c6-df1e2f35cf1c.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46179423859",
+      "updatedAt": "2026-11-28T19:07:13.121Z",
+      "commentId": 7244223161,
+      "needsResume": true
+    },
+    {
       "id": "pr-14-0fe451f099e7-41005857ee53",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,

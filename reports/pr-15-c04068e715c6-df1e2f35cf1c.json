@@ -53188,6 +53188,15 @@
           "outcome": "accepted"
         }
       }
+    },
+    "merge": {
+      "intent": {
+        "address": "0xec885d69e74de9509938aaa732d1675161299e58",
+        "sender": "0xd68e86e19fbe219e86018de08b6a45ddcce4d8e8",
+        "method": "confirm_merge",
+        "argsSha256": "c1c0da7df34a8c3aace2d882bef96c5ea2b7e9e32c9583d43b4e34572daf40ea",
+        "independent": false
+      }
     }
   },
   "startedAt": "2026-11-28T19:07:05.532Z",
@@ -53341,7 +53350,7 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0x012e1786ee5cabef57016695dfc8d600ffd91ee7f31260dbdcd10982963505154b7e2061cb519fcc12d4533679cfe950dc65e3987630a18f92ed0b5e53006e071b"
   },
-  "updatedAt": "2026-11-28T19:15:37.155Z",
+  "updatedAt": "2026-11-28T19:15:43.441Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46179423859",
   "record": {
     "adjudication_finished_round": 0,

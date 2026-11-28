@@ -31,7 +31,17 @@
   },
   "commentId": 7245339721,
   "commentCreatedAt": "2026-11-28T20:30:47Z",
-  "transactions": {},
+  "transactions": {
+    "register": {
+      "intent": {
+        "address": "0xec885d69e74de9509938aaa732d1675161299e58",
+        "sender": "0x959fe608811ef31cfe38ebbcfc5b475f6931cd7f",
+        "method": "register",
+        "argsSha256": "ae4010e59d3355a524d90423010ee1225c52b6addf7267571b7ca324b5e34fed",
+        "independent": false
+      }
+    }
+  },
   "startedAt": "2026-11-28T20:34:03.408Z",
   "status": "verifying",
   "walletIntake": {
@@ -382,6 +392,6 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-28T20:36:02.434Z",
+  "updatedAt": "2026-11-28T20:36:09.667Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46186782530"
 }

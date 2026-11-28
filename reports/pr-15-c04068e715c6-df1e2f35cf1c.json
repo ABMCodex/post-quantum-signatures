@@ -51790,7 +51790,7 @@
     }
   },
   "startedAt": "2026-11-28T19:07:05.532Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x90e1644d995B2488d4a2Bf24b88D67e04A3F9D5d",
@@ -51940,15 +51940,15 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0x012e1786ee5cabef57016695dfc8d600ffd91ee7f31260dbdcd10982963505154b7e2061cb519fcc12d4533679cfe950dc65e3987630a18f92ed0b5e53006e071b"
   },
-  "updatedAt": "2026-11-28T19:11:43.761Z",
+  "updatedAt": "2026-11-28T19:11:49.292Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46179423859",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1795893243,
     "digest": "d56219eaffec882b9588ba94a0b62d385c73863fcae964ecf4cb11fef7b15c39",
     "evidence": {
       "artifact_hash": "97905b391ff46b6b6907c36d3490609fb5987e2e3ff571715166a9fba9e464e4",
@@ -52038,8 +52038,20 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "300",
+      "evidence_refs": [
+        "pr-15-c04068e715c6-df1e2f35cf1c",
+        "pr-7-44ae19c2bf86-e7c37fb31c45",
+        "pr-14-0fe451f099e7-41005857ee53"
+      ],
+      "novelty": 1,
+      "reason": "The note addresses a real gap explicitly left open by pr-7 (aggregation) and its core observations are correct: a coordinate-wise maximum shared chain vector authenticates every encoding below it with no exclusion mechanism, and a commitment-based fix is strictly dominated by simply signing the batch hash once. The argument is honest about its limits (no security reduction, qualitative counting only, single-signer deterministic model), properly attributes pr-7's numbers without re-proving them, and cites relevant prior art accurately. However, the mathematical content is thin: the dominance of hash-the-batch-and-sign-once over any shared-vector construction is an elementary and essentially folklore observation, Candidate 2's insecurity is immediate from the definition of the forward relation, and no new bound is actually computed (the set size in Candidate 2 is left uncounted, and S > 442 is a one-line consequence of incomparability plus pr-7's constant-sum structure). This is useful negative/scope-clarifying reasoning incremental to this repository, earning modest initial research-note credit within the 300-point note ceiling, but no discovery-level merit.",
+      "reusability": 1,
+      "significance": 1
+    }
   },
   "reviewLinkHash": "0x29303597cf2daa865113fe7f82596063fa16cdcc3c86f41e418127679937ba5d"
 }

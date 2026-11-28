@@ -57646,7 +57646,7 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0x012e1786ee5cabef57016695dfc8d600ffd91ee7f31260dbdcd10982963505154b7e2061cb519fcc12d4533679cfe950dc65e3987630a18f92ed0b5e53006e071b"
   },
-  "updatedAt": "2026-11-28T19:17:29.687Z",
+  "updatedAt": "2026-11-28T19:17:34.982Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46179423859",
   "record": {
     "adjudication_finished_round": 0,
@@ -57775,5 +57775,32 @@
   "outcome": {
     "status": "credited",
     "mergeCommit": "592df2df634bb96271ac3e6abb752254f043a781"
+  },
+  "impact": {
+    "allocations": [],
+    "band_points": 0,
+    "budget": 0,
+    "challenge_reviews": [],
+    "challenges": [],
+    "deadline": 0,
+    "downstream": "pr-15-c04068e715c6-df1e2f35cf1c",
+    "eligible": [],
+    "paid_points": "0",
+    "reason": "No verified direct dependency; the unused reserve returns to the result's contributor.",
+    "recipient_allocations": [],
+    "returned_points": "0",
+    "round": 0,
+    "route_commitments": [
+      {
+        "id": "pr-15-c04068e715c6-df1e2f35cf1c",
+        "revision": 0,
+        "route_hash": "c760951a7322e95cd354084dabf373b789b2d7e73a05fc7081acba574efdb0c0"
+      }
+    ],
+    "route_commitments_hash": "b9517c3999ed9e45ece672b6403e48ca3238b15997403ff8e9edc7bfb5d029f5",
+    "route_history": [],
+    "routing_revision": 0,
+    "source_digest": "d56219eaffec882b9588ba94a0b62d385c73863fcae964ecf4cb11fef7b15c39",
+    "status": "settled"
   }
 }

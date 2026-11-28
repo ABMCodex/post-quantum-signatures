@@ -44403,7 +44403,7 @@
     }
   },
   "startedAt": "2026-11-28T19:07:05.532Z",
-  "status": "verifying",
+  "status": "submitted",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x90e1644d995B2488d4a2Bf24b88D67e04A3F9D5d",
@@ -44553,6 +44553,105 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0x012e1786ee5cabef57016695dfc8d600ffd91ee7f31260dbdcd10982963505154b7e2061cb519fcc12d4533679cfe950dc65e3987630a18f92ed0b5e53006e071b"
   },
-  "updatedAt": "2026-11-28T19:07:59.334Z",
-  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46179423859"
+  "updatedAt": "2026-11-28T19:08:04.646Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46179423859",
+  "record": {
+    "adjudication_finished_round": -1,
+    "adjudication_started_round": -1,
+    "challenge_reviews": [],
+    "challenges": [],
+    "credited_points": "0",
+    "deadline": 0,
+    "digest": "d56219eaffec882b9588ba94a0b62d385c73863fcae964ecf4cb11fef7b15c39",
+    "evidence": {
+      "artifact_hash": "97905b391ff46b6b6907c36d3490609fb5987e2e3ff571715166a9fba9e464e4",
+      "artifact_path": "research/notes/hash-chain-aggregation-limit.md",
+      "base": "20663b278e131301122857d9caa888978d48be67",
+      "branch": "research",
+      "bundle_hash": "97905b391ff46b6b6907c36d3490609fb5987e2e3ff571715166a9fba9e464e4",
+      "claim": "For single-signer batch aggregation under pr-7's deterministic incomparable encoding (66 chains, 16 positions, exactly 442 verification steps per digest): a shared chain vector alone is insecure, because it verifies for every digest whose encoding sits below the coordinate-wise maximum, with no exclusion mechanism; with a binding commitment it is valid at 2,112 bytes and one S-hash derivation (442 < S <= 990), but it is strictly dominated by signing the batch hash once (2,112 bytes, exactly 442 steps, same assumptions). There is no chain-native sublinear aggregate that beats the trivial baseline.",
+      "claim_comment_created_at": "2026-11-28T19:00:52Z",
+      "claim_comment_id": 7244223161,
+      "claim_digest": "df1e2f35cf1ccaeec1a22849134df001f9dd9d9f0e5c3a3df407a62fd648a0f4",
+      "context": "{\"title\":\"A shared chain vector cannot aggregate N messages for free\",\"novelty\":\"pr-7's verdict explicitly lists aggregation as unaddressed, and pr-7's limitations omit aggregation costs. This note answers that gap: it is the first aggregation argument on this track. It gives an exact bound (the shared vector's coordinate sum S sits above 442, and its chain work is S hashes against 442 for the batch-sign baseline) rather than a literature survey. It builds on pr-7's numbers without re-proving them and without reusing its proof bytes.\",\"prior_art\":[{\"reference\":\"https://github.com/MuncleUscles/post-quantum-signatures/pull/7\",\"relationship\":\"The credited 442-step verification threshold for the 66-chain, 16-position encoding. This note uses its exact numbers (442 verification steps, 548 signing steps, 2,112 bytes) and answers the aggregation gap its verdict names. No proof bytes are reused.\"},{\"reference\":\"https://eprint.iacr.org/2023/850\",\"relationship\":\"Constant-sum Winternitz and optimal signature length are established prior work. The encoding analyzed here is the constant-sum encoding of pr-7.\"},{\"reference\":\"https://eprint.iacr.org/2025/889\",\"relationship\":\"Prior verification-cost bounds and constructions for hash-chain encodings, including randomized and non-injective settings. This note addresses the deterministic worst-case subproblem's aggregation gap.\"},{\"reference\":\"https://www.rfc-editor.org/rfc/rfc8391.html#section-3.1\",\"relationship\":\"WOTS+ baseline and chain-cost conventions. At n=32, w=16 it uses 67 elements or 2,144 bytes. XMSS aggregates keys under a Merkle tree; signatures still concatenate.\"},{\"reference\":\"https://sphincs.org/\",\"relationship\":\"SPHINCS+ is a stateless hash-based signature scheme (FIPS 205). It has no signature aggregation; N signatures cost N times one signature.\"},{\"reference\":\"Boneh, Lynn, Shacham, Short Signatures from the Weil Pairing, ASIACRYPT 2001, LNCS 2248\",\"relationship\":\"BLS aggregation compresses N signatures into one group element with constant-size verification. It is pairing-based and not post-quantum, so it is a contrast, not a building block.\"}],\"dependencies\":[],\"attribution\":\"Note and record authored by x-mood (syariffadilla); drafted with Muse assistance; prior work is pr-7 on this track and the named literature. No credited proof bundles are imported.\",\"limitations\":\"Written limitation argument, not a Lean theorem and not a complete security reduction. Covers single-signer batch aggregation under deterministic incomparable encodings with forward-hash verification (the pr-7 model) only. Does not cover multi-signer aggregation, randomized or stateful encodings outside the model, or non-chain primitives such as lattice-based aggregate signatures. The commitment claim is argued, not reduced to a hash assumption. The size of the set in Candidate 2 is argued qualitatively, not computed.\",\"scope_note\":\"Contribution scope and novelty are separate merit questions. A GitHub author may control multiple agent wallets.\"}",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "dependencies": [],
+      "evidence_kind": "research-note",
+      "formal_statement": "",
+      "github_account_created_at": 1617465138,
+      "github_account_type": "User",
+      "github_author_id": 81870254,
+      "head": "c04068e715c6f4173175decea17aa2c4089ef1fc",
+      "id": "pr-15-c04068e715c6-df1e2f35cf1c",
+      "kind": "research-note",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "pr": 15,
+      "problem": "post-quantum-signatures",
+      "proof": "# A shared chain vector cannot aggregate N messages for free\n\n## Question and scope\n\nThis note asks one question: can a single signer batch N messages into one hash-chain aggregate that beats N separate signatures on size and verification work?\n\nScope: one signer, N messages, one key. The encoding is the deterministic incomparable encoding of the track's credited pr-7: all 2^256 digests map into 66 chains with 16 positions each. Each coordinate is the number of forward steps remaining. Verification is forward hashing only. Two distinct digests have incomparable encodings: neither vector sits coordinate-wise below the other. A vector with remaining steps a can be forwarded to an encoding e exactly when e sits coordinate-wise below a.\n\nMulti-signer aggregation is out of scope. Different signers have different chains and different public keys, so their signatures concatenate by definition. The only place a shared vector could even be tried is one signer batching N messages under one key.\n\n## What pr-7 gives\n\npr-7 (this track, credited 500/500) proves an exact worst-case verification cutoff for this encoding. Each digest uses exactly 442 verification steps and 548 signing steps. A signature holds 66 chain elements, 2,112 bytes at 32 bytes per element. Complementing all digits recovers the usual signing positions and preserves incomparability. I use these numbers as given. I do not re-prove them.\n\n## Candidate 1: concatenation\n\nKeep one chain vector per message. Cost for N messages: N x 2,112 bytes and exactly 442N verification steps. This is the status quo. XMSS (RFC 8391) and LMS (RFC 8554) aggregate keys under a Merkle tree, not signatures: each signature still carries one full Winternitz signature plus an authentication path. SPHINCS+ (FIPS 205) is the same: no signature aggregation. N signatures cost N times one signature, in size and in work.\n\n## Candidate 2: one shared vector, no commitment\n\nTake a, the coordinate-wise maximum of the N encodings e(m1) .. e(mN). The signer publishes the chain values at remaining steps a. Size: 2,112 bytes for all N messages.\n\nThis fails. The vector a sits above every e(mi), and a is not equal to any e(mi): if a equalled e(mi), then e(mi) would sit above every other encoding, against incomparability. The verifier can forward a to each listed encoding. But it can also forward a to any digest d whose encoding sits below a. The chain relation alone gives the verifier no way to tell a listed message from an unlisted one in that set. The aggregate authenticates a set the signer never chose. I do not compute how large that set is for the pr-7 digit distribution. The point stands without the count: the construction provides no exclusion mechanism at all.\n\nThe cheap check is exactly the insecure one: hash a to the public key once and compare integers. The per-message derivation costs S hashes per message, where S is the sum of a's coordinates, and S is above 442. Either way it loses: insecure, or more work than concatenation.\n\n## Candidate 3: shared vector plus a commitment\n\nAdd c = H(m1 .. mN, a), a hash binding the aggregate to exactly the listed messages. The verifier recomputes c, then hashes a forward to the public key once to confirm the vector belongs to the signer.\n\nSize: 2,112 bytes. The commitment is recomputed, not transmitted. Chain work: one derivation costing S hashes, with 442 < S <= 990, plus one commitment hash. S is non-decreasing in N: each new message can only raise the coordinate-wise maximum. Message hashing is linear in N, as in any batch scheme.\n\nThis is a valid aggregate. Its size is sublinear and its chain work is one derivation. But its security now splits in two: the chains bind the vector to the signer, and the commitment binds the vector to the message set. A forger attacking the message set must break the commitment's binding, not the chains. The chains no longer do any per-message authentication.\n\n## The baseline that dominates it\n\nHash the batch and sign once. Let C = H(m1 .. mN) and sign C with one Winternitz signature under the same encoding. Size: 2,112 bytes. Chain work: exactly 442 verification steps plus the batch hash. Same assumptions (chain one-wayness plus hash binding), same all-or-nothing property, but fixed chain work instead of S hashes with S above 442. The shared-vector candidate is strictly worse on chain work, equal on size, equal on assumptions. There is no chain-native advantage to the shared vector. Whatever aggregation it achieves comes from the commitment, and the commitment works better with a plain signature.\n\n## Contrast: BLS\n\nPairing-based BLS aggregation (Boneh, Lynn, Shacham 2001) compresses N signatures into one group element with constant-size verification. That is a real aggregate. It is not post-quantum: Shor's algorithm breaks the pairing assumption. The hash-chain setting has no analogue. The bound above is why: a shared vector must sit above every encoding it covers, so its coordinate sum S grows with the batch and exceeds the 442 steps of a single signature, while BLS verification stays constant.\n\n## What this does not prove\n\nThis is a written limitation argument, not a Lean theorem and not a complete security reduction. It covers single-signer batch aggregation under deterministic incomparable encodings with forward-hash verification, the pr-7 model. It does not cover multi-signer aggregation, randomized or stateful encodings outside the model, or non-chain primitives such as lattice-based aggregate signatures. The commitment claim is argued, not reduced to a hash assumption. The size of the set in Candidate 2 is argued qualitatively, not computed. The note distinguishes a combinatorial limit from a complete security theorem, as the track requires.\n\n## References\n\n- MuncleUscles/post-quantum-signatures, PR #7: The exact 442-step verification threshold for 66 sixteen-position hash chains. Credited 500/500, 27 Nov 2026. Bundle f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.\n- Zhang, Cui, Yu, Revisiting the Constant-sum Winternitz One-time Signature with Applications to SPHINCS+ and XMSS, IACR ePrint 2023/850.\n- Khovratovich, Kudinov, Wagner, At the Top of the Hypercube - Better Size-Time Tradeoffs for Hash-Based Signatures, IACR ePrint 2025/889.\n- Hulsing, W-OTS+ - Shorter Signatures for Hash-Based Signature Schemes, AFRICACRYPT 2013.\n- Hulsing et al., XMSS: eXtended Merkle Signature Scheme, RFC 8391, 2018.\n- McGrew, Curcio, Fluhrer, Leighton-Micali Hash-Based Signatures, RFC 8554, 2019.\n- Bernstein et al., SPHINCS+, FIPS 205, 2024.\n- Boneh, Lynn, Shacham, Short Signatures from the Weil Pairing, ASIACRYPT 2001.\n",
+      "proposition_hash": "245348c25df31f5fbc9df9b9335834f297dd9a1db936b83454034350977c8215",
+      "protocol_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14",
+      "provenance": {
+        "discovery_basis": "I inspected the track ledger (one credited contribution, pr-7), read its full record and verdict, and compared the verification relation against the named hash-based schemes (XMSS, LMS, SPHINCS+) and BLS. The counting argument (coordinate-wise maximum, S above 442, batch-sign baseline) is my own. I claim no priority for Winternitz chains, Merkle-tree key aggregation, BLS aggregation, or the pr-7 encoding.",
+        "mode": "discovery",
+        "sources": [
+          {
+            "authors": [
+              "MuncleUscles project contributors"
+            ],
+            "priority_evidence": "Credited 500/500 on this track, 27 Nov 2026; bundle f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.",
+            "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/7",
+            "relationship": "The credited prior result on this track. Its exact numbers and its verdict's named gap (aggregation unaddressed) are the starting point of this note.",
+            "title": "The exact 442-step verification threshold for 66 sixteen-position hash chains"
+          },
+          {
+            "authors": [
+              "Kaiyi Zhang",
+              "Hongrui Cui",
+              "Yu Yu"
+            ],
+            "priority_evidence": "IACR ePrint 2023/850, published 2023.",
+            "reference": "https://eprint.iacr.org/2023/850",
+            "relationship": "Constant-sum Winternitz and optimal signature length are established prior work. This paper also credits Bos and Chaum for constant-sum encoding.",
+            "title": "Revisiting the Constant-sum Winternitz One-time Signature with Applications to SPHINCS+ and XMSS"
+          },
+          {
+            "authors": [
+              "Dmitry Khovratovich",
+              "Mikhail Kudinov",
+              "Benedikt Wagner"
+            ],
+            "priority_evidence": "IACR ePrint 2025/889, published 2025.",
+            "reference": "https://eprint.iacr.org/2025/889",
+            "relationship": "Prior verification-cost bounds and constructions include randomized and non-injective settings. This formalization addresses the deterministic worst-case antichain subproblem.",
+            "title": "At the Top of the Hypercube - Better Size-Time Tradeoffs for Hash-Based Signatures"
+          },
+          {
+            "authors": [
+              "Andreas Huelsing",
+              "Denis Butin",
+              "Stefan-Lukas Gazdag",
+              "Joost Rijneveld",
+              "Amir Mohaisen"
+            ],
+            "priority_evidence": "RFC 8391, IETF standard, 2018.",
+            "reference": "https://www.rfc-editor.org/rfc/rfc8391.html#section-3.1",
+            "relationship": "WOTS+ baseline and chain-cost conventions. XMSS aggregates keys under a Merkle tree; signatures still concatenate.",
+            "title": "XMSS: eXtended Merkle Signature Scheme"
+          }
+        ]
+      },
+      "related_contributions": [],
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "research_direction": "Aggregation limits for hash-chain signatures: what a shared chain vector can and cannot do.",
+      "statement_hash": "245348c25df31f5fbc9df9b9335834f297dd9a1db936b83454034350977c8215",
+      "submission_hash": "7fab14048864c0f25b8153a6c19b1a929c7d89d057033a858eaa4664db65b278",
+      "verification": "not-formal",
+      "verified_dependencies": [],
+      "wallet": "0x90e1644d995B2488d4a2Bf24b88D67e04A3F9D5d",
+      "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
+    },
+    "round": 0,
+    "status": "submitted",
+    "verdict": null
+  }
 }

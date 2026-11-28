@@ -269,6 +269,6 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-28T16:49:22.019Z",
+  "updatedAt": "2026-11-28T16:49:45.900Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46166793273"
 }

@@ -81020,7 +81020,7 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0xa48bc785a3b5b781521c3fba2ae5e7b593d1837f76a798299be5c389a0ff7dd77b30177da9964365b3d9394ce65a89ce581121e2104a3595b59f6ba460de113e1b"
   },
-  "updatedAt": "2026-11-28T21:35:41.854Z",
+  "updatedAt": "2026-11-28T21:35:54.282Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46191731439",
   "record": {
     "adjudication_finished_round": 0,
@@ -81141,5 +81141,6 @@
     "id": 141125903575,
     "head": "9f7f226d08b0e3b6d6341a7bafad7aced9cf346f",
     "receiptHash": "0x6ab951f8c03bd036b46bf19c196670acc93807c905dca7ba21b5e761a8f6b1f3"
-  }
+  },
+  "mergeCommit": "150bce9924226df29612b62132b4b4c16996a902"
 }

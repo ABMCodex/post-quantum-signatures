@@ -207338,7 +207338,7 @@
     }
   },
   "startedAt": "2026-11-28T20:34:03.408Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0xd3AE61FfB0bE8781b1c32e13D0FF52C871B03188",
@@ -207687,15 +207687,15 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-28T20:39:23.119Z",
+  "updatedAt": "2026-11-28T20:39:30.522Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46186782530",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1795898590,
     "digest": "97ce1e793a204ebf2487bfb810c85cd3ea1dbe93796b3c03bcdfa2229c8cd24e",
     "evidence": {
       "artifact_hash": "873027020a2a2a33e35536851c5b9aff9c2d8e87deec08dcfcf82ffdbb5747b9",
@@ -207750,8 +207750,21 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "500",
+      "evidence_refs": [
+        "pr-16-af970dcdaef6-99ecc18a974d",
+        "pr-7-44ae19c2bf86-e7c37fb31c45",
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-15-c04068e715c6-df1e2f35cf1c"
+      ],
+      "novelty": 1,
+      "reason": "This is a formalization of a known method (Cover-style enumerative coding), and the submission says so. It proves, for arbitrary k and unequal chain lengths w, that count w d equals the layer cardinality. It also proves that unrank is a bijection onto the layer, that rank inverts it on both sides, and that both directions take at most Σ w_i model steps. For the instance, it gives an injective, incomparable encoding of 2^256 digests on 66 chains of 16 positions at signing weight 548, where every codeword costs the verifier exactly 442 steps. Capacity is checked by the kernel with decide +kernel, and there are no dependencies.\n\nMarginal value over prior records:\n- PR #7 (pr-7-44ae19c2bf86-e7c37fb31c45) proves the 442 threshold with a witness that enumerates the rank. This submission supplies an executable-style encoder and inverse with step bounds. That is genuinely new to this repository and addresses the objective's 'deterministic retry-free encoding' direction.\n- PR #14 (pr-14-0fe451f099e7-41005857ee53) proves the LYM inequality and an average-cost lower bound. This submission imports nothing from it and restates none of its theorems, so it is not concealed reuse. The layer-size recurrence overlaps conceptually with #14's internal lemma, which the submission acknowledges.\n- PR #15 (pr-15-c04068e715c6-df1e2f35cf1c) is a note on batch aggregation. It is unrelated, apart from sharing the same parameters.\n\nHonest limits:\n- Discovery credit is not warranted. The method is Cover 1973, and the binary case already exists in cslib-frontier and in unverified Rust.\n- Only encoding correctness is proved. There is no security theorem, and the step counts are models, not measured costs.\n- The submission itself notes that the SNARK verifier cost is higher than target sum's, so this does not improve aggregation.\n- The statement is a conjunction of fairly standard steps, and the 66×16 instance restates #7's capacity count.\n\nThe extras (the PR #10 layout, the checksum code, prefix encodings) are outside the selected statement and are not credited. Novelty is therefore low. Significance and reusability are moderate, because the verified mixed-length rank/unrank is reusable for later encoder work. This earns modest formalization and integration credit.",
+      "reusability": 2,
+      "significance": 2
+    }
   },
   "reviewLinkHash": "0x77850b2d7e26c157abb35419687f411da555c911637818bc5f726962dd01655d"
 }

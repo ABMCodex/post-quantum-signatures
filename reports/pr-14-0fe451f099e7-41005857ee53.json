@@ -161450,7 +161450,7 @@
     }
   },
   "startedAt": "2026-11-28T16:48:02.591Z",
-  "status": "provisional",
+  "status": "approved",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0xd3AE61FfB0bE8781b1c32e13D0FF52C871B03188",
@@ -161686,7 +161686,7 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-28T16:57:40.060Z",
+  "updatedAt": "2026-11-28T16:57:47.201Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46166793273",
   "record": {
     "adjudication_finished_round": 0,
@@ -161759,7 +161759,7 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "provisional",
+    "status": "approved",
     "verdict": {
       "accept": true,
       "award": "500",

@@ -79495,7 +79495,7 @@
     }
   },
   "startedAt": "2026-11-28T21:16:36.935Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x97f0A5B60D9edC6D3c78f1275B3CE767384a08D3",
@@ -79654,15 +79654,15 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0xa48bc785a3b5b781521c3fba2ae5e7b593d1837f76a798299be5c389a0ff7dd77b30177da9964365b3d9394ce65a89ce581121e2104a3595b59f6ba460de113e1b"
   },
-  "updatedAt": "2026-11-28T21:31:51.792Z",
+  "updatedAt": "2026-11-28T21:31:57.491Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46191731439",
   "record": {
-    "adjudication_finished_round": -1,
+    "adjudication_finished_round": 0,
     "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1795901657,
     "digest": "057f5804358ea2c32495047debd003d9dcb7ac0723469de3b185b6eff42322ec",
     "evidence": {
       "artifact_hash": "486a8b10c6745ccc5c3f57a0b3d3d1cb01ceaa27f85618512b0c610e3431f2fe",
@@ -79751,8 +79751,22 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "300",
+      "evidence_refs": [
+        "pr-17-9f7f226d08b0-33b8cf615212",
+        "pr-7-44ae19c2bf86-e7c37fb31c45",
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-15-c04068e715c6-df1e2f35cf1c",
+        "pr-16-af970dcdaef6-99ecc18a974d"
+      ],
+      "novelty": 3,
+      "reason": "Resolves explicit open questions from prior credited formal results (average cost for M=2^256 on [16]^66, randomized/colliding bounds), supplies new explicit encoders and exact numerical bounds with verifiable Python checks, cleanly separates combinatorial dominance from conditional ROM/QROM security, and quantifies SNARK aggregation trade-offs against named baselines. All claims are scoped to the stated model, properly attribute classical and prior-track results, and deliver independently usable marginal contributions beyond credited work.",
+      "reusability": 3,
+      "significance": 3
+    }
   },
   "reviewLinkHash": "0x97f034e38ccc5d4bcab8ae732e48c48f3e4437b8dd3c7beb6177a58aba5bb198",
   "error": "Invalid finalized consensus outcome or execution receipt",

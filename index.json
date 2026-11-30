@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-23-49fe380bcf66-dce8a55a095b",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-14-0fe451f099e7-41005857ee53",
+            "points": "33",
+            "reason": "Substantive, verified reuse of known mathematical infrastructure: the downstream proof applies this artifact's product-of-chains LYM inequality to the antichain of joins of r-subsets, obtaining the weighted bound in part (iii). Its log-concavity and layer symmetry support the middle-layer bound, and its rank-reading lemmas compute the exact layer size used in part (iv). This is more than an import or citation. Nevertheless, these are classical, replaceable tools, and a weaker counting argument already proves the two-time impossibility in part (v). Award modest infrastructure impact, not discovery credit."
+          }
+        ],
+        "reason": "The earlier artifact meaningfully supplies the weighted inequality and sharper quantitative bound, while the downstream contribution supplies the distinct reduction from multiple signatures to an antichain of joins. The r = 1 specialization merely recovers the earlier LYM result and earns no separate credit. The evidence supports no artificial splitting, circular attribution, or duplicated allocation: all reused definitions and lemmas are assessed together as one infrastructure contribution. Allocate one band, paying 33 points from the existing 100-point reserve; return the remaining 67 points to the downstream contributor. The existing 400-point upfront payout and fixed 500-point total remain unchanged, with no recursive propagation. No additional bands are justified."
+      },
       "dependencies": [
         "pr-14-0fe451f099e7-41005857ee53"
       ],
       "report": "reports/pr-23-49fe380bcf66-dce8a55a095b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46400244290",
-      "updatedAt": "2026-11-30T10:47:13.843Z",
+      "updatedAt": "2026-11-30T10:47:19.523Z",
       "commentId": 7275633723,
       "needsResume": true
     },

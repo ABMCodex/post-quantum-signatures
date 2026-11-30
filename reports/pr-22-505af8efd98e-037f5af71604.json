@@ -64998,7 +64998,7 @@
     }
   },
   "startedAt": "2026-11-30T05:17:39.611Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x929a81EE04a927771367ed02796E3Ca1370Cb341",
@@ -65137,15 +65137,15 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0xec99be35ef23985c9febe766a93af294c5cbd6a8df45798c01ed445030f95c325da46cdc4587b998eb586f3a4247560d0eb0d1013d50a39da8a2ef5fabbd7fed1c"
   },
-  "updatedAt": "2026-11-30T05:21:04.657Z",
+  "updatedAt": "2026-11-30T05:21:09.675Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46358487256",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1796016285,
     "digest": "9b90247dd95abaa7ba2547837fcb4e1fba69e30baccfe0f5361fddf8da585dd0",
     "evidence": {
       "artifact_hash": "0c0c32edddc9d08d50a17c6aec7c13e0d04701795daaa2b16e800f57760bdfe6",
@@ -65220,8 +65220,21 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "300",
+      "evidence_refs": [
+        "pr-22-505af8efd98e-037f5af71604",
+        "pr-17-9f7f226d08b0-33b8cf615212",
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-7-44ae19c2bf86-e7c37fb31c45"
+      ],
+      "novelty": 2,
+      "reason": "The submission provides a substantive improvement to the lower bound of average verifier work for 2^256 incomparable codewords on a 66x16 chain product, narrowing the gap left by pr-17 by approximately 92%. It introduces a mixed occupancy inequality combining exact Clements-Lindstrom shadows for two critical layers with LYM bounds for the remaining layers. The result is supported by a certification script that validates the minimisation over the parameter space and confirms the bound against exact DP results on smaller instances. This is incremental mathematical work that refines the efficiency limits of the encoding model established in pr-7 and pr-14.",
+      "reusability": 1,
+      "significance": 2
+    }
   },
   "reviewLinkHash": "0xcecde20bef5e80558146656bce5085a1c43a4db85fc66b0ca1b98ab782b10c76"
 }

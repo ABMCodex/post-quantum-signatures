@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-19-7f6b880b763c-fd87900ebb67",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 19,
+      "head": "7f6b880b763c4f9b5aafb5f0b86997566e06c3f2",
+      "wallet": "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "7957c63a0d4ee6e88755c153c8b19348236ccf14",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Capacity beyond Sperner costs comparable pairs: a first q-tolerant encoding trade-off",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-19-7f6b880b763c-fd87900ebb67.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46334842720",
+      "updatedAt": "2026-11-30T01:30:49.438Z",
+      "commentId": 7266129023,
+      "needsResume": true
+    },
+    {
       "id": "pr-17-9f7f226d08b0-33b8cf615212",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,

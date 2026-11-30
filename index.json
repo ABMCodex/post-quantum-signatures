@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-21-7f56f872cee3-538a13a22479",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 21,
+      "head": "7f56f872cee3632800a61c1af5d0efdc126db107",
+      "wallet": "0x929a81EE04a927771367ed02796E3Ca1370Cb341",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "7957c63a0d4ee6e88755c153c8b19348236ccf14",
+      "evidenceKind": "research-note",
+      "verification": "not-formal",
+      "title": "Exact worst-case verifier thresholds for equal-length hash-chain encodings across Winternitz parameters, against the WOTS+ checksum",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-21-7f56f872cee3-538a13a22479.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46346138505",
+      "updatedAt": "2026-11-30T03:18:27.041Z",
+      "commentId": 7267759726,
+      "needsResume": true
+    },
+    {
       "id": "pr-20-b2b90ce72b72-0635b8387931",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,

@@ -225899,7 +225899,7 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T10:51:26.780Z",
+  "updatedAt": "2026-11-30T10:51:32.657Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46400244290",
   "record": {
     "adjudication_finished_round": 0,
@@ -225907,7 +225907,7 @@
     "award_budget": "500",
     "challenge_reviews": [],
     "challenges": [],
-    "credited_points": "400",
+    "credited_points": "467",
     "deadline": 1796035318,
     "digest": "78f5e115fc15cb0044417189c8a3b10b30f62be1198481c143920d4ab22dc13f",
     "evidence": {
@@ -225974,8 +225974,8 @@
     "impact_reserve": "100",
     "initial_paid": "400",
     "merge_commit": "95f67a18a9dd23f3f0b5ed9e9df24cefd05f4cb8",
-    "reserve_returned": "0",
-    "reserve_settled": false,
+    "reserve_returned": "67",
+    "reserve_settled": true,
     "round": 0,
     "status": "credited",
     "verdict": {
@@ -226094,9 +226094,17 @@
       "pr-23-49fe380bcf66-dce8a55a095b",
       "pr-14-0fe451f099e7-41005857ee53"
     ],
-    "paid_points": "0",
+    "paid_points": "33",
     "reason": "The earlier artifact meaningfully supplies the weighted inequality and sharper quantitative bound, while the downstream contribution supplies the distinct reduction from multiple signatures to an antichain of joins. The r = 1 specialization merely recovers the earlier LYM result and earns no separate credit. The evidence supports no artificial splitting, circular attribution, or duplicated allocation: all reused definitions and lemmas are assessed together as one infrastructure contribution. Allocate one band, paying 33 points from the existing 100-point reserve; return the remaining 67 points to the downstream contributor. The existing 400-point upfront payout and fixed 500-point total remain unchanged, with no recursive propagation. No additional bands are justified.",
-    "returned_points": "0",
+    "recipient_allocations": [
+      {
+        "id": "pr-14-0fe451f099e7-41005857ee53",
+        "points": "33",
+        "subject": "contributor",
+        "wallet": "0xd3AE61FfB0bE8781b1c32e13D0FF52C871B03188"
+      }
+    ],
+    "returned_points": "67",
     "round": 0,
     "route_commitments": [
       {
@@ -226114,6 +226122,6 @@
     "route_history": [],
     "routing_revision": 0,
     "source_digest": "78f5e115fc15cb0044417189c8a3b10b30f62be1198481c143920d4ab22dc13f",
-    "status": "provisional"
+    "status": "settled"
   }
 }

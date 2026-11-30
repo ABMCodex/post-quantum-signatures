@@ -64041,7 +64041,7 @@
     }
   },
   "startedAt": "2026-11-30T03:18:21.643Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x929a81EE04a927771367ed02796E3Ca1370Cb341",
@@ -64199,15 +64199,15 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0xd0027496f52d76316ad1a934d611f8aae92ff15b2e1d1e5dc45728b09bbbcccd0a7f41582dbeadbf2af75121c5100add5d24da4b5296b5c983a5483f1368b0321b"
   },
-  "updatedAt": "2026-11-30T03:22:07.734Z",
+  "updatedAt": "2026-11-30T03:22:12.984Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46346138505",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1796009128,
     "digest": "2f8c8af92f4fbc8d30d9dc9b57f6ff29dda93e53e0356501e47664e9298ac6cf",
     "evidence": {
       "artifact_hash": "ada48ef08ae37439edcfd38e345df68dbd63309b212e97c30bf7a8661820c6a9",
@@ -64297,8 +64297,22 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "300",
+      "evidence_refs": [
+        "pr-21-7f56f872cee3-538a13a22479",
+        "pr-7-44ae19c2bf86-e7c37fb31c45",
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-16-af970dcdaef6-99ecc18a974d",
+        "pr-17-9f7f226d08b0-33b8cf615212"
+      ],
+      "novelty": 1,
+      "reason": "The note provides a reproducible exact parameter sweep of worst-case verifier thresholds for deterministic equal-length hash-chain encodings and a like-for-like WOTS+ comparison. This is useful incremental design data, and the script with independent inclusion-exclusion cross-checks makes the tables reusable. However, the threshold argument, LYM bound, symmetric-chain feasibility, and fixed-layer encodings are credited prior work; the note adds computation and comparison, not a new theorem or security result. It does not address aggregation, encoding cost, or conditional security, and explicitly does not resolve the full objective. Credit is therefore modest integration and reproducibility credit, not discovery.",
+      "reusability": 2,
+      "significance": 1
+    }
   },
   "reviewLinkHash": "0x1a45a57133b9d3b636b230fd8c7dde248b17366b6c1508e890e2f0924f8a1d02"
 }

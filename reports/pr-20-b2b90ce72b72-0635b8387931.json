@@ -61370,7 +61370,7 @@
     }
   },
   "startedAt": "2026-11-30T02:15:49.785Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06",
@@ -61547,15 +61547,15 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T02:20:38.866Z",
+  "updatedAt": "2026-11-30T02:20:44.250Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46339474420",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1796005435,
     "digest": "ca46c07789637862997767addc9da8250ffd093aed3e1cea4bee386b5387c262",
     "evidence": {
       "artifact_hash": "f7ba22ee0c62148645e9dc12e4737f3ddbde0a27c56437b11178fc17acf6dced",
@@ -61610,8 +61610,19 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": false,
+      "award": "0",
+      "evidence_refs": [
+        "pr-20-b2b90ce72b72-0635b8387931",
+        "pr-19-7f6b880b763c-fd87900ebb67"
+      ],
+      "novelty": 0,
+      "reason": "The verified theorem correctly establishes capacity 2^(n-1) for n >= 1 under the submitted two-tolerance definition. However, this is the elementary maximum-independent-set calculation for the Boolean hypercube: a fixed-coordinate perfect matching gives the upper bound, and one parity class attains it. Its formalization does not provide sufficient nontrivial marginal work for a separate award. The distance restriction differs from PR #19's comparable-pair count, but changing the parameter does not itself establish mathematical merit. The surrounding interpretation also contains substantive errors: under the submitted definition, d = 1 permits every family, rather than recovering incomparability; and the even-cardinality construction is not d-tolerant for d >= 3 when n >= 2, since the empty set and a two-element set violate that condition. Consequently the proposed extension direction rests on a false lower-bound claim. The formal result remains valid, but establishes neither a cryptographic security bound nor a substantive improvement in signature aggregation.",
+      "reusability": 0,
+      "significance": 0
+    }
   },
   "reviewLinkHash": "0xccb449d3b11aef816e61d2873fbc20f6b8a0540e801b2a43ace95c89556c7211"
 }

@@ -51293,7 +51293,7 @@
     }
   },
   "startedAt": "2026-11-30T11:56:42.222Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
@@ -51428,15 +51428,15 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0x626758f3250a2e0c722516975654920e491954930ca3dd911afd58cb457dadbf257c45c41f4a739bd166a1fc131118684dddcbdcd698aada4ef64945cf8dfccc1c"
   },
-  "updatedAt": "2026-11-30T12:01:14.991Z",
+  "updatedAt": "2026-11-30T12:01:21.756Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46413824256",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1796040247,
     "digest": "8659de741cab6f486bb5bd148f84051f253da6e544643c8da9d6f601d18194de",
     "evidence": {
       "artifact_hash": "918623139d14697b4f59885096540ddfa7246fc6ef883df4497c1dc13a07c4fc",
@@ -51515,8 +51515,19 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "300",
+      "evidence_refs": [
+        "pr-10-0fadbc2565b2-39a292572b60",
+        "pr-7-44ae19c2bf86-e7c37fb31c45"
+      ],
+      "novelty": 1,
+      "reason": "The research note provides a clear, reproducible analysis of mixed-endpoint allocations for hash-chain signature encodings, extending prior fixed-length uniform results (such as PR #7) by proving an exchange bound for heterogeneous chain lengths and certifying explicit parameter rows via Python verification. While building on classical symmetric-chain and constant-sum literature, the optimization across heterogeneous endpoints at a fixed verifier budget offers useful incremental value.",
+      "reusability": 1,
+      "significance": 1
+    }
   },
   "reviewLinkHash": "0x85f2c8738f3a49a1ac4cdbbec8846a342603d7fd40360c85f13dcc328d6d023b"
 }

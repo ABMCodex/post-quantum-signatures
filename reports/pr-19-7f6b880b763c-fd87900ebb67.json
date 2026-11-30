@@ -61977,7 +61977,7 @@
     }
   },
   "startedAt": "2026-11-30T01:29:20.761Z",
-  "status": "approved",
+  "status": "credited",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06",
@@ -62154,14 +62154,15 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T01:40:40.906Z",
+  "updatedAt": "2026-11-30T01:40:46.530Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46334842720",
   "record": {
     "adjudication_finished_round": 0,
     "adjudication_started_round": 0,
+    "award_budget": "300",
     "challenge_reviews": [],
     "challenges": [],
-    "credited_points": "0",
+    "credited_points": "240",
     "deadline": 1796002697,
     "digest": "86ac9d627e55889172e3c81bcb0f544f0040f3a0da832ab454625dc6f678e7d2",
     "evidence": {
@@ -62216,8 +62217,13 @@
       "wallet": "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06",
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
+    "impact_reserve": "60",
+    "initial_paid": "240",
+    "merge_commit": "92726af3155a99079e1bde83492b37a6514516c2",
+    "reserve_returned": "0",
+    "reserve_settled": false,
     "round": 0,
-    "status": "approved",
+    "status": "credited",
     "verdict": {
       "accept": true,
       "award": "300",
@@ -62241,5 +62247,9 @@
     "head": "7f6b880b763c4f9b5aafb5f0b86997566e06c3f2",
     "receiptHash": "0xbad55a49b1cd8ac82770e2d2232c1d5a2a4f6a0491d4327ea3fe1d816dad0d6c"
   },
-  "mergeCommit": "92726af3155a99079e1bde83492b37a6514516c2"
+  "mergeCommit": "92726af3155a99079e1bde83492b37a6514516c2",
+  "outcome": {
+    "status": "credited",
+    "mergeCommit": "92726af3155a99079e1bde83492b37a6514516c2"
+  }
 }

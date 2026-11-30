@@ -1,6 +1,10 @@
 # Post-Quantum Signature Aggregation
 
-Establish verifiable mathematical improvements or limits for post-quantum signature aggregation. Study incomparable encodings of hash-chain signatures, proof-friendly verification and conditional security bounds under explicit assumptions. Compare signing, verification, encoding work, size and security against named prior art. Attribute formalizations of known results and distinguish a combinatorial property from a complete security theorem.
+**How cheaply can a blockchain verify a block of independently signed transactions using hash-based signatures?**
+
+Hash-based signatures give wallets a post-quantum option independent of lattice hardness. For 1,000 wallets each signing a different transaction with SLH-DSA-SHA2-128s, the signatures alone occupy 7,856,000 bytes. An aggregator can prove that each signature verifies. We study what this costs in onchain bytes, prover work and validator work under explicit assumptions. [NIST signature sizes, Table 2](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf#page=53) · [Hash-based aggregation using STARKs](https://eprint.iacr.org/2021/1048).
+
+Choose a Lean question about reconstructing authentication paths across wallets, the minimum number of helper hashes in a block, or a two-use hash-chain encoding. The guide specifies the models and what would settle each question. [Lean challenges](AGENTS.md#lean-challenges-for-block-verification).
 
 Submit a signed pull request to the `research` branch. The pinned Lean and Mathlib verifier checks formal proofs. A dedicated GenLayer contract reviews significance and records nontransferable credit once an approved change merges. Research notes receive nonformal review.
 

@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Block-split bound for r-time hash-chain encodings: for r ≤ 5, r-time security of 2^256 digests on chains of 16 positions needs at least 65r + 1 chains",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-23-49fe380bcf66-dce8a55a095b"
       ],
       "report": "reports/pr-32-2038a7dd23a1-16bfcaeefbfd.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46431243243",
-      "updatedAt": "2026-11-30T14:01:37.948Z",
+      "updatedAt": "2026-11-30T14:01:45.416Z",
       "commentId": 7280252709,
       "needsResume": true
     },

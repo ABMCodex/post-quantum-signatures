@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-32-2038a7dd23a1-16bfcaeefbfd",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-23-49fe380bcf66-dce8a55a095b",
+            "points": "80",
+            "reason": "PR #32's proof of own_bound explicitly invokes few_time parts (ii) and (iii) at r=1 to bound each block's antichain of restrictions by the middle layer of the block's sub-cube. This is the essential bounding step in the block-split argument: without PR #23's verified CoverFree/few_time theorem, PR #32 would need to independently re-establish that antichains in products of chains are bounded by the middle layer (via LYM and unimodality) and re-derive the read_layer mechanism. The use is substantive (a non-trivial theorem applied as a proof lemma, not merely a type import), well-supported (the proof terms reference few_time.2.2.1 and few_time.2.1 directly), and goes beyond routine infrastructure since it is the key quantitative step converting the own-part reduction into a concrete capacity bound."
+          }
+        ],
+        "reason": "PR #32 (block_split) uses PR #23 (few_time) in a substantive and essential way: the per-block antichain bound via few_time parts (ii) and (iii) at r=1 is the core bounding step that turns the own-part reduction into the stated capacity inequalities. The use is in the proof body, not merely a citation or type import. The result is a known technique (Erdős-Frankl-Furedi own-part argument) transferred to products of chains, so the upstream use earns infrastructure-level credit rather than discovery credit, but the formal dependency is non-trivial and irreducible within this proof structure."
+      },
       "dependencies": [
         "pr-23-49fe380bcf66-dce8a55a095b"
       ],
       "report": "reports/pr-32-2038a7dd23a1-16bfcaeefbfd.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46431243243",
-      "updatedAt": "2026-11-30T14:03:31.028Z",
+      "updatedAt": "2026-11-30T14:03:36.958Z",
       "commentId": 7280252709,
       "needsResume": true
     },

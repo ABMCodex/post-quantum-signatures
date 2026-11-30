@@ -64835,7 +64835,7 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T01:41:49.865Z",
+  "updatedAt": "2026-11-30T01:41:55.721Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46334842720",
   "record": {
     "adjudication_finished_round": 0,
@@ -64843,7 +64843,7 @@
     "award_budget": "300",
     "challenge_reviews": [],
     "challenges": [],
-    "credited_points": "240",
+    "credited_points": "300",
     "deadline": 1796002697,
     "digest": "86ac9d627e55889172e3c81bcb0f544f0040f3a0da832ab454625dc6f678e7d2",
     "evidence": {
@@ -64901,8 +64901,8 @@
     "impact_reserve": "60",
     "initial_paid": "240",
     "merge_commit": "92726af3155a99079e1bde83492b37a6514516c2",
-    "reserve_returned": "0",
-    "reserve_settled": false,
+    "reserve_returned": "60",
+    "reserve_settled": true,
     "round": 0,
     "status": "credited",
     "verdict": {

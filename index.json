@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-23-49fe380bcf66-dce8a55a095b",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 23,
+      "head": "49fe380bcf660401ebe30d494c771af9410a3f0c",
+      "wallet": "0xd3AE61FfB0bE8781b1c32e13D0FF52C871B03188",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "7957c63a0d4ee6e88755c153c8b19348236ccf14",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Few-time limit for hash-chain encodings: r-cover-free families in [w]^k, and no two-time code for 2^256 digests on 66 chains of 16",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-23-49fe380bcf66-dce8a55a095b.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46400244290",
+      "updatedAt": "2026-11-30T10:34:29.110Z",
+      "commentId": 7275633723,
+      "needsResume": true
+    },
+    {
       "id": "pr-22-505af8efd98e-037f5af71604",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,

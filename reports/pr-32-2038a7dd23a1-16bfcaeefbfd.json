@@ -218811,7 +218811,7 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T14:08:15.234Z",
+  "updatedAt": "2026-11-30T14:08:22.408Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46431243243",
   "record": {
     "adjudication_finished_round": 0,
@@ -218819,7 +218819,7 @@
     "award_budget": "600",
     "challenge_reviews": [],
     "challenges": [],
-    "credited_points": "480",
+    "credited_points": "520",
     "deadline": 1796047143,
     "digest": "7d4c990fba032780631ebb1941ca100d6a515588ad8dc5dc1d18843259d441d5",
     "evidence": {
@@ -218887,8 +218887,8 @@
     "impact_reserve": "120",
     "initial_paid": "480",
     "merge_commit": "8021112b354c8b09576a5cfb65238eeebd00ab05",
-    "reserve_returned": "0",
-    "reserve_settled": false,
+    "reserve_returned": "40",
+    "reserve_settled": true,
     "round": 0,
     "status": "credited",
     "verdict": {
@@ -219008,9 +219008,17 @@
       "pr-32-2038a7dd23a1-16bfcaeefbfd",
       "pr-23-49fe380bcf66-dce8a55a095b"
     ],
-    "paid_points": "0",
+    "paid_points": "80",
     "reason": "PR #32 (block_split) uses PR #23 (few_time) in a substantive and essential way: the per-block antichain bound via few_time parts (ii) and (iii) at r=1 is the core bounding step that turns the own-part reduction into the stated capacity inequalities. The use is in the proof body, not merely a citation or type import. The result is a known technique (Erdős-Frankl-Furedi own-part argument) transferred to products of chains, so the upstream use earns infrastructure-level credit rather than discovery credit, but the formal dependency is non-trivial and irreducible within this proof structure.",
-    "returned_points": "0",
+    "recipient_allocations": [
+      {
+        "id": "pr-23-49fe380bcf66-dce8a55a095b",
+        "points": "80",
+        "subject": "contributor",
+        "wallet": "0xd3AE61FfB0bE8781b1c32e13D0FF52C871B03188"
+      }
+    ],
+    "returned_points": "40",
     "round": 0,
     "route_commitments": [
       {
@@ -219028,6 +219036,6 @@
     "route_history": [],
     "routing_revision": 0,
     "source_digest": "7d4c990fba032780631ebb1941ca100d6a515588ad8dc5dc1d18843259d441d5",
-    "status": "provisional"
+    "status": "settled"
   }
 }

@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-50-d4a93b946213-c3ee7f3ed17e",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-23-49fe380bcf66-dce8a55a095b",
+            "points": "20",
+            "reason": "The downstream proof uses the earlier CoverFree and join definitions, applies few_time part (i) in family_of to obtain incomparability of pair joins, and uses card_le_two_cases, le_of_le_join and le_transport to establish CoverFree 2 for the constructed image. This is concrete, useful mathematical infrastructure rather than citation-only use. However, the reused implication and conversion lemmas are replaceable known infrastructure; they do not supply the concatenation argument, inner code or Reed–Solomon agreement bound. The demonstrated impact therefore warrants one band, not discovery credit or a higher award."
+          }
+        ],
+        "reason": "Award 20 points from the existing 60-point reserve and return the remaining 40 points to the downstream contributor, leaving the upfront payout unchanged. The explicit construction is distinct from the earlier upper-bound result, with no demonstrated circular attribution or artificial splitting warranting rejection. Shared definitions and associated conversion lemmas are assessed together, not as separate awards. The earlier capacity bounds are not used to prove the construction and earn no additional allocation. No recursive propagation occurs."
+      },
       "dependencies": [
         "pr-23-49fe380bcf66-dce8a55a095b"
       ],
       "report": "reports/pr-50-d4a93b946213-c3ee7f3ed17e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46520495556",
-      "updatedAt": "2026-11-30T22:09:46.605Z",
+      "updatedAt": "2026-11-30T22:09:53.954Z",
       "commentId": 7292913389,
       "needsResume": true
     },

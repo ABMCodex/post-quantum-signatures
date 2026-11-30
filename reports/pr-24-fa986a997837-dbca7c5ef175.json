@@ -1,0 +1,48 @@
+{
+  "id": "pr-24-fa986a997837-dbca7c5ef175",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 24,
+  "head": "fa986a99783749e56240caf26faa896cb2058cd8",
+  "base": "8021112b354c8b09576a5cfb65238eeebd00ab05",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 24,
+      "head": "fa986a99783749e56240caf26faa896cb2058cd8",
+      "base": "8021112b354c8b09576a5cfb65238eeebd00ab05",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/parallel-verification-deadlines.json",
+      "submission_hash": "1a31ad520d18ddca0a80542935f4ed6d952dd188d7a82a9af7a4cd0474cc6bb4",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "nonce": "caddf0acb805700931f6a0cda01ccbdd",
+      "expires": 1796052885310,
+      "protocol_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
+    },
+    "signature": "0xbc2db1a5df6946af9108656995c166fa574212a435e60599e00cd8b4f4704da20f99d6502baeb3623cb7cb7f76c1f19c9ba3e2d57a07ae6ab705f4fcd9e940431b"
+  },
+  "commentId": 7282988230,
+  "commentCreatedAt": "2026-11-30T15:26:02Z",
+  "transactions": {},
+  "startedAt": "2026-11-30T19:30:35.498Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+    "claimDigest": "dbca7c5ef175328335458c4f9fadc9a6b1838ff1fe3c68506f1ecedb5ab05000",
+    "pr": 24,
+    "commentId": 7282988230,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-11-30T19:30:37.232Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46495446267"
+}

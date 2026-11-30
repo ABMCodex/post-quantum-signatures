@@ -1,0 +1,48 @@
+{
+  "id": "pr-49-5bd4267e0e66-ae5f73254775",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 49,
+  "head": "5bd4267e0e661b4a5178189fc8599e0130d94142",
+  "base": "e180c6cbe87d6edd7f24307dcb5f5899d313dcf1",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 49,
+      "head": "5bd4267e0e661b4a5178189fc8599e0130d94142",
+      "base": "e180c6cbe87d6edd7f24307dcb5f5899d313dcf1",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/two-use-achievability.json",
+      "submission_hash": "5962dda3210f0c4288f016bb1dec803fe51029505de72146d1a8f2093e1bfdee",
+      "wallet": "0x13AD5BEaB66c24461e848EdEAE7fa8092d6D1fE9",
+      "nonce": "e331b47796aeb6da72169953c00f550a",
+      "expires": 1796071155190,
+      "protocol_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
+    },
+    "signature": "0x533a9d5c5167b44ef436510f9d90722285fc2aa2f37af7562abaaf441bede0381cf0ecbf4783074d22edfe6dab248d83959e601ecba7fcee2839fa87f6588de11c"
+  },
+  "commentId": 7291026830,
+  "commentCreatedAt": "2026-11-30T20:30:16Z",
+  "transactions": {},
+  "startedAt": "2026-11-30T20:31:19.417Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x13AD5BEaB66c24461e848EdEAE7fa8092d6D1fE9",
+    "claimDigest": "ae5f73254775e6f667fb97eab3f9aaf1af56cc92874181ddcb1616667a06b1b7",
+    "pr": 49,
+    "commentId": 7291026830,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-11-30T20:31:20.899Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46506818972"
+}

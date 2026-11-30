@@ -58981,7 +58981,7 @@
     }
   },
   "startedAt": "2026-11-30T01:29:20.761Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x28bC8ef61cFd8b480CAB910be9340A1CF997Ab06",
@@ -59158,15 +59158,15 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T01:37:03.827Z",
+  "updatedAt": "2026-11-30T01:37:09.801Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46334842720",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1796002697,
     "digest": "86ac9d627e55889172e3c81bcb0f544f0040f3a0da832ab454625dc6f678e7d2",
     "evidence": {
       "artifact_hash": "1ea3bcb64d3ed2cd347a1a0d9f01b8e891769598baa418a0d4f0a234ed77dbe2",
@@ -59221,8 +59221,23 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "300",
+      "evidence_refs": [
+        "pr-19-7f6b880b763c-fd87900ebb67",
+        "pr-7-44ae19c2bf86-e7c37fb31c45",
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-15-c04068e715c6-df1e2f35cf1c",
+        "pr-16-af970dcdaef6-99ecc18a974d",
+        "pr-17-9f7f226d08b0-33b8cf615212"
+      ],
+      "novelty": 1,
+      "reason": "The submission introduces a genuinely new relaxation: a q-tolerant incomparable encoding model where comparable pairs are counted rather than forbidden. The main formal result (ChainTolerance.capacity_bound) states |F| ≤ C(n, n/2) + 2·q(F), which specializes to Sperner at q=0 and is proven in Lean 4 with a clean endpoints/antichain decomposition argument. The accompanying two-level construction with q = C(n,r+1)·(r+1) and no 3-chains provides a concrete example showing the relaxation can roughly double capacity. This is incremental to the repository: prior credited work (pr-7, pr-14, pr-15, pr-16, pr-17) treats incomparability as an exact condition and studies layer sizes, LYM averages, and verification budgets; none addresses bounded comparability as a relaxation of the security definition. The result is honestly scoped: the author notes the bound is elementary and far from the construction (not sharp), the model is purely combinatorial (no adaptive-adversary security theorem), and the Sperner theorem from Mathlib is credited. Limitations are real but acknowledged: only the two-position chain product (all w_i = 2), the upper bound is loose, and no cryptographic security proof is claimed. The novelty band is 1 because the q-tolerant framing and the explicit capacity_bound + two-level construction constitute a small but genuine new combinatorial contribution that complements rather than repackages the credited track. Significance is 1: the result is a clean, modest extension relevant to the research direction (studying relaxed incomparability for hash-chain encodings), but it does not resolve the full problem and provides no security theorem. Reusability is 1: the endpoints/antichain decomposition and the q-counting framework are simple enough to be reused in subsequent work on relaxed incomparability, though the loose bound limits immediate applicability.",
+      "reusability": 1,
+      "significance": 1
+    }
   },
   "reviewLinkHash": "0x85e2f519915b132400e597165447402e827f6b324c6e6656f7c0ba795be981e1"
 }

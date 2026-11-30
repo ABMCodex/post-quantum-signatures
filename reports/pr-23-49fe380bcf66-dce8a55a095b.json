@@ -165929,7 +165929,8 @@
         "method": "finalize",
         "argsSha256": "c490664ca80e2bbb632c0d13e0f103a9cad6285f1d02cf309bee8529c4169da7",
         "independent": false
-      }
+      },
+      "hash": "0x679a1535ad6e5fac9a04fb712de4207fb258239e0fd101a42f20240de19e563b"
     }
   },
   "startedAt": "2026-11-30T10:30:59.739Z",
@@ -166157,7 +166158,7 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T10:42:36.489Z",
+  "updatedAt": "2026-11-30T10:42:42.596Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46400244290",
   "record": {
     "adjudication_finished_round": 0,

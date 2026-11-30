@@ -102286,7 +102286,7 @@
     }
   },
   "startedAt": "2026-11-30T13:48:04.842Z",
-  "status": "submitted",
+  "status": "provisional",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0xd3AE61FfB0bE8781b1c32e13D0FF52C871B03188",
@@ -102496,15 +102496,15 @@
   "blockedConsensus": false,
   "error": "fetch failed",
   "temporaryFailure": true,
-  "updatedAt": "2026-11-30T13:55:46.660Z",
+  "updatedAt": "2026-11-30T13:55:51.318Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46431243243",
   "record": {
-    "adjudication_finished_round": -1,
-    "adjudication_started_round": -1,
+    "adjudication_finished_round": 0,
+    "adjudication_started_round": 0,
     "challenge_reviews": [],
     "challenges": [],
     "credited_points": "0",
-    "deadline": 0,
+    "deadline": 1796047143,
     "digest": "7d4c990fba032780631ebb1941ca100d6a515588ad8dc5dc1d18843259d441d5",
     "evidence": {
       "artifact_hash": "6700c44717da62bef5cc0d7ea7ad91dec35f804a742a82fa871e8fa3ad66eda8",
@@ -102569,8 +102569,21 @@
       "worker_commit": "7957c63a0d4ee6e88755c153c8b19348236ccf14"
     },
     "round": 0,
-    "status": "submitted",
-    "verdict": null
+    "status": "provisional",
+    "verdict": {
+      "accept": true,
+      "award": "600",
+      "evidence_refs": [
+        "pr-32-2038a7dd23a1-16bfcaeefbfd",
+        "pr-23-49fe380bcf66-dce8a55a095b",
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-7-44ae19c2bf86-e7c37fb31c45"
+      ],
+      "novelty": 2,
+      "reason": "Verified formal extension of credited PR #23 in PR #14's chain-product model. The genuinely new marginal work is the block-split/own-part transfer: cover and partition forms, a per-block antichain bound, the [16]^66 r=2 bound, and the r<=5 lower bounds requiring at least 65r+1 chains. This is useful incremental progress on limits for few-time deterministic hash-chain encodings. It is not discovery credit: the own-part argument is attributed to Erdos-Frankl-Furedi, and the definitions plus the key r=1 middle-layer bound are imported from credited PR #23. The result is confined to a zero-error combinatorial model and does not establish a complete security theorem or resolve the full objective. Reusability is moderate through the general split/cover lemmas and kernel-checked instances.",
+      "reusability": 2,
+      "significance": 2
+    }
   },
   "reviewLinkHash": "0x6c8f79c79a2f4171eae8668eb0c564dcac2da6af60ef78c6a583a25cc5125ee3"
 }

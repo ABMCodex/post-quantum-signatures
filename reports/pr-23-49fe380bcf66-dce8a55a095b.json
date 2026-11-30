@@ -225896,10 +225896,7 @@
     "verifier": "0x959fE608811EF31CFE38ebBCfC5B475F6931cd7f",
     "signature": "0x3a87184fde95fa69de2218c772d1c0c1e5e227d2d37726d569fa7c96edef4aa038f92bfa162f86348c4ff325742e00881011044f11880184088c20c9898d37a91b"
   },
-  "blockedConsensus": false,
-  "error": "fetch failed",
-  "temporaryFailure": true,
-  "updatedAt": "2026-11-30T10:51:32.657Z",
+  "updatedAt": "2026-11-30T10:51:38.592Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46400244290",
   "record": {
     "adjudication_finished_round": 0,
@@ -226123,5 +226120,23 @@
     "routing_revision": 0,
     "source_digest": "78f5e115fc15cb0044417189c8a3b10b30f62be1198481c143920d4ab22dc13f",
     "status": "settled"
-  }
+  },
+  "points": {
+    "impact_points": "33",
+    "initial_points": "1467",
+    "mode": "contribution points on this Intelligent Contract",
+    "note_points": "0",
+    "points": "1500",
+    "problem": "post-quantum-signatures",
+    "returned_points": "267",
+    "total_award_budgets": "3500",
+    "total_awarded": "3500",
+    "total_impact_points": "33",
+    "total_initial_points": "3467",
+    "total_note_points": "1200",
+    "total_reserved_points": "0",
+    "total_returned_points": "427",
+    "transferable": false
+  },
+  "completedAt": "2026-11-30T10:51:38.592Z"
 }

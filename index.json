@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Few-time limit for hash-chain encodings: r-cover-free families in [w]^k, and no two-time code for 2^256 digests on 66 chains of 16",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-14-0fe451f099e7-41005857ee53"
+      ],
       "report": "reports/pr-23-49fe380bcf66-dce8a55a095b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46400244290",
-      "updatedAt": "2026-11-30T10:35:45.807Z",
+      "updatedAt": "2026-11-30T10:35:50.447Z",
       "commentId": 7275633723,
       "needsResume": true
     },

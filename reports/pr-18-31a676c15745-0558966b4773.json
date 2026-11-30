@@ -33,7 +33,7 @@
   "commentCreatedAt": "2026-11-30T23:40:58Z",
   "transactions": {},
   "startedAt": "2026-11-30T23:44:27.122Z",
-  "status": "verifying",
+  "status": "invalid",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x642F3d6E9156604639fe88822280049234E7E01A",
@@ -43,6 +43,9 @@
     "submitted": true,
     "retries": []
   },
-  "updatedAt": "2026-11-30T23:44:34.171Z",
-  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46538774643"
+  "updatedAt": "2026-11-30T23:46:45.891Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46538774643",
+  "blockedConsensus": false,
+  "error": "Proof verifier rejected: Isolated verifier rejected: Isolated stage rejected input: Proof reference reduction budget exceeded",
+  "temporaryFailure": false
 }

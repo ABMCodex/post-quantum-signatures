@@ -6,7 +6,7 @@
   "configBranch": "main",
   "protocol": {
     "repository": "MuncleUscles/pnp.fun",
-    "commit": "26a150ed745004078864b9818e06dec65eb2c832"
+    "commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7"
   },
   "policy": {
     "path": ".open-math/open-policy.json",

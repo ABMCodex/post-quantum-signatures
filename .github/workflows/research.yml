@@ -48,7 +48,8 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 26a150ed745004078864b9818e06dec65eb2c832
+          ref: 5c34c5d6d50e8e4da0932cbbf3d692315ea662f7
+          fetch-depth: 2
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -90,16 +91,36 @@ jobs:
         env:
           OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Load the configuration for claims signed with the previous verifier
+        if: steps.claim.outputs.comment_id == ''
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 17f13de055942ef09769d2e92564e10b473f285c
+          path: previous-problem
+          persist-credentials: false
+      - name: Select a claim bound to the previous verifier
+        if: steps.claim.outputs.comment_id == ''
+        id: previous
+        env:
+          OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
+          OPEN_MATH_PROBLEM_DIR: ${{ github.workspace }}/previous-problem
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git switch --detach 26a150ed745004078864b9818e06dec65eb2c832
+          node ../review/github/open-select.mjs
       - name: Build pinned isolated Lean
-        if: steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false'
+        if: >-
+          (steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false') ||
+          (steps.previous.outputs.comment_id != '' && steps.previous.outputs.needs_lean != 'false')
         run: bash github/build-full-lean.sh
       - name: Verify and implement GenLayer's final decision
-        if: steps.claim.outputs.comment_id != ''
+        if: steps.claim.outputs.comment_id != '' || steps.previous.outputs.comment_id != ''
         run: node ../review/github/open-worker.mjs
         env:
           OPEN_MATH_VERIFIER_DIR: ${{ github.workspace }}/protocol
-          REVIEW_RETRY_HASH: ${{ steps.claim.outputs.retry_hash }}
-          CLAIM_COMMENT_ID: ${{ steps.claim.outputs.comment_id }}
+          OPEN_MATH_PROBLEM_DIR: ${{ steps.previous.outputs.comment_id && format('{0}/previous-problem', github.workspace) || format('{0}/problem', github.workspace) }}
+          REVIEW_RETRY_HASH: ${{ steps.claim.outputs.retry_hash || steps.previous.outputs.retry_hash }}
+          CLAIM_COMMENT_ID: ${{ steps.claim.outputs.comment_id || steps.previous.outputs.comment_id }}
           GITHUB_TOKEN: ${{ github.token }}
           VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
           EXECUTOR_SIGNING_KEY: ${{ secrets.EXECUTOR_SIGNING_KEY }}

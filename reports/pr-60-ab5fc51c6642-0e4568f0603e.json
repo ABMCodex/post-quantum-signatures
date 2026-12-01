@@ -1,0 +1,48 @@
+{
+  "id": "pr-60-ab5fc51c6642-0e4568f0603e",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 60,
+  "head": "ab5fc51c6642d196bcab5b8727250339b917d89c",
+  "base": "396760d0ef3a65a732e3aafadb5cca4aec77f640",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 60,
+      "head": "ab5fc51c6642d196bcab5b8727250339b917d89c",
+      "base": "396760d0ef3a65a732e3aafadb5cca4aec77f640",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/online-merkle-minimum.json",
+      "submission_hash": "ab7ba09772738ef9c8684491e8cc023e5784b169da2ae19d3dc0eec65913fe19",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "nonce": "8882068b650c4889e85e4e31a8b38d7d",
+      "expires": 1796159517568,
+      "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7"
+    },
+    "signature": "0x1b64e4500ee2e0b5c5d26e51eaf59ec045961aabcc00b3d5dacd4a581e2857df01678c2b575c51d68494aa6b72c9ed8345c3eec7cd531d92bb22b0f3df18b8b71c"
+  },
+  "commentId": 7325664220,
+  "commentCreatedAt": "2026-12-01T21:02:58Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T21:05:48.713Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+    "claimDigest": "0e4568f0603eb8a71434fb11c77635096cc25ef535ae780adfea52e3dc31339a",
+    "pr": 60,
+    "commentId": 7325664220,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T21:05:50.528Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46744528277"
+}

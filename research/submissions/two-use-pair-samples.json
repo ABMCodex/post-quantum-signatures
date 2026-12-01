@@ -73,7 +73,7 @@
   "evidence": {
     "kind": "formal",
     "artifact_path": "research/artifacts/two-use-pair-samples.json",
-    "reproduce": "Assemble the dependency-free artifact and kernel-check GridSamples.pair_samples. Inspect the returned SampleData fields for the population size, all three slice counts and the pointwise rank identity. The exact two-use assumption appears in PrivateExtraction.TwoCoverFree. The exact artifact has SHA-256 5062616f0daaf364455f05a360a107619ca0a31eea46d4f8567d2419a391700b."
+    "reproduce": "Assemble the dependency-free artifact and kernel-check GridSamples.pair_samples. Inspect the returned SampleData fields for the population size, all three slice counts and the pointwise rank identity. The exact two-use assumption appears in PrivateExtraction.TwoCoverFree. The exact artifact has SHA-256 8f7967f1f1255944b6d665dcf59fa0ce5048c7f1e18128f4b20e48ef1317cb3b."
   },
   "dependencies": [],
   "attribution": {

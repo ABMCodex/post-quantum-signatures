@@ -13,13 +13,15 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Bound verification and signing work for a fixed 559-chain two-use encoder",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-53-dafcaaf6ebd4-98e7fd214553"
+      ],
       "report": "reports/pr-57-e0959c15315e-a9b4363cb905.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46739296813",
-      "updatedAt": "2026-12-01T20:37:31.829Z",
+      "updatedAt": "2026-12-01T20:37:36.654Z",
       "commentId": 7324925038,
       "needsResume": true
     },

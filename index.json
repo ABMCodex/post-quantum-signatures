@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "All-layer average-cost lower bound for incomparable hash-chain encodings below a full layer (Theorem 1A of note pr-17), machine-checked on [w]^k",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-66-e58a0ba20cb7-f7fef0bca057.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46705499024",
-      "updatedAt": "2026-12-01T17:59:57.291Z",
+      "updatedAt": "2026-12-01T18:00:02.882Z",
       "commentId": 7319615206,
       "needsResume": true
     },

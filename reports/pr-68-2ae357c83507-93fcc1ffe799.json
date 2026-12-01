@@ -1,0 +1,48 @@
+{
+  "id": "pr-68-2ae357c83507-93fcc1ffe799",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 68,
+  "head": "2ae357c835079ec12e134af3654cdc9a27b59f26",
+  "base": "58623fa4e6dca83c5d62cc2945190609bc31a76a",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 68,
+      "head": "2ae357c835079ec12e134af3654cdc9a27b59f26",
+      "base": "58623fa4e6dca83c5d62cc2945190609bc31a76a",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/explicit-three-use-encoder.json",
+      "submission_hash": "1aedf3fb8015cff99dcb950b5e82ce1ac98b71cd78d2426f7e37a5e8b2b64684",
+      "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+      "nonce": "fee57a4a0c0dde19ef4396b5ae9a00e6",
+      "expires": 1796152793850,
+      "protocol_commit": "26a150ed745004078864b9818e06dec65eb2c832"
+    },
+    "signature": "0x6b74138bab8c475e921530a8759e7f991c725a2db0e9338c79cbc1796ba2de481734f40e4418de02ff7757290562655ee8f78d6b43e9c9b776f70bfc60d9e03e1c"
+  },
+  "commentId": 7322344632,
+  "commentCreatedAt": "2026-12-01T19:11:01Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T19:14:10.612Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+    "claimDigest": "93fcc1ffe799941ed63187175c24e724c1c1c0c03e41cab4dba0718befed1979",
+    "pr": 68,
+    "commentId": 7322344632,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T19:14:12.329Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46723387188"
+}

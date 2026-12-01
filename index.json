@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-66-e58a0ba20cb7-f7fef0bca057",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-14-0fe451f099e7-41005857ee53",
+            "points": "33",
+            "reason": "The verified proof substantively reuses this artifact: lc_Z supplies the layer-ratio inequalities in pf, and Contribution.result.1 supplies the LYM inequality in lym_enc used by the final summation. Layer positivity and the rank/cost identities also discharge necessary hypotheses. This saves rebuilding a substantial formal foundation. The reused mathematics is classical and replaceable by equivalent LYM and log-concavity infrastructure, so it merits modest infrastructure impact, without discovery credit. The downstream fractional-regime chord bound is a meaningful extension, but the evidence does not establish impact beyond band1."
+          }
+        ],
+        "reason": "Award one band, paying 33 points from the downstream result's existing 100-point reserve. The evidence demonstrates actual mathematical reuse rather than citation or import alone. The earlier artifact establishes a general foundation, while the downstream proof adds an all-layer fractional bound; their overlap does not establish artificial splitting, circular attribution, or duplicate awards. Identity arrangements have no effect on this assessment. The remaining 67 reserve points return to the downstream contributor; the existing 400-point upfront payout and fixed 500-point total budget remain unchanged. No recursive propagation occurs."
+      },
       "dependencies": [
         "pr-14-0fe451f099e7-41005857ee53"
       ],
       "report": "reports/pr-66-e58a0ba20cb7-f7fef0bca057.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46705499024",
-      "updatedAt": "2026-12-01T18:08:43.471Z",
+      "updatedAt": "2026-12-01T18:08:49.737Z",
       "commentId": 7319615206,
       "needsResume": true
     },

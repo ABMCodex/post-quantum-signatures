@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "A shared chain vector for a batch always costs more than one signature: Lean proof of the pr-15 aggregation limit for every 442-cutoff encoder",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-65-e8cc903eaf4c-2e62863c1adc.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46686831734",
-      "updatedAt": "2026-12-01T16:18:25.996Z",
+      "updatedAt": "2026-12-01T16:18:34.373Z",
       "commentId": 7316999062,
       "needsResume": true
     },

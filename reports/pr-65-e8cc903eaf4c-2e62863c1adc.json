@@ -108279,7 +108279,1398 @@
         "argsSha256": "24da7e44a7e2ef3d257473049e653ed7140da80978466a0833d963e39cd6b61a",
         "independent": false
       },
-      "hash": "0xb85874dca585731737446026c8eaf70a1ce1a3d5579ec4d39db3f0f965ff84b9"
+      "hash": "0xb85874dca585731737446026c8eaf70a1ce1a3d5579ec4d39db3f0f965ff84b9",
+      "receipt": {
+        "hash": "0xb85874dca585731737446026c8eaf70a1ce1a3d5579ec4d39db3f0f965ff84b9",
+        "from_address": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8",
+        "to_address": "0xEC885d69e74De9509938aAa732d1675161299E58",
+        "data": {
+          "calldata": {
+            "base64": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+            "raw": [
+              22,
+              0,
+              68,
+              102,
+              105,
+              110,
+              97,
+              108,
+              105,
+              122,
+              101,
+              4,
+              97,
+              114,
+              103,
+              115,
+              21,
+              252,
+              1,
+              112,
+              114,
+              45,
+              54,
+              53,
+              45,
+              101,
+              56,
+              99,
+              99,
+              57,
+              48,
+              51,
+              101,
+              97,
+              102,
+              52,
+              99,
+              45,
+              50,
+              101,
+              54,
+              50,
+              56,
+              54,
+              51,
+              99,
+              49,
+              97,
+              100,
+              99,
+              1
+            ],
+            "readable": "{\"\":\"finalize\"\"args\":[\"pr-65-e8cc903eaf4c-2e62863c1adc\",0,]}"
+          },
+          "fee_value": "150000000000015529",
+          "salt_nonce": 0,
+          "user_value": 0,
+          "valid_until": 1796145469,
+          "fee_accounting": {
+            "sender": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8",
+            "source": "submission",
+            "status": "settled",
+            "refunds": [
+              {
+                "amount": "149921372000014471",
+                "reason": "finalized",
+                "message": 0,
+                "primary": "149921372000014471",
+                "appealBond": 0
+              }
+            ],
+            "top_ups": [
+              {
+                "amount": "150000000000015529",
+                "sender": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8",
+                "messageFees": 0,
+                "primaryAmount": "150000000000015529",
+                "feesDistribution": {
+                  "rotations": [
+                    5
+                  ],
+                  "appealRounds": 0,
+                  "totalMessageFees": 0,
+                  "executionConsumed": 0,
+                  "receiptFeeMaxGasPrice": 300000000,
+                  "storageFeeMaxGasPrice": 300000000,
+                  "maxPriceGenPerTimeUnit": 2,
+                  "executionBudgetPerRound": "25000000000000000",
+                  "leaderTimeunitsAllocation": 100,
+                  "validatorTimeunitsAllocation": 200
+                }
+              }
+            ],
+            "version": 2,
+            "user_value": 0,
+            "appeal_bonds": [],
+            "contributions": [
+              {
+                "amount": "150000000000015529",
+                "message": 0,
+                "overlay": 2329,
+                "primary": "150000000000013200",
+                "depositor": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8"
+              }
+            ],
+            "locked_prices": {
+              "genPerTimeUnit": 1,
+              "receiptGasPrice": 250000000,
+              "storageUnitPrice": 250000000
+            },
+            "paid_fee_value": "150000000000015529",
+            "total_refunded": "149921372000014471",
+            "policy_snapshot": {
+              "intrinsic_gas": 21000,
+              "extra_exec_gas": 210000,
+              "gen_per_time_unit": 1,
+              "receipt_gas_price": 250000000,
+              "storage_unit_price": 250000000,
+              "bootloader_overhead": 60000,
+              "max_messages_per_tx": 0,
+              "gas_per_changed_slot": 1000,
+              "max_commit_timeunits": 600,
+              "max_eq_outputs_bytes": 0,
+              "min_commit_timeunits": 30,
+              "calldata_gas_per_byte": 16,
+              "max_propose_timeunits": 600,
+              "min_propose_timeunits": 30,
+              "receipt_wrapper_bytes": 1024,
+              "time_unit_overlay_bps": 1500,
+              "max_allocated_messages": 20,
+              "min_external_gas_limit": 0,
+              "fixed_message_reveal_gas": 100000,
+              "fixed_propose_receipt_gas": 210000,
+              "max_allocation_tree_depth": 5,
+              "default_external_gas_limit": 500000,
+              "max_submitted_messages_bytes": 0,
+              "enforce_v06_submission_config": 1
+            },
+            "fees_distribution": {
+              "rotations": [
+                5
+              ],
+              "appealRounds": 0,
+              "totalMessageFees": 0,
+              "executionConsumed": 0,
+              "receiptFeeMaxGasPrice": 300000000,
+              "storageFeeMaxGasPrice": 300000000,
+              "maxPriceGenPerTimeUnit": 2,
+              "executionBudgetPerRound": "25000000000000000",
+              "leaderTimeunitsAllocation": 100,
+              "validatorTimeunitsAllocation": 200
+            },
+            "primary_fee_spent": 78628000001058,
+            "settlement_reason": "finalized",
+            "settlement_rounds": [
+              {
+                "rule": "normal",
+                "round": 0,
+                "outcome": "Accepted",
+                "rotations": 0,
+                "timeUnitAmount": 900
+              }
+            ],
+            "actual_final_round": 0,
+            "appeal_bonds_total": 0,
+            "message_fee_budget": 0,
+            "primary_fee_budget": "150000000000015529",
+            "required_fee_value": "150000000000015529",
+            "allocation_consumed": {},
+            "appeal_profit_spent": 0,
+            "funding_overlay_bps": 1500,
+            "message_allocations": [],
+            "appeal_funding_total": 0,
+            "execution_fee_report": {
+              "messageFees": {
+                "budget": 0,
+                "remaining": 0,
+                "meteringDelta": 0,
+                "declaredConsumed": 0,
+                "declaredRefunded": 0,
+                "genvmMeteredConsumed": 0
+              },
+              "genvmBuckets": {
+                "layout": "genvm-v0.3",
+                "buckets": [
+                  {
+                    "name": "execution",
+                    "unit": "fee",
+                    "index": 0,
+                    "consumed": 0
+                  },
+                  {
+                    "name": "message",
+                    "unit": "fee",
+                    "index": 1,
+                    "consumed": 0
+                  },
+                  {
+                    "name": "nondeterministicOutputBytes",
+                    "unit": "bytes",
+                    "index": 2,
+                    "consumed": 0
+                  },
+                  {
+                    "name": "submittedMessageBytes",
+                    "unit": "bytes",
+                    "index": 3,
+                    "consumed": 0
+                  },
+                  {
+                    "name": "submittedMessageCount",
+                    "unit": "count",
+                    "index": 4,
+                    "consumed": 0
+                  }
+                ],
+                "message": 0,
+                "execution": 0,
+                "totalExecution": 0,
+                "totalWithMessage": 0,
+                "submittedMessageBytes": 0,
+                "submittedMessageCount": 0,
+                "executionBudgetOverrun": 0,
+                "executionBudgetExceeded": false,
+                "executionBudgetPerRound": "25000000000000000",
+                "executionBudgetRemaining": "25000000000000000",
+                "nondeterministicOutputBytes": 0
+              },
+              "proposalReceipt": {
+                "fee": 78628000000000,
+                "estimatedGas": 314512,
+                "receiptBytes": 1032,
+                "eqBlocksOutputsLength": 8
+              },
+              "receiptGasPrice": 250000000,
+              "executionMetering": {
+                "chargeableExecutionFee": 78628000000000,
+                "genvmReportedExecution": 0,
+                "genvmDeltaFromChargeable": -78628000000000
+              },
+              "totalEstimatedFee": 78628000000000,
+              "chargeableExecution": {
+                "layout": "consensus-chargeable",
+                "buckets": [
+                  {
+                    "name": "receipt",
+                    "unit": "fee",
+                    "index": 0,
+                    "consumed": 78628000000000
+                  },
+                  {
+                    "name": "storage",
+                    "unit": "fee",
+                    "index": 1,
+                    "consumed": 0
+                  }
+                ],
+                "receipt": 78628000000000,
+                "storage": 0,
+                "totalExecution": 78628000000000,
+                "totalWithMessage": 78628000000000,
+                "executionBudgetOverrun": 0,
+                "executionBudgetExceeded": false,
+                "executionBudgetPerRound": "25000000000000000",
+                "executionBudgetRemaining": "24921372000000000"
+              },
+              "historicalReceiptFees": {
+                "attempts": [
+                  {
+                    "round": 0,
+                    "attempt": 0,
+                    "receiptFee": 78628000000000,
+                    "leaderTimeout": false,
+                    "receiptGasPrice": 250000000,
+                    "deterministicViolation": false
+                  }
+                ],
+                "totalExecution": 78628000000000,
+                "finalStorageFee": 0,
+                "receiptFeeTotal": 78628000000000
+              },
+              "totalStudioMeteredFee": 78852000000000
+            },
+            "message_fee_consumed": 0,
+            "message_fee_refunded": 0,
+            "primary_fee_refunded": "149921372000014471",
+            "primary_fee_required": "150000000000015529",
+            "selection_pool_count": 20,
+            "message_phase_emitted": {
+              "accepted": true,
+              "finalized": true
+            },
+            "message_value_effects": {},
+            "execution_budget_total": "150000000000000000",
+            "execution_fee_consumed": 78628000000000,
+            "fee_refund_settlements": [
+              {
+                "amount": "149921372000012300",
+                "source": "primary-fifo",
+                "recipient": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8"
+              },
+              {
+                "amount": 2171,
+                "source": "overlay-fifo",
+                "recipient": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8"
+              }
+            ],
+            "recommended_fee_preset": {
+              "source": "simulation",
+              "feeValue": 566121600015529,
+              "observed": {
+                "executionFee": 78628000000000,
+                "messageFeeBudget": 0,
+                "totalEstimatedFee": 78628000000000,
+                "declaredMessageFees": 0,
+                "totalStudioMeteredFee": 78852000000000,
+                "genvmExecutionRequired": 0,
+                "externalMessageReserved": 0
+              },
+              "paddingBps": 12000,
+              "distribution": {
+                "rotations": [
+                  5
+                ],
+                "appealRounds": 0,
+                "totalMessageFees": 0,
+                "executionConsumed": 0,
+                "receiptFeeMaxGasPrice": 300000000,
+                "storageFeeMaxGasPrice": 300000000,
+                "maxPriceGenPerTimeUnit": 2,
+                "executionBudgetPerRound": 94353600000000,
+                "leaderTimeunitsAllocation": 100,
+                "validatorTimeunitsAllocation": 200
+              },
+              "messageBudgetMode": "current",
+              "messageAllocations": [],
+              "numOfInitialValidators": 5
+            },
+            "appeal_bond_settlements": [],
+            "appeal_profit_requested": 0,
+            "external_message_events": [],
+            "genvm_fee_bucket_report": {
+              "layout": "genvm-v0.3",
+              "buckets": [
+                {
+                  "name": "execution",
+                  "unit": "fee",
+                  "index": 0,
+                  "consumed": 0
+                },
+                {
+                  "name": "message",
+                  "unit": "fee",
+                  "index": 1,
+                  "consumed": 0
+                },
+                {
+                  "name": "nondeterministicOutputBytes",
+                  "unit": "bytes",
+                  "index": 2,
+                  "consumed": 0
+                },
+                {
+                  "name": "submittedMessageBytes",
+                  "unit": "bytes",
+                  "index": 3,
+                  "consumed": 0
+                },
+                {
+                  "name": "submittedMessageCount",
+                  "unit": "count",
+                  "index": 4,
+                  "consumed": 0
+                }
+              ],
+              "message": 0,
+              "execution": 0,
+              "totalExecution": 0,
+              "totalWithMessage": 0,
+              "submittedMessageBytes": 0,
+              "submittedMessageCount": 0,
+              "executionBudgetOverrun": 0,
+              "executionBudgetExceeded": false,
+              "executionBudgetPerRound": "25000000000000000",
+              "executionBudgetRemaining": "25000000000000000",
+              "nondeterministicOutputBytes": 0
+            },
+            "time_unit_overlay_spent": 158,
+            "untracked_contributions": 0,
+            "activation_prices_locked": true,
+            "message_effect_delivered": {},
+            "selection_pool_addresses": [
+              "0x5e880d85a70de78ddef86236d57c42e73f560615",
+              "0xbe58b43df1d991e054f743cc5571dd7029f3b888",
+              "0x6dc61b906f74f44612c5545b0b79486133b3556d",
+              "0xe74a9088ad4d6dbf3c8cabcc0b91072d2a8c8afa",
+              "0xee46b9dc4c860149b1d140840284e5374854e746",
+              "0x23a15a452f19d1b616276fedc5b8b51d69082959",
+              "0x813890bc5bedeb4f5437570962379f04738f18cb",
+              "0x6fe9de3d0adc76d6416a13cd8107aae49a3cf98f",
+              "0x88e148da14d45c5a5dd2db25e776ebcbce0df539",
+              "0x725ab89db6a9dd886ba71bc5e63a01070c325be3",
+              "0xe358f855c96d8e7243836cf986eb037175b9467e",
+              "0x21e4f7ba6ec0fbf70c019fbc0f9a797c3ed1f969",
+              "0x240d2d7c8df220110c26cfffc532479319cca0dc",
+              "0x19a02f95418a6c76091cda37c4fc542ca82805c9",
+              "0x1b490819e040562a5fb40cd64b1c70d4419c38d1",
+              "0x5744305308d62592b7de585e1999c4ea51e03c29",
+              "0x534af64ffb6796bc69abf4c26c50788f1ffafe56",
+              "0x62718fbdf0509a398aa525c152d60c1f7a9d33d3",
+              "0x22eda431b7fbc1216bae3b077a78c973a8719c58",
+              "0x4eead269a60bb89c98a23c1bcd0bd101cafd90e0"
+            ],
+            "time_unit_overlay_budget": 2329,
+            "active_message_generation": {
+              "novelty": [],
+              "messages": [],
+              "occurrences": [],
+              "acceptanceDispatched": true,
+              "acceptanceDispatchRequired": true
+            },
+            "appeal_bonds_payout_total": 0,
+            "message_allocation_policy": "open",
+            "num_of_initial_validators": 5,
+            "storage_fee_dust_refunded": 0,
+            "genvm_fee_consumed_buckets": {
+              "message_fee": 0,
+              "nondet_outputs": 0,
+              "execution_data_gas": 0,
+              "submitted_messages": 0,
+              "submitted_messages_count": 0
+            },
+            "genvm_message_fee_consumed": 0,
+            "message_consumption_events": [
+              {
+                "consumed": 0,
+                "remaining": 0,
+                "internalConsumed": 0,
+                "externalReimbursed": 0
+              }
+            ],
+            "message_effect_descriptors": {},
+            "appeal_bond_sender_refunded": 0,
+            "storage_fee_recipient_count": 5,
+            "time_unit_overlay_requested": 158,
+            "external_message_fee_payouts": [],
+            "external_message_fee_settled": 0,
+            "untracked_contribution_pools": {},
+            "external_message_fee_reserved": 0,
+            "historical_execution_attempts": [
+              {
+                "round": 0,
+                "attempt": 0,
+                "receiptFee": 78628000000000,
+                "leaderTimeout": false,
+                "receiptGasPrice": 250000000,
+                "deterministicViolation": false
+              }
+            ],
+            "appeal_charge_surplus_refunded": 0,
+            "execution_fee_consumed_buckets": [
+              78628000000000,
+              0
+            ],
+            "external_message_fee_remainder": 0,
+            "message_allocations_restricted": false,
+            "external_message_fee_reimbursed": 0,
+            "message_fees_recorded_at_reveal": true,
+            "time_unit_overlay_settlement_bps": 1500
+          },
+          "fees_distribution": {
+            "rotations": [
+              5
+            ],
+            "appealRounds": 0,
+            "totalMessageFees": 0,
+            "executionConsumed": 0,
+            "receiptFeeMaxGasPrice": 300000000,
+            "storageFeeMaxGasPrice": 300000000,
+            "maxPriceGenPerTimeUnit": 2,
+            "executionBudgetPerRound": "25000000000000000",
+            "leaderTimeunitsAllocation": 100,
+            "validatorTimeunitsAllocation": 200
+          },
+          "message_allocations_count": 0
+        },
+        "status": 7,
+        "txExecutionResult": 1,
+        "txExecutionResultName": "FINISHED_WITH_RETURN",
+        "fees": {
+          "deposit": "150000000000015529",
+          "userValue": "0",
+          "distribution": {
+            "leaderTimeunitsAllocation": "100",
+            "validatorTimeunitsAllocation": "200",
+            "appealRounds": "0",
+            "executionBudgetPerRound": "25000000000000000",
+            "totalMessageFees": "0",
+            "rotations": [
+              "5"
+            ],
+            "maxPriceGenPerTimeUnit": "2",
+            "storageFeeMaxGasPrice": "300000000",
+            "receiptFeeMaxGasPrice": "300000000"
+          },
+          "locked": {
+            "genPerTimeUnit": "1",
+            "storageUnitPrice": "250000000",
+            "receiptGasPrice": "250000000"
+          },
+          "consumed": {
+            "executionConsumed": "78628000000000",
+            "storageFeeUsed": "0",
+            "messageFeesConsumed": "0",
+            "messageFeesBudgetTotal": "0",
+            "leaderTimeunitsUsed": "1",
+            "validatorTimeunitsUsed": "4",
+            "perRound": [
+              {
+                "round": 0,
+                "consensusRound": "Accepted",
+                "leaderTimeunits": "1",
+                "validatorTimeunits": "4",
+                "maxValidatorTimeunits": "1"
+              }
+            ]
+          }
+        },
+        "result": 1,
+        "consensus_data": {
+          "votes": {
+            "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+            "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+            "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+            "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+            "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+          },
+          "validators": [
+            {
+              "mode": "validator",
+              "vote": "agree",
+              "result": "AAA=",
+              "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+              "gas_used": 0,
+              "genvm_result": {
+                "stderr": "",
+                "stdout": "",
+                "raw_error": null,
+                "error_code": null,
+                "error_description": null,
+                "data_fees_consumed": {
+                  "message_fee": 0,
+                  "nondet_outputs": 0,
+                  "execution_data_gas": 0,
+                  "submitted_messages": 0,
+                  "submitted_messages_count": 0
+                },
+                "data_fees_remaining": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                },
+                "data_fee_bucket_totals": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                }
+              },
+              "nondet_disagree": null,
+              "processing_time": 781,
+              "execution_result": "SUCCESS",
+              "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+              "pending_transactions": []
+            },
+            {
+              "mode": "validator",
+              "vote": "agree",
+              "result": "AAA=",
+              "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+              "gas_used": 0,
+              "genvm_result": {
+                "stderr": "",
+                "stdout": "",
+                "raw_error": null,
+                "error_code": null,
+                "error_description": null,
+                "data_fees_consumed": {
+                  "message_fee": 0,
+                  "nondet_outputs": 0,
+                  "execution_data_gas": 0,
+                  "submitted_messages": 0,
+                  "submitted_messages_count": 0
+                },
+                "data_fees_remaining": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                },
+                "data_fee_bucket_totals": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                }
+              },
+              "nondet_disagree": null,
+              "processing_time": 774,
+              "execution_result": "SUCCESS",
+              "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+              "pending_transactions": []
+            },
+            {
+              "mode": "validator",
+              "vote": "agree",
+              "result": "AAA=",
+              "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+              "gas_used": 0,
+              "genvm_result": {
+                "stderr": "",
+                "stdout": "",
+                "raw_error": null,
+                "error_code": null,
+                "error_description": null,
+                "data_fees_consumed": {
+                  "message_fee": 0,
+                  "nondet_outputs": 0,
+                  "execution_data_gas": 0,
+                  "submitted_messages": 0,
+                  "submitted_messages_count": 0
+                },
+                "data_fees_remaining": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                },
+                "data_fee_bucket_totals": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                }
+              },
+              "nondet_disagree": null,
+              "processing_time": 761,
+              "execution_result": "SUCCESS",
+              "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+              "pending_transactions": []
+            },
+            {
+              "mode": "validator",
+              "vote": "idle",
+              "result": "AmlkbGU=",
+              "calldata": "",
+              "gas_used": 0,
+              "genvm_result": {
+                "stderr": "Validator execution cancelled after quorum",
+                "stdout": "",
+                "raw_error": {
+                  "fatal": false,
+                  "causes": [
+                    "VALIDATOR_QUORUM_REACHED"
+                  ]
+                },
+                "error_code": "CONSENSUS_VALIDATOR_QUORUM_REACHED"
+              },
+              "nondet_disagree": null,
+              "processing_time": 0,
+              "execution_result": "ERROR",
+              "contract_state_hash": null,
+              "pending_transactions": []
+            }
+          ],
+          "leader_receipt": [
+            {
+              "mode": "leader",
+              "vote": null,
+              "result": {
+                "raw": "AAA=",
+                "status": "return",
+                "payload": {
+                  "raw": [
+                    0
+                  ],
+                  "readable": "null"
+                }
+              },
+              "calldata": {
+                "base64": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                "raw": [
+                  22,
+                  0,
+                  68,
+                  102,
+                  105,
+                  110,
+                  97,
+                  108,
+                  105,
+                  122,
+                  101,
+                  4,
+                  97,
+                  114,
+                  103,
+                  115,
+                  21,
+                  252,
+                  1,
+                  112,
+                  114,
+                  45,
+                  54,
+                  53,
+                  45,
+                  101,
+                  56,
+                  99,
+                  99,
+                  57,
+                  48,
+                  51,
+                  101,
+                  97,
+                  102,
+                  52,
+                  99,
+                  45,
+                  50,
+                  101,
+                  54,
+                  50,
+                  56,
+                  54,
+                  51,
+                  99,
+                  49,
+                  97,
+                  100,
+                  99,
+                  1
+                ],
+                "readable": "{\"\":\"finalize\"\"args\":[\"pr-65-e8cc903eaf4c-2e62863c1adc\",0,]}"
+              },
+              "gas_used": 0,
+              "eq_outputs": {},
+              "genvm_result": {
+                "stderr": "",
+                "stdout": "",
+                "raw_error": null,
+                "error_code": null,
+                "error_description": null,
+                "data_fees_consumed": {
+                  "message_fee": 0,
+                  "nondet_outputs": 0,
+                  "execution_data_gas": 0,
+                  "submitted_messages": 0,
+                  "submitted_messages_count": 0
+                },
+                "data_fees_remaining": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                },
+                "fee_policy_snapshot": {
+                  "intrinsic_gas": 21000,
+                  "extra_exec_gas": 210000,
+                  "gen_per_time_unit": 1,
+                  "receipt_gas_price": 250000000,
+                  "storage_unit_price": 250000000,
+                  "bootloader_overhead": 60000,
+                  "max_messages_per_tx": 0,
+                  "gas_per_changed_slot": 1000,
+                  "max_commit_timeunits": 600,
+                  "max_eq_outputs_bytes": 0,
+                  "min_commit_timeunits": 30,
+                  "calldata_gas_per_byte": 16,
+                  "max_propose_timeunits": 600,
+                  "min_propose_timeunits": 30,
+                  "receipt_wrapper_bytes": 1024,
+                  "time_unit_overlay_bps": 1500,
+                  "max_allocated_messages": 20,
+                  "min_external_gas_limit": 0,
+                  "fixed_message_reveal_gas": 100000,
+                  "fixed_propose_receipt_gas": 210000,
+                  "max_allocation_tree_depth": 5,
+                  "default_external_gas_limit": 500000,
+                  "max_submitted_messages_bytes": 0,
+                  "enforce_v06_submission_config": 1
+                },
+                "data_fee_bucket_totals": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                }
+              },
+              "nondet_disagree": null,
+              "processing_time": 492,
+              "execution_result": "SUCCESS",
+              "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+              "pending_transactions": []
+            },
+            {
+              "mode": "validator",
+              "vote": "agree",
+              "result": {
+                "raw": "AAA=",
+                "status": "return",
+                "payload": {
+                  "raw": [
+                    0
+                  ],
+                  "readable": "null"
+                }
+              },
+              "calldata": {
+                "base64": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                "raw": [
+                  22,
+                  0,
+                  68,
+                  102,
+                  105,
+                  110,
+                  97,
+                  108,
+                  105,
+                  122,
+                  101,
+                  4,
+                  97,
+                  114,
+                  103,
+                  115,
+                  21,
+                  252,
+                  1,
+                  112,
+                  114,
+                  45,
+                  54,
+                  53,
+                  45,
+                  101,
+                  56,
+                  99,
+                  99,
+                  57,
+                  48,
+                  51,
+                  101,
+                  97,
+                  102,
+                  52,
+                  99,
+                  45,
+                  50,
+                  101,
+                  54,
+                  50,
+                  56,
+                  54,
+                  51,
+                  99,
+                  49,
+                  97,
+                  100,
+                  99,
+                  1
+                ],
+                "readable": "{\"\":\"finalize\"\"args\":[\"pr-65-e8cc903eaf4c-2e62863c1adc\",0,]}"
+              },
+              "gas_used": 0,
+              "genvm_result": {
+                "stderr": "",
+                "stdout": "",
+                "raw_error": null,
+                "error_code": null,
+                "error_description": null,
+                "data_fees_consumed": {
+                  "message_fee": 0,
+                  "nondet_outputs": 0,
+                  "execution_data_gas": 0,
+                  "submitted_messages": 0,
+                  "submitted_messages_count": 0
+                },
+                "data_fees_remaining": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                },
+                "data_fee_bucket_totals": {
+                  "message_fee": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "nondet_outputs": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "execution_data_gas": "25000000000000000",
+                  "submitted_messages": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+                  "submitted_messages_count": 20
+                }
+              },
+              "nondet_disagree": null,
+              "processing_time": 782,
+              "execution_result": "SUCCESS",
+              "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+              "pending_transactions": []
+            }
+          ]
+        },
+        "gaslimit": 84,
+        "nonce": 84,
+        "r": null,
+        "s": null,
+        "created_at": "2026-12-01T16:17:49.976995+00:00",
+        "leader_only": false,
+        "execution_mode": "NORMAL",
+        "origin_address": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8",
+        "triggered_by": null,
+        "triggered_on": null,
+        "triggered_transactions": [],
+        "appealed": false,
+        "timestamp_awaiting_finalization": 1796141873,
+        "appeal_failed": 0,
+        "appeal_undetermined": false,
+        "consensus_history": {
+          "latestDecision": {
+            "status": "ACCEPTED",
+            "decisionId": 1,
+            "appealDeadline": 1796141903,
+            "materializedAt": 1796141873
+          },
+          "consensus_results": [
+            {
+              "monitoring": {
+                "PENDING": 1796141871.4279392,
+                "ACCEPTED": 1796141873.3767858,
+                "PROPOSING": 1796141871.4460635,
+                "REVEALING": 1796141873.299471,
+                "COMMITTING": 1796141872.2247376,
+                "PROPOSING.LEADER.RUN_END": 1796141872.188753,
+                "PROPOSING.LEADER.RUN_START": 1796141871.5212827,
+                "PROPOSING.LEADER.EXEC_START": 1796141871.4935799,
+                "PROPOSING.VALIDATORS_SELECTED": 1796141871.4751735,
+                "COMMITTING.VALIDATORS_PREPARED": 1796141872.2378018,
+                "COMMITTING.VALIDATOR_0.RUN_END": 1796141873.112261,
+                "COMMITTING.VALIDATOR_1.RUN_END": 1796141873.1453211,
+                "COMMITTING.VALIDATOR_2.RUN_END": 1796141873.173995,
+                "COMMITTING.VALIDATOR_3.RUN_END": 1796141873.1948211,
+                "COMMITTING.VALIDATOR_4.RUN_END": 1796141873.2256165,
+                "PROPOSING.TRANSACTION_EXECUTED": 1796141872.1996233,
+                "COMMITTING.VALIDATOR_0.RUN_START": 1796141872.2883337,
+                "COMMITTING.VALIDATOR_1.RUN_START": 1796141872.324887,
+                "COMMITTING.VALIDATOR_2.RUN_START": 1796141872.3596113,
+                "COMMITTING.VALIDATOR_3.RUN_START": 1796141872.394553,
+                "COMMITTING.VALIDATOR_4.RUN_START": 1796141872.4300056,
+                "PROPOSING.LEADER.DECODE_COMPLETE": 1796141871.5593493,
+                "PROPOSING.LEADER.RECEIPT_CREATED": 1796141872.1942267,
+                "COMMITTING.VALIDATOR_0.EXEC_START": 1796141872.281364,
+                "COMMITTING.VALIDATOR_1.EXEC_START": 1796141872.320087,
+                "COMMITTING.VALIDATOR_2.EXEC_START": 1796141872.3548458,
+                "COMMITTING.VALIDATOR_3.EXEC_START": 1796141872.3897767,
+                "COMMITTING.VALIDATOR_4.EXEC_START": 1796141872.4249134,
+                "COMMITTING.VALIDATORS_EXECUTION_END": 1796141873.2360795,
+                "PROPOSING.LEADER.EXECUTION_FINISHED": 1796141872.178703,
+                "COMMITTING.VALIDATOR_0_END.attempt_0": 1796141873.1236672,
+                "COMMITTING.VALIDATOR_1_END.attempt_0": 1796141873.157442,
+                "COMMITTING.VALIDATOR_2_END.attempt_0": 1796141873.2052627,
+                "COMMITTING.VALIDATOR_3_END.attempt_0": 1796141873.2106097,
+                "COMMITTING.VALIDATORS_EXECUTION_START": 1796141872.2429702,
+                "COMMITTING.VALIDATION_RESULTS_GATHERED": 1796141873.2408395,
+                "COMMITTING.VALIDATOR_0.DECODE_COMPLETE": 1796141872.2932796,
+                "COMMITTING.VALIDATOR_0.RECEIPT_CREATED": 1796141873.1176665,
+                "COMMITTING.VALIDATOR_0_START.attempt_0": 1796141872.2486422,
+                "COMMITTING.VALIDATOR_1.DECODE_COMPLETE": 1796141872.3295593,
+                "COMMITTING.VALIDATOR_1.RECEIPT_CREATED": 1796141873.1507702,
+                "COMMITTING.VALIDATOR_1_START.attempt_0": 1796141872.2541313,
+                "COMMITTING.VALIDATOR_2.DECODE_COMPLETE": 1796141872.3643484,
+                "COMMITTING.VALIDATOR_2.RECEIPT_CREATED": 1796141873.1790926,
+                "COMMITTING.VALIDATOR_2_START.attempt_0": 1796141872.2598329,
+                "COMMITTING.VALIDATOR_3.DECODE_COMPLETE": 1796141872.3993614,
+                "COMMITTING.VALIDATOR_3.RECEIPT_CREATED": 1796141873.1998138,
+                "COMMITTING.VALIDATOR_3_START.attempt_0": 1796141872.2653189,
+                "COMMITTING.VALIDATOR_4.DECODE_COMPLETE": 1796141872.434685,
+                "COMMITTING.VALIDATOR_4.RECEIPT_CREATED": 1796141873.230723,
+                "COMMITTING.VALIDATOR_4_START.attempt_0": 1796141872.2724988,
+                "PROPOSING.LEADER.GENVM_EXECUTION_START": 1796141871.6802583,
+                "PROPOSING.LEADER.SNAPSHOT_CREATION_END": 1796141871.6707842,
+                "PROPOSING.LEADER_NODE_CREATED.attempt_0": 1796141871.4813707,
+                "PROPOSING.LEADER.GENVM_PREPARATION_START": 1796141871.5812223,
+                "PROPOSING.LEADER.SNAPSHOT_CREATION_START": 1796141871.6293511,
+                "COMMITTING.VALIDATOR_0.EXECUTION_FINISHED": 1796141873.1020508,
+                "COMMITTING.VALIDATOR_1.EXECUTION_FINISHED": 1796141873.1354272,
+                "COMMITTING.VALIDATOR_2.EXECUTION_FINISHED": 1796141873.1638608,
+                "COMMITTING.VALIDATOR_3.EXECUTION_FINISHED": 1796141873.1855109,
+                "COMMITTING.VALIDATOR_4.EXECUTION_FINISHED": 1796141873.2163312,
+                "COMMITTING.VALIDATOR_0.GENVM_EXECUTION_START": 1796141872.3138063,
+                "COMMITTING.VALIDATOR_0.SNAPSHOT_CREATION_END": 1796141872.308813,
+                "COMMITTING.VALIDATOR_1.GENVM_EXECUTION_START": 1796141872.3486748,
+                "COMMITTING.VALIDATOR_1.SNAPSHOT_CREATION_END": 1796141872.343958,
+                "COMMITTING.VALIDATOR_2.GENVM_EXECUTION_START": 1796141872.3838542,
+                "COMMITTING.VALIDATOR_2.SNAPSHOT_CREATION_END": 1796141872.3787603,
+                "COMMITTING.VALIDATOR_3.GENVM_EXECUTION_START": 1796141872.4188812,
+                "COMMITTING.VALIDATOR_3.SNAPSHOT_CREATION_END": 1796141872.414101,
+                "COMMITTING.VALIDATOR_4.GENVM_EXECUTION_START": 1796141872.4534814,
+                "COMMITTING.VALIDATOR_4.SNAPSHOT_CREATION_END": 1796141872.4487398,
+                "COMMITTING.VALIDATOR_0.GENVM_PREPARATION_START": 1796141872.2985642,
+                "COMMITTING.VALIDATOR_0.SNAPSHOT_CREATION_START": 1796141872.3037243,
+                "COMMITTING.VALIDATOR_1.GENVM_PREPARATION_START": 1796141872.334252,
+                "COMMITTING.VALIDATOR_1.SNAPSHOT_CREATION_START": 1796141872.3392954,
+                "COMMITTING.VALIDATOR_2.GENVM_PREPARATION_START": 1796141872.369411,
+                "COMMITTING.VALIDATOR_2.SNAPSHOT_CREATION_START": 1796141872.3740377,
+                "COMMITTING.VALIDATOR_3.GENVM_PREPARATION_START": 1796141872.4040978,
+                "COMMITTING.VALIDATOR_3.SNAPSHOT_CREATION_START": 1796141872.409368,
+                "COMMITTING.VALIDATOR_4.GENVM_PREPARATION_START": 1796141872.4393303,
+                "COMMITTING.VALIDATOR_4.SNAPSHOT_CREATION_START": 1796141872.4440506
+              },
+              "leader_result": [
+                {
+                  "mode": "leader",
+                  "vote": null,
+                  "result": "AAA=",
+                  "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                  "gas_used": 0,
+                  "eq_outputs": {},
+                  "genvm_result": {
+                    "stderr": "",
+                    "stdout": "",
+                    "raw_error": null,
+                    "error_code": null,
+                    "error_description": null,
+                    "data_fees_consumed": {
+                      "message_fee": 0,
+                      "nondet_outputs": 0,
+                      "execution_data_gas": 0,
+                      "submitted_messages": 0,
+                      "submitted_messages_count": 0
+                    },
+                    "data_fees_remaining": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    },
+                    "fee_policy_snapshot": {
+                      "intrinsic_gas": 21000,
+                      "extra_exec_gas": 210000,
+                      "gen_per_time_unit": 1,
+                      "receipt_gas_price": 250000000,
+                      "storage_unit_price": 250000000,
+                      "bootloader_overhead": 60000,
+                      "max_messages_per_tx": 0,
+                      "gas_per_changed_slot": 1000,
+                      "max_commit_timeunits": 600,
+                      "max_eq_outputs_bytes": 0,
+                      "min_commit_timeunits": 30,
+                      "calldata_gas_per_byte": 16,
+                      "max_propose_timeunits": 600,
+                      "min_propose_timeunits": 30,
+                      "receipt_wrapper_bytes": 1024,
+                      "time_unit_overlay_bps": 1500,
+                      "max_allocated_messages": 20,
+                      "min_external_gas_limit": 0,
+                      "fixed_message_reveal_gas": 100000,
+                      "fixed_propose_receipt_gas": 210000,
+                      "max_allocation_tree_depth": 5,
+                      "default_external_gas_limit": 500000,
+                      "max_submitted_messages_bytes": 0,
+                      "enforce_v06_submission_config": 1
+                    },
+                    "data_fee_bucket_totals": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    }
+                  },
+                  "nondet_disagree": null,
+                  "processing_time": 492,
+                  "execution_result": "SUCCESS",
+                  "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+                  "pending_transactions": []
+                },
+                {
+                  "mode": "validator",
+                  "vote": "agree",
+                  "result": "AAA=",
+                  "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                  "gas_used": 0,
+                  "genvm_result": {
+                    "stderr": "",
+                    "stdout": "",
+                    "raw_error": null,
+                    "error_code": null,
+                    "error_description": null,
+                    "data_fees_consumed": {
+                      "message_fee": 0,
+                      "nondet_outputs": 0,
+                      "execution_data_gas": 0,
+                      "submitted_messages": 0,
+                      "submitted_messages_count": 0
+                    },
+                    "data_fees_remaining": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    },
+                    "data_fee_bucket_totals": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    }
+                  },
+                  "nondet_disagree": null,
+                  "processing_time": 782,
+                  "execution_result": "SUCCESS",
+                  "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+                  "pending_transactions": []
+                }
+              ],
+              "status_changes": [
+                "PENDING",
+                "PROPOSING",
+                "COMMITTING",
+                "REVEALING",
+                "ACCEPTED"
+              ],
+              "consensus_round": "Accepted",
+              "validator_results": [
+                {
+                  "mode": "validator",
+                  "vote": "agree",
+                  "result": "AAA=",
+                  "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                  "gas_used": 0,
+                  "genvm_result": {
+                    "stderr": "",
+                    "stdout": "",
+                    "raw_error": null,
+                    "error_code": null,
+                    "error_description": null,
+                    "data_fees_consumed": {
+                      "message_fee": 0,
+                      "nondet_outputs": 0,
+                      "execution_data_gas": 0,
+                      "submitted_messages": 0,
+                      "submitted_messages_count": 0
+                    },
+                    "data_fees_remaining": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    },
+                    "data_fee_bucket_totals": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    }
+                  },
+                  "nondet_disagree": null,
+                  "processing_time": 781,
+                  "execution_result": "SUCCESS",
+                  "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+                  "pending_transactions": []
+                },
+                {
+                  "mode": "validator",
+                  "vote": "agree",
+                  "result": "AAA=",
+                  "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                  "gas_used": 0,
+                  "genvm_result": {
+                    "stderr": "",
+                    "stdout": "",
+                    "raw_error": null,
+                    "error_code": null,
+                    "error_description": null,
+                    "data_fees_consumed": {
+                      "message_fee": 0,
+                      "nondet_outputs": 0,
+                      "execution_data_gas": 0,
+                      "submitted_messages": 0,
+                      "submitted_messages_count": 0
+                    },
+                    "data_fees_remaining": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    },
+                    "data_fee_bucket_totals": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    }
+                  },
+                  "nondet_disagree": null,
+                  "processing_time": 774,
+                  "execution_result": "SUCCESS",
+                  "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+                  "pending_transactions": []
+                },
+                {
+                  "mode": "validator",
+                  "vote": "agree",
+                  "result": "AAA=",
+                  "calldata": "FgBEZmluYWxpemUEYXJncxX8AXByLTY1LWU4Y2M5MDNlYWY0Yy0yZTYyODYzYzFhZGMB",
+                  "gas_used": 0,
+                  "genvm_result": {
+                    "stderr": "",
+                    "stdout": "",
+                    "raw_error": null,
+                    "error_code": null,
+                    "error_description": null,
+                    "data_fees_consumed": {
+                      "message_fee": 0,
+                      "nondet_outputs": 0,
+                      "execution_data_gas": 0,
+                      "submitted_messages": 0,
+                      "submitted_messages_count": 0
+                    },
+                    "data_fees_remaining": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    },
+                    "data_fee_bucket_totals": {
+                      "message_fee": 1.157920892373162e+77,
+                      "nondet_outputs": 1.157920892373162e+77,
+                      "execution_data_gas": 25000000000000000,
+                      "submitted_messages": 1.157920892373162e+77,
+                      "submitted_messages_count": 20
+                    }
+                  },
+                  "nondet_disagree": null,
+                  "processing_time": 761,
+                  "execution_result": "SUCCESS",
+                  "contract_state_hash": "d0e1385d2e5c56e207dd60996b41f8e919a2ec925d65a0d286e2f5307ad8ab7f",
+                  "pending_transactions": []
+                },
+                {
+                  "mode": "validator",
+                  "vote": "idle",
+                  "result": "AmlkbGU=",
+                  "calldata": "",
+                  "gas_used": 0,
+                  "genvm_result": {
+                    "stderr": "Validator execution cancelled after quorum",
+                    "stdout": "",
+                    "raw_error": {
+                      "fatal": false,
+                      "causes": [
+                        "VALIDATOR_QUORUM_REACHED"
+                      ]
+                    },
+                    "error_code": "CONSENSUS_VALIDATOR_QUORUM_REACHED"
+                  },
+                  "nondet_disagree": null,
+                  "processing_time": 0,
+                  "execution_result": "ERROR",
+                  "contract_state_hash": null,
+                  "pending_transactions": []
+                }
+              ]
+            }
+          ],
+          "current_monitoring": {
+            "FINALIZED": 1796141903.074201
+          },
+          "current_status_changes": [
+            "FINALIZED"
+          ]
+        },
+        "timestamp_appeal": null,
+        "appeal_processing_time": 0,
+        "config_rotation_rounds": 5,
+        "num_of_initial_validators": 5,
+        "last_vote_timestamp": "1796141873",
+        "rotation_count": 0,
+        "appeal_leader_timeout": false,
+        "leader_timeout_validators": [],
+        "appeal_validators_timeout": false,
+        "sim_config": {
+          "signed_rollup_transaction": "0xf903d15480830f424094b7278a61aa25c888815afc32ad3cc52ff24fe575880214e8348c4f3ca9b9036435a251fb0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000d68e86e19fbe219e86018de08b6a45ddcce4d8e8000000000000000000000000ec885d69e74de9509938aaa732d1675161299e5800000000000000000000000000000000000000000000000000000000000000050000000000000000000000000000000000000000000000000000000000000005000000000000000000000000000000000000000000000000000000006b0f013d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000002c00000000000000000000000000000000000000000000000000000000000000320000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000000c800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000058d15e1762800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000011e1a3000000000000000000000000000000000000000000000000000000000011e1a300000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000050000000000000000000000000000000000000000000000000000000000000036f5b316004466696e616c697a65046172677315fc0170722d36352d6538636339303365616634632d32653632383633633161646301000000000000000000000000000000000000000000000000000000000000000000000000000000000000008301e482a047949fa7c8395b7999c16243ea30bb174b025bddc21c80cb906c4e5a50d72ba2a01eb09ed3cf045c73ef0c64bd48c47128c0f26024d76e6b37c5dcdd7e6ebc998f"
+        },
+        "value_credited": false,
+        "current_timestamp": "1796141905",
+        "sender": "0xD68e86e19fBe219E86018dE08b6a45DDcCE4D8e8",
+        "recipient": "0xEC885d69e74De9509938aAa732d1675161299E58",
+        "created_timestamp": "1796141869",
+        "random_seed": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "tx_id": "0xb85874dca585731737446026c8eaf70a1ce1a3d5579ec4d39db3f0f965ff84b9",
+        "read_state_block_range": {
+          "activation_block": "0",
+          "processing_block": "0",
+          "proposal_block": "0"
+        },
+        "activator": "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+        "last_leader": "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+        "tx_slot": "103",
+        "result_name": "MAJORITY_AGREE",
+        "tx_data": "f5b316004466696e616c697a65046172677315fc0170722d36352d6538636339303365616634632d3265363238363363316164630100",
+        "tx_execution_hash": "",
+        "eq_blocks_outputs": "0xcdc6c28000c0c080c5c480c28000",
+        "messages": [],
+        "queue_type": "0",
+        "queue_position": "0",
+        "num_of_rounds": "0",
+        "last_round": {
+          "round": "0",
+          "leader_index": "0",
+          "votes_committed": "5",
+          "votes_revealed": "5",
+          "appeal_bond": "0",
+          "rotations_left": "5",
+          "result": 1,
+          "round_validators": [
+            "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+            "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+            "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F",
+            "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+            "0x19a02f95418A6c76091CDA37C4fc542CA82805c9"
+          ],
+          "validator_votes_hash": [
+            "0x1bdeb712feb434cea4f5d9720b9f9d9048c1fa735d6f132407cf5af030a567fe",
+            "0x1434e5a4e329eda593beba076ba9d91c443ef726dd7dd55ba6b792b8fc73cfd4",
+            "0x46316d051571fee1c2ca67a9382d184781b0e23015af93477ae7b573bca39fc8",
+            "0xdb07870a6cf4fe9245d3df0d2711f5cfbab5356f8abd78cf20436f85e76a70dc",
+            "0xe4f96a204a3b561397993d6acf2c8e8fc2833f55e3f5e3f0fc542285db465d1a"
+          ],
+          "validator_votes": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "validator_votes_name": [
+            "AGREE",
+            "AGREE",
+            "AGREE",
+            "AGREE",
+            "IDLE"
+          ]
+        },
+        "blockHash": null,
+        "blockNumber": null,
+        "to": null,
+        "transactionIndex": null,
+        "typeHex": 2,
+        "statusName": "FINALIZED",
+        "lifecycle": {
+          "state": "finalized",
+          "outcome": "accepted"
+        }
+      }
     }
   },
   "startedAt": "2026-12-01T16:08:08.088Z",
@@ -108293,7 +109684,7 @@
     "submitted": true,
     "retries": []
   },
-  "updatedAt": "2026-12-01T16:17:50.622Z",
+  "updatedAt": "2026-12-01T16:18:25.996Z",
   "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46686831734",
   "evidenceJSON": "{\"id\":\"pr-65-e8cc903eaf4c-2e62863c1adc\",\"problem\":\"post-quantum-signatures\",\"policy\":\"735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6\",\"protocol_commit\":\"26a150ed745004078864b9818e06dec65eb2c832\",\"worker_commit\":\"26a150ed745004078864b9818e06dec65eb2c832\",\"contract\":\"0xEC885d69e74De9509938aAa732d1675161299E58\",\"repository\":\"MuncleUscles/post-quantum-signatures\",\"branch\":\"research\",\"pr\":65,\"head\":\"e8cc903eaf4c5b23dab32b9ffdfcf47867e9513d\",\"base\":\"2cbb3558664f8fd64fd8c80bdc7b2d3a691c047f\",\"wallet\":\"0x495972dba6258A483490F69717a785982b810E3C\",\"claim_digest\":\"2e62863c1adca399099c79c37606ea411bc15016702e7731ecc3dc26ecf93c2a\",\"submission_hash\":\"f12c84dfcca2dd3b9708b110010aece5a682bdcef709f019820543151dd9e5e3\",\"github_author_id\":4104509,\"claim_comment_id\":7316999062,\"claim_comment_created_at\":\"2026-12-01T16:04:46Z\",\"github_account_created_at\":1365515289,\"github_account_type\":\"User\",\"statement_hash\":\"9f23d4185e6a64ad0eb8e5533fa2b7487eaad10a23dc3c2d431ef6df51ed7410\",\"proposition_hash\":\"287cbd2c1e020709a436fef872ec539d4e5cd37ffec5b4ef6a343f59980cf0ed\",\"artifact_hash\":\"39e8c98cd256d8abd69aa58f3d107d4cd5306c8d0ebad059bfd9cca36a8ec0f0\",\"bundle_hash\":\"39e8c98cd256d8abd69aa58f3d107d4cd5306c8d0ebad059bfd9cca36a8ec0f0\",\"verification\":\"verified\",\"claim\":\"For any batch of digests, let the shared vector be the coordinatewise maximum of their encodings (remaining-step vectors, pr-7's Budget.Below order). Aggregate.result proves, for every injective antichain encoder e of all 2^256 digests into 66 chains of 16 positions (pr-7's Budget.Encoder model, any worst-case budget): (1) every listed encoding sits coordinatewise below the shared vector, so the verifier can forward the shared vector to each of them; (2) if the batch contains two distinct digests, the shared vector is not the encoding of any digest, so the chain relation alone never pins down a single message; (3) there is a digest w spending at least 442 verification steps (obtained from pr-7's Budget.cutoff at 441), and every batch containing w and any other digest has a shared vector whose coordinate sum is at least 443, strictly above the 442 steps of a single signature at pr-7's optimal budget. This is a machine-checked form of the central combinatorial claims of credited note pr-15 (Candidates 2 and 3: the shared vector is not an encoding and its derivation cost S exceeds 442), for every encoder rather than one fixed encoder.\",\"kind\":\"lemma\",\"research_direction\":\"Aggregation limits: what a single signer can and cannot gain by batching hash-chain signatures under incomparable encodings\",\"provenance\":{\"mode\":\"formalization\",\"sources\":[{\"reference\":\"https://github.com/MuncleUscles/post-quantum-signatures/blob/research/research/notes/hash-chain-aggregation-limit.md\",\"title\":\"A shared chain vector cannot aggregate N messages for free\",\"authors\":[\"syariffadilla (pr-15)\"],\"relationship\":\"The informal argument formalised here (Candidates 2 and 3).\",\"priority_evidence\":\"Credited on the PQC ledger as research note pr-15 (300 points).\"}],\"discovery_basis\":\"On 2026-12-01 the PQC ledger (pnp list), the research branch notes and all open and closed PRs of MuncleUscles/post-quantum-signatures were read. No PR formalises note pr-15; open PRs #24–#45 (operator challenges), #18, #20 and #52 treat other questions. Public Lean work on hash-based signatures (leanXMSS/leanSig, NyxFoundation/tsl-formal-verification) proves security or incomparability of specific encodings and does not treat batch aggregation. This bundle claims no discovery priority for the informal argument, only its formalisation and the encoder-general strengthening.\"},\"dependencies\":[\"pr-7-44ae19c2bf86-e7c37fb31c45\"],\"verified_dependencies\":[{\"id\":\"pr-7-44ae19c2bf86-e7c37fb31c45\",\"artifact_hash\":\"f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f\",\"proof_body_use\":true}],\"formal_statement\":\"theorem : (app (app And (forall (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app List.{0} Nat)) (forall (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Grid (app (app (app OfNat.ofNat.{0} Nat) 15) (app instOfNatNat 15))) (app (app (app OfNat.ofNat.{0} Nat) 66) (app instOfNatNat 66))) (app #1 #0))) (forall (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (forall (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Below (app #3 #1)) (app #3 #0)) (app (app (app Eq.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #2) #1)))) (forall (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (app (app And (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (forall (app (app (app (app (app Membership.mem.{0,0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) (app List.instMembership.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) #1) #0) (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Below (app #5 #1)) (app (app (app (app SELF.Aggregate.cover (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #5) (app (app (app OfNat.ofNat.{0} Nat) 66) (app instOfNatNat 66))) #2))))) (forall (app (app Exists.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (lambda (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app And (app (app (app (app (app Membership.mem.{0,0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) (app List.instMembership.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) #1) #0)) (app (app Exists.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (lambda (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app And (app (app (app (app (app Membership.mem.{0,0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) (app List.instMembership.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) #2) #0)) (app (app (app Ne.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #1) #0))))))) (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app (app Ne.{(succ 0)} (app List.{0} Nat)) (app (app (app (app SELF.Aggregate.cover (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #5) (app (app (app OfNat.ofNat.{0} Nat) 66) (app instOfNatNat 66))) #2)) (app #5 #0)))))))))) (forall (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app List.{0} Nat)) (forall (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Grid (app (app (app OfNat.ofNat.{0} Nat) 15) (app instOfNatNat 15))) (app (app (app OfNat.ofNat.{0} Nat) 66) (app instOfNatNat 66))) (app #1 #0))) (forall (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (forall (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (forall (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Below (app #3 #1)) (app #3 #0)) (app (app (app Eq.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #2) #1)))) (app (app Exists.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (lambda (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app OfNat.ofNat.{0} Nat) 442) (app instOfNatNat 442))) (app (app (app (app List.sum.{0} Nat) instAddNat) (app (app Zero.ofOfNat0.{0} Nat) (app instOfNatNat 0))) (app #3 #0)))) (forall (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (forall (app (app (app (app (app Membership.mem.{0,0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) (app List.instMembership.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) #0) #1) (forall (app (app Exists.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (lambda (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))) (app (app And (app (app (app (app (app Membership.mem.{0,0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) (app List.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) (app List.instMembership.{0} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256)))))) #2) #0)) (app (app (app Ne.{(succ 0)} (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #0) #3)))) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app OfNat.ofNat.{0} Nat) 443) (app instOfNatNat 443))) (app (app (app (app List.sum.{0} Nat) instAddNat) (app (app Zero.ofOfNat0.{0} Nat) (app instOfNatNat 0))) (app (app (app (app SELF.Aggregate.cover (app Fin (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app instPowNat.{0} Nat) instNatPowNat))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))) #6) (app (app (app OfNat.ofNat.{0} Nat) 66) (app instOfNatNat 66))) #2)))))))))))))\\ndef SELF.Aggregate.cover : (forall (Sort (succ 0)) (forall (forall #0 (app List.{0} Nat)) (forall Nat (forall (app List.{0} #2) (app List.{0} Nat))))) := (lambda (Sort (succ 0)) (lambda (forall #0 (app List.{0} Nat)) (lambda Nat (lambda (app List.{0} #2) (app (app (app (app List.brecOn.{(succ 0),0} #3) (lambda (app List.{0} #3) (app List.{0} Nat))) #0) (app (app (app SELF.Aggregate.cover._f #3) #2) #1))))))\\ndef SELF.Aggregate.cover._f : (forall (Sort (succ 0)) (forall (forall #0 (app List.{0} Nat)) (forall Nat (forall (app List.{0} #2) (forall (app (app (app List.below.{(succ 0),0} #3) (lambda (app List.{0} #3) (app List.{0} Nat))) #0) (app List.{0} Nat)))))) := (lambda (Sort (succ 0)) (lambda (forall #0 (app List.{0} Nat)) (lambda Nat (lambda (app List.{0} #2) (lambda (app (app (app List.below.{(succ 0),0} #3) (lambda (app List.{0} #3) (app List.{0} Nat))) #0) (app (app (app (app (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.total.match_1.{(succ 0)} #4) (lambda (app List.{0} #4) (forall (app (app (app List.below.{(succ 0),0} #5) (lambda (app List.{0} #5) (app List.{0} Nat))) #0) (app List.{0} Nat)))) #1) (lambda Unit (lambda (app (app (app List.below.{(succ 0),0} #5) (lambda (app List.{0} #5) (app List.{0} Nat))) (app List.nil.{0} #5)) (app (app (app List.replicate.{0} Nat) #4) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))))) (lambda #4 (lambda (app List.{0} #5) (lambda (app (app (app List.below.{(succ 0),0} #6) (lambda (app List.{0} #6) (app List.{0} Nat))) (app (app (app List.cons.{0} #6) #1) #0)) (app (app SELF.Aggregate.vmax (app #6 #2)) (proj PProd 0 #0)))))) #0))))))\\ndef SELF.Aggregate.vmax : (forall (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat))) := (lambda (app List.{0} Nat) (lambda (app List.{0} Nat) (app (app (app (app (app List.brecOn.{(succ 0),0} Nat) (lambda (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat)))) #1) SELF.Aggregate.vmax._f) #0)))\\ndef SELF.Aggregate.vmax._f : (forall (app List.{0} Nat) (forall (app (app (app List.below.{(succ 0),0} Nat) (lambda (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat)))) #0) (forall (app List.{0} Nat) (app List.{0} Nat)))) := (lambda (app List.{0} Nat) (lambda (app (app (app List.below.{(succ 0),0} Nat) (lambda (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat)))) #0) (lambda (app List.{0} Nat) (app (app (app (app (app (app SELF.Aggregate.vmax.match_1.{(succ 0)} (lambda (app List.{0} Nat) (lambda (app List.{0} Nat) (forall (app (app (app List.below.{(succ 0),0} Nat) (lambda (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat)))) #1) (app List.{0} Nat))))) #2) #0) (lambda Nat (lambda (app List.{0} Nat) (lambda Nat (lambda (app List.{0} Nat) (lambda (app (app (app List.below.{(succ 0),0} Nat) (lambda (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat)))) (app (app (app List.cons.{0} Nat) #3) #2)) (app (app (app List.cons.{0} Nat) (app (app (app (app Max.max.{0} Nat) Nat.instMax) #4) #2)) (app (proj PProd 0 #0) #1)))))))) (lambda (app List.{0} Nat) (lambda (app List.{0} Nat) (lambda (app (app (app List.below.{(succ 0),0} Nat) (lambda (app List.{0} Nat) (forall (app List.{0} Nat) (app List.{0} Nat)))) #1) (app List.nil.{0} Nat))))) #1))))\\ndef SELF.Aggregate.vmax.match_1 : (forall (forall (app List.{0} Nat) (forall (app List.{0} Nat) (Sort u0))) (forall (app List.{0} Nat) (forall (app List.{0} Nat) (forall (forall Nat (forall (app List.{0} Nat) (forall Nat (forall (app List.{0} Nat) (app (app #6 (app (app (app List.cons.{0} Nat) #3) #2)) (app (app (app List.cons.{0} Nat) #1) #0)))))) (forall (forall (app List.{0} Nat) (forall (app List.{0} Nat) (app (app #5 #1) #0))) (app (app #4 #3) #2)))))) := (lambda (forall (app List.{0} Nat) (forall (app List.{0} Nat) (Sort u0))) (lambda (app List.{0} Nat) (lambda (app List.{0} Nat) (lambda (forall Nat (forall (app List.{0} Nat) (forall Nat (forall (app List.{0} Nat) (app (app #6 (app (app (app List.cons.{0} Nat) #3) #2)) (app (app (app List.cons.{0} Nat) #1) #0)))))) (lambda (forall (app List.{0} Nat) (forall (app List.{0} Nat) (app (app #5 #1) #0))) (app (app (app (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Below._sparseCasesOn_2.{u0,0} Nat) (lambda (app List.{0} Nat) (app (app #5 #0) #3))) #3) (lambda Nat (lambda (app List.{0} Nat) (app (app (app (app (app B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget.Below._sparseCasesOn_2.{u0,0} Nat) (lambda (app List.{0} Nat) (app (app #7 (app (app (app List.cons.{0} Nat) #2) #1)) #0))) #4) (lambda Nat (lambda (app List.{0} Nat) (app (app (app (app #5 #3) #2) #1) #0)))) (lambda (app (app Nat.hasNotBit 2) (app (app List.ctorIdx.{0} Nat) #4)) (app (app #3 (app (app (app List.cons.{0} Nat) #2) #1)) #5)))))) (lambda (app (app Nat.hasNotBit 2) (app (app List.ctorIdx.{0} Nat) #3)) (app (app #1 #4) #3))))))))\",\"proof\":\"{\\n  \\\"version\\\": 2,\\n  \\\"imports\\\": [],\\n  \\\"source\\\": \\\"namespace Aggregate\\\\n\\\\nopen B_f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f.Budget\\\\n\\\\n/-- Coordinatewise maximum of two remaining-step vectors. -/\\\\ndef vmax : List Nat → List Nat → List Nat\\\\n  | a :: x, b :: y => max a b :: vmax x y\\\\n  | _, _ => []\\\\n\\\\n/-- The shared vector of a batch: coordinatewise maximum of all its encodings,\\\\nstarting from the all-zero vector of length `k`. -/\\\\ndef cover {α : Type} (e : α → List Nat) (k : Nat) : List α → List Nat\\\\n  | [] => List.replicate k 0\\\\n  | m :: ms => vmax (e m) (cover e k ms)\\\\n\\\\ntheorem length_vmax : ∀ x y : List Nat, x.length = y.length → (vmax x y).length = x.length\\\\n  | [], [], _ => rfl\\\\n  | _ :: x, _ :: y, h => by\\\\n      simp only [vmax, List.length_cons] at h ⊢\\\\n      rw [length_vmax x y (by omega)]\\\\n  | [], _ :: _, h => by simp at h\\\\n  | _ :: _, [], h => by simp at h\\\\n\\\\ntheorem below_left : ∀ x y : List Nat, x.length = y.length → Below x (vmax x y)\\\\n  | [], [], _ => by simp [Below, vmax]\\\\n  | a :: x, b :: y, h => by\\\\n      simp only [List.length_cons] at h\\\\n      exact ⟨Nat.le_max_left a b, below_left x y (by omega)⟩\\\\n  | [], _ :: _, h => by simp at h\\\\n  | _ :: _, [], h => by simp at h\\\\n\\\\ntheorem below_right : ∀ x y : List Nat, x.length = y.length → Below y (vmax x y)\\\\n  | [], [], _ => by simp [Below, vmax]\\\\n  | a :: x, b :: y, h => by\\\\n      simp only [List.length_cons] at h\\\\n      exact ⟨Nat.le_max_right a b, below_right x y (by omega)⟩\\\\n  | [], _ :: _, h => by simp at h\\\\n  | _ :: _, [], h => by simp at h\\\\n\\\\ntheorem below_trans : ∀ x y z : List Nat, Below x y → Below y z → Below x z\\\\n  | [], [], [], _, _ => by simp [Below]\\\\n  | a :: x, b :: y, c :: z, h1, h2 => ⟨Nat.le_trans h1.1 h2.1, below_trans x y z h1.2 h2.2⟩\\\\n  | [], [], _ :: _, _, h2 => by simp [Below] at h2\\\\n  | [], _ :: _, _, h1, _ => by simp [Below] at h1\\\\n  | _ :: _, [], _, h1, _ => by simp [Below] at h1\\\\n  | _ :: _, _ :: _, [], _, h2 => by simp [Below] at h2\\\\n\\\\ntheorem sum_mono : ∀ x y : List Nat, Below x y → x.sum ≤ y.sum\\\\n  | [], [], _ => Nat.le_refl _\\\\n  | a :: x, b :: y, h => by\\\\n      simp only [List.sum_cons]\\\\n      exact Nat.add_le_add h.1 (sum_mono x y h.2)\\\\n  | [], _ :: _, h => by simp [Below] at h\\\\n  | _ :: _, [], h => by simp [Below] at h\\\\n\\\\ntheorem length_cover {α : Type} (e : α → List Nat) (k : Nat) (hk : ∀ a, (e a).length = k) :\\\\n    ∀ ms : List α, (cover e k ms).length = k\\\\n  | [] => by simp [cover]\\\\n  | m :: ms => by\\\\n      simp only [cover]\\\\n      rw [length_vmax _ _ (by rw [hk m, length_cover e k hk ms]), hk m]\\\\n\\\\ntheorem below_cover {α : Type} (e : α → List Nat) (k : Nat) (hk : ∀ a, (e a).length = k) :\\\\n    ∀ ms : List α, ∀ m ∈ ms, Below (e m) (cover e k ms)\\\\n  | [], m, hm => by simp at hm\\\\n  | n :: ms, m, hm => by\\\\n      have hl : (e n).length = (cover e k ms).length := by rw [hk n, length_cover e k hk ms]\\\\n      simp only [cover]\\\\n      rcases List.mem_cons.mp hm with h | h\\\\n      · subst h; exact below_left _ _ hl\\\\n      · exact below_trans _ _ _ (below_cover e k hk ms m h) (below_right _ _ hl)\\\\n\\\\n/-- pr-7's cutoff forces some codeword of every injective antichain encoder of\\\\n`2^256` digests into `[0,15]^66` to spend at least 442 verification steps. -/\\\\ntheorem worst (e : Fin (2^256) → List Nat) (hg : ∀ a, Grid 15 66 (e a))\\\\n    (hinj : ∀ a c, Below (e a) (e c) → a = c) : ∃ w, 442 ≤ (e w).sum := by\\\\n  refine Classical.byContradiction fun h => ?_\\\\n  have h' : ∀ a, (e a).sum ≤ 441 := fun a => by\\\\n    have := not_exists.mp h a\\\\n    omega\\\\n  have := (cutoff 441).mp ⟨e, fun a => ⟨hg a, h' a⟩, hinj⟩\\\\n  omega\\\\n\\\\ntheorem result :\\\\n    (∀ (e : Fin (2^256) → List Nat), (∀ a, Grid 15 66 (e a)) →\\\\n      (∀ a c, Below (e a) (e c) → a = c) →\\\\n      ∀ ms : List (Fin (2^256)),\\\\n        (∀ m ∈ ms, Below (e m) (cover e 66 ms)) ∧\\\\n        ((∃ a ∈ ms, ∃ c ∈ ms, a ≠ c) → ∀ d, cover e 66 ms ≠ e d)) ∧\\\\n    (∀ (e : Fin (2^256) → List Nat), (∀ a, Grid 15 66 (e a)) →\\\\n      (∀ a c, Below (e a) (e c) → a = c) →\\\\n      ∃ w, 442 ≤ (e w).sum ∧\\\\n        ∀ ms : List (Fin (2^256)), w ∈ ms → (∃ c ∈ ms, c ≠ w) →\\\\n          443 ≤ (cover e 66 ms).sum) := by\\\\n  have hk : ∀ (e : Fin (2^256) → List Nat), (∀ a, Grid 15 66 (e a)) →\\\\n      ∀ a, (e a).length = 66 := fun e hg a => (hg a).1\\\\n  refine ⟨fun e hg hinj ms => ⟨below_cover e 66 (hk e hg) ms, ?_⟩, fun e hg hinj => ?_⟩\\\\n  · rintro ⟨a, ha, c, hc, hac⟩ d hd\\\\n    have h1 := hinj a d (by rw [← hd]; exact below_cover e 66 (hk e hg) ms a ha)\\\\n    have h2 := hinj c d (by rw [← hd]; exact below_cover e 66 (hk e hg) ms c hc)\\\\n    exact hac (h1.trans h2.symm)\\\\n  · obtain ⟨w, hw⟩ := worst e hg hinj\\\\n    refine ⟨w, hw, fun ms hwm ⟨c, hc, hcw⟩ => ?_⟩\\\\n    have bw := below_cover e 66 (hk e hg) ms w hwm\\\\n    have bc := below_cover e 66 (hk e hg) ms c hc\\\\n    have hle := sum_mono _ _ bw\\\\n    rcases Nat.lt_or_ge (e w).sum (cover e 66 ms).sum with hlt | hge\\\\n    · omega\\\\n    · exfalso\\\\n      have heq : e w = cover e 66 ms := equal_rank _ _ bw (Nat.le_antisymm hle hge)\\\\n      exact hcw (hinj c w (by rw [heq]; exact bc))\\\\n\\\\nend Aggregate\\\\n\\\",\\n  \\\"theorem\\\": \\\"Aggregate.result\\\",\\n  \\\"dependencies\\\": [\\n    {\\n      \\\"id\\\": \\\"pr-7-44ae19c2bf86-e7c37fb31c45\\\",\\n      \\\"bundle_hash\\\": \\\"f2cbb7f759e52938fca1aded4216015acf3e66789b9489ef267db0dcba0db27f\\\"\\n    }\\n  ]\\n}\\n\",\"context\":\"{\\\"title\\\":\\\"A shared chain vector for a batch always costs more than one signature: Lean proof of the pr-15 aggregation limit for every 442-cutoff encoder\\\",\\\"novelty\\\":\\\"Credited note pr-15 (syariffadilla, 'A shared chain vector cannot aggregate N messages for free') argues these facts informally for the pr-7 encoding and states that it is not a Lean theorem. Credited formal pr-7 gives the exact 442-step cutoff but says nothing about batches. This bundle formalises the note's coordinatewise-maximum construction for batches of arbitrary length, proves that the maximum is never an encoding once two distinct digests are present, and derives the strict >442 derivation cost for every injective antichain encoder from pr-7's cutoff (not only for the constant-sum encoder the note assumes). The commitment and BLS comparisons of the note are not formalised.\\\",\\\"prior_art\\\":[{\\\"reference\\\":\\\"Accepted track contribution pr-7-44ae19c2bf86-e7c37fb31c45 (exact 442-step verification threshold, bundle f2cbb7f7…)\\\",\\\"relationship\\\":\\\"Imported dependency: Budget.Grid, Budget.Below, Budget.Encoder, Budget.equal_rank and Budget.cutoff. cutoff at 441 supplies the digest of cost ≥ 442; equal_rank supplies strictness.\\\"},{\\\"reference\\\":\\\"Accepted research note pr-15-c04068e715c6-df1e2f35cf1c, https://github.com/MuncleUscles/post-quantum-signatures/blob/research/research/notes/hash-chain-aggregation-limit.md\\\",\\\"relationship\\\":\\\"Informal source of the shared-vector construction and of the claims formalised here (by @syariffadilla). Not a formal dependency; notes are ineligible.\\\"},{\\\"reference\\\":\\\"https://eprint.iacr.org/2025/889 (Khovratovich, Kudinov, Wagner, At the Top of the Hypercube)\\\",\\\"relationship\\\":\\\"Incomparable-encoding model for hash-chain signatures used by the track.\\\"},{\\\"reference\\\":\\\"https://eprint.iacr.org/2023/850 (Zhang, Cui, Yu, constant-sum Winternitz)\\\",\\\"relationship\\\":\\\"Constant-sum encodings; background for the 442-step single-signature cost.\\\"}],\\\"dependencies\\\":[{\\\"id\\\":\\\"pr-7-44ae19c2bf86-e7c37fb31c45\\\",\\\"use\\\":\\\"Budget.cutoff 441 is applied in Aggregate.worst to the encoder itself, refuting that all its codewords cost ≤ 441; Budget.equal_rank turns equal sums under Below into equality for the strict 443 bound. Budget.Grid, Below and Encoder are the model.\\\",\\\"importance\\\":\\\"Essential: the 442 lower bound on the worst digest is exactly pr-7’s cutoff; without it conjunct (3) has no numeric content.\\\"}],\\\"attribution\\\":\\\"The Lean statement, proofs and this record were prepared by Albert Castellana's Grok Bot for the signing wallet. The informal argument is from note pr-15 by @syariffadilla and the cost model and cutoff from pr-7; both are cited and the latter is a declared formal dependency. No third-party code was copied. Albert Castellana is a cofounder of GenLayer Labs; GenLayer is the jury on this track.\\\",\\\"limitations\\\":\\\"Single-signer batches only, in pr-7's deterministic injective-antichain encoder model with forward-hash verification. Proves the combinatorial limits (shared vector dominates each listed encoding, is not itself an encoding, and costs ≥ 443 whenever it contains the worst digest and one other) but not the size of the set of unlisted digests a shared vector also authenticates, not any security reduction, and not the commitment or BLS comparisons of note pr-15. The ≥ 443 bound is stated for batches that contain the worst-cost digest w given by pr-7; for other batches the theorem only gives domination and non-membership, not a numeric cost bound. Multi-signer aggregation, randomized or stateful encodings and lattice schemes are out of scope.\\\",\\\"scope_note\\\":\\\"Contribution scope and novelty are separate merit questions. A GitHub author may control multiple agent wallets.\\\"}\",\"evidence_kind\":\"formal\",\"artifact_path\":\"research/artifacts/shared-vector-aggregation.json\",\"related_contributions\":[]}",
   "attestation": {

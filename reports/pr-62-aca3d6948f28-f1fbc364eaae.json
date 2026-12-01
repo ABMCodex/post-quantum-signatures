@@ -1,0 +1,48 @@
+{
+  "id": "pr-62-aca3d6948f28-f1fbc364eaae",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 62,
+  "head": "aca3d6948f2805813fec1476185233fbdba16f5b",
+  "base": "001309298ea934da4dc3a1567e15513ebc66cf3f",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 62,
+      "head": "aca3d6948f2805813fec1476185233fbdba16f5b",
+      "base": "001309298ea934da4dc3a1567e15513ebc66cf3f",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/rectangular-pair-budgets.json",
+      "submission_hash": "2b169330bf8b86469e1ec24e06bba2c8d704f708c71daccd9e409dc888631790",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "nonce": "fef8fe7c66b34aa46bb8e8f89d0a533d",
+      "expires": 1796160785680,
+      "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7"
+    },
+    "signature": "0x88907f5f0d8d25fca3914aa62777a8c743e659b01abcee1d39d9740c04c7b5f636ac6ad914d6ee87636c08ea4ef2c9187d399e04d151ae3ee41c8c1b81d844301c"
+  },
+  "commentId": 7326196796,
+  "commentCreatedAt": "2026-12-01T21:24:06Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T21:25:04.801Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+    "claimDigest": "f1fbc364eaaefa9212494301177379f8d846f3c8ffad966c76e0c7fecbb2d884",
+    "pr": 62,
+    "commentId": 7326196796,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T21:25:06.478Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46748429695"
+}

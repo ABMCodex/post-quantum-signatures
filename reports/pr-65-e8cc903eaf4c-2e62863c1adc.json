@@ -1,0 +1,48 @@
+{
+  "id": "pr-65-e8cc903eaf4c-2e62863c1adc",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 65,
+  "head": "e8cc903eaf4c5b23dab32b9ffdfcf47867e9513d",
+  "base": "2cbb3558664f8fd64fd8c80bdc7b2d3a691c047f",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 65,
+      "head": "e8cc903eaf4c5b23dab32b9ffdfcf47867e9513d",
+      "base": "2cbb3558664f8fd64fd8c80bdc7b2d3a691c047f",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/shared-vector-aggregation.json",
+      "submission_hash": "f12c84dfcca2dd3b9708b110010aece5a682bdcef709f019820543151dd9e5e3",
+      "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+      "nonce": "b0c13cfd10f1ced3dbfb1662c6af7e14",
+      "expires": 1796141618688,
+      "protocol_commit": "26a150ed745004078864b9818e06dec65eb2c832"
+    },
+    "signature": "0x83ea2221b717c2bdc48fc87a4a972a391d54ff5a73fb02341caab6c82b4cb0a30c0718d04f8497e3ec3b44bae1c66a293951fcbc8ebbde666f2e599d39342e8c1b"
+  },
+  "commentId": 7316999062,
+  "commentCreatedAt": "2026-12-01T16:04:46Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T16:08:08.088Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+    "claimDigest": "2e62863c1adca399099c79c37606ea411bc15016702e7731ecc3dc26ecf93c2a",
+    "pr": 65,
+    "commentId": 7316999062,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T16:08:09.754Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46686831734"
+}

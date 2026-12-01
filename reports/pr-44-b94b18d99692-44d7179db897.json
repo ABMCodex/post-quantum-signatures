@@ -33,7 +33,7 @@
   "commentCreatedAt": "2026-12-01T17:09:04Z",
   "transactions": {},
   "startedAt": "2026-12-01T17:12:12.877Z",
-  "status": "verifying",
+  "status": "invalid",
   "walletIntake": {
     "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
     "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
@@ -43,6 +43,9 @@
     "submitted": true,
     "retries": []
   },
-  "updatedAt": "2026-12-01T17:12:14.553Z",
-  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46699742983"
+  "updatedAt": "2026-12-01T17:30:41.227Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46699742983",
+  "blockedConsensus": false,
+  "error": "Proof verifier rejected: Isolated verifier rejected: Kernel con-ron rejected serialized proof: Full verifier timed out",
+  "temporaryFailure": false
 }

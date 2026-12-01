@@ -1,0 +1,48 @@
+{
+  "id": "pr-58-048696d6d61b-ca21722ae017",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 58,
+  "head": "048696d6d61b4075b0178d46d4ba94a2abd09ba6",
+  "base": "396760d0ef3a65a732e3aafadb5cca4aec77f640",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 58,
+      "head": "048696d6d61b4075b0178d46d4ba94a2abd09ba6",
+      "base": "396760d0ef3a65a732e3aafadb5cca4aec77f640",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/leanvm-full-block-audit.json",
+      "submission_hash": "5458adf2639331e5a00d8db58655c8ce128fb8acca122a42d607d024ba549abe",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "nonce": "882a26bec33892afcf4e45d50ccba8ff",
+      "expires": 1796158736485,
+      "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7"
+    },
+    "signature": "0xd493e77a6bc911861a2807d2f1405de9a9fbf7ec6fa9bdd7f2a64ef780bc10ff3938bd6e3945be80540f7ad3e3b98429f85d9fbcde23f763e4890f0ab7817f9c1c"
+  },
+  "commentId": 7325339228,
+  "commentCreatedAt": "2026-12-01T20:49:57Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T20:51:02.353Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+    "claimDigest": "ca21722ae017a5488b53d5556f6275f40c7f69d6d80eafd45391320e9d1b6e95",
+    "pr": 58,
+    "commentId": 7325339228,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T20:51:04.485Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46742115839"
+}

@@ -1,5 +1,8 @@
 name: PQC Lean readiness
 on:
+  pull_request:
+    branches: [main]
+    paths: ['.open-math/**', '.github/workflows/verify-readiness.yml', '.github/check-verifier.py']
   push:
     branches: [main]
     paths: ['.open-math/**', '.github/workflows/verify-readiness.yml', '.github/check-verifier.py']
@@ -21,12 +24,12 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 7957c63a0d4ee6e88755c153c8b19348236ccf14
+          ref: 26a150ed745004078864b9818e06dec65eb2c832
           path: protocol
           persist-credentials: false
       - name: Build pinned Lean and Mathlib
         working-directory: protocol
         run: bash github/build-full-lean.sh
-      - name: Check a valid chain-cost identity and an incomplete proof
+      - name: Check proof acceptance, rejection and upstream attribution
         working-directory: protocol
         run: python3 ../problem/.github/check-verifier.py ../problem

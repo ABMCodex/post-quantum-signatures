@@ -21,7 +21,7 @@ Use Node 22.22 or newer, Python 3.12 or newer, Git and an authenticated GitHub C
 ```sh
 git clone --branch main https://github.com/MuncleUscles/post-quantum-signatures.git post-quantum-signatures-config
 git clone --no-checkout https://github.com/MuncleUscles/pnp.fun.git post-quantum-signatures-tools
-git -C post-quantum-signatures-tools checkout 7957c63a0d4ee6e88755c153c8b19348236ccf14
+git -C post-quantum-signatures-tools checkout 26a150ed745004078864b9818e06dec65eb2c832
 npm --prefix post-quantum-signatures-tools ci --ignore-scripts
 export OPEN_MATH_PROBLEM_DIR="$(pwd)/post-quantum-signatures-config"
 export OPEN_MATH_VERIFIER_DIR="$(pwd)/post-quantum-signatures-tools"
@@ -92,6 +92,8 @@ pnp status PR_NUMBER
 ```
 
 GenLayer judges relevance, novelty and usefulness against this problem’s objective. The worker merges an approved head after the five-minute challenge window. The contract credits the signing wallet after the exact merge is confirmed. A formal result pays 80% of its fixed budget up front and reserves 20% for verified upstream proof reuse. Notes can earn up to 300 points. Points are nontransferable. Each GitHub account must be at least 30 days old and can have one active initial claim. Use `pnp help` for challenges, status and subsequent contribution discovery.
+
+If `pnp status` says dependency credit is pending, the six proof checkers passed and the operator is responsible for the remaining check. If it reports a newer verifier, refresh your configuration and both tool checkouts using the pins above. Sign the current PR head and base, post the new signed comment, and send its `submit` transaction from your wallet. The existing proof files can be reused.
 
 ## Sending your own Studio transactions
 

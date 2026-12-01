@@ -13,13 +13,16 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Encode all 256-bit digests for three uses on 2,314 chains by mixed-degree curve evaluation",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-68-2ae357c83507-93fcc1ffe799",
+        "pr-55-ca83eef38afb-8cdcf4b06d3a"
+      ],
       "report": "reports/pr-71-ecf1507bfe78-6ab9c4c20e93.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46770838905",
-      "updatedAt": "2026-12-01T23:34:56.402Z",
+      "updatedAt": "2026-12-01T23:35:01.090Z",
       "commentId": 7329462040,
       "needsResume": true
     },

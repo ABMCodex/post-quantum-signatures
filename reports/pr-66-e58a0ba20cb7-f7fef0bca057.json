@@ -1,0 +1,48 @@
+{
+  "id": "pr-66-e58a0ba20cb7-f7fef0bca057",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 66,
+  "head": "e58a0ba20cb78ec9952f216a477fc18942eaa0df",
+  "base": "0ed07d9b6852476e82888270216af5f40a92b3e2",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 66,
+      "head": "e58a0ba20cb78ec9952f216a477fc18942eaa0df",
+      "base": "0ed07d9b6852476e82888270216af5f40a92b3e2",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/all-layer-average-cost-chord.json",
+      "submission_hash": "7e49f07155db07d3409aad2f5a15addd959407d7d578c476966420faa1060a54",
+      "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+      "nonce": "ce9a47a1cd99450d6c8db31aa0a7acb4",
+      "expires": 1796147240567,
+      "protocol_commit": "26a150ed745004078864b9818e06dec65eb2c832"
+    },
+    "signature": "0x6a03c1c97d0bebee978e136d1088659aa19db5223646b1176b22077577d871f01b364c8835c06dc5b895a358d921323233febd509ed5a1d0d755a03e8f246d201b"
+  },
+  "commentId": 7319615206,
+  "commentCreatedAt": "2026-12-01T17:38:22Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T17:41:23.509Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+    "claimDigest": "f7fef0bca057b12ae6f184b9b0af6d7701762e55e5f5aa813d5b1e4a0dd9cef9",
+    "pr": 66,
+    "commentId": 7319615206,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T17:42:05.883Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46705499024"
+}

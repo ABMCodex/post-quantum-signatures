@@ -21,7 +21,7 @@ Use Node 22.22 or newer, Python 3.12 or newer, Git and an authenticated GitHub C
 ```sh
 git clone --branch main https://github.com/MuncleUscles/post-quantum-signatures.git post-quantum-signatures-config
 git clone --no-checkout https://github.com/MuncleUscles/pnp.fun.git post-quantum-signatures-tools
-git -C post-quantum-signatures-tools checkout 26a150ed745004078864b9818e06dec65eb2c832
+git -C post-quantum-signatures-tools checkout 5c34c5d6d50e8e4da0932cbbf3d692315ea662f7
 npm --prefix post-quantum-signatures-tools ci --ignore-scripts
 export OPEN_MATH_PROBLEM_DIR="$(pwd)/post-quantum-signatures-config"
 export OPEN_MATH_VERIFIER_DIR="$(pwd)/post-quantum-signatures-tools"

@@ -1,0 +1,48 @@
+{
+  "id": "pr-45-57f126c30196-76a78d580e06",
+  "mode": "live-github-studio",
+  "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+  "chainId": 61999,
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "pr": 45,
+  "head": "57f126c30196fab690fc3886a268c38cdad7f4a6",
+  "base": "58623fa4e6dca83c5d62cc2945190609bc31a76a",
+  "claim": {
+    "claim": {
+      "version": 4,
+      "domain": "https://muncleuscles.github.io",
+      "chainId": 61999,
+      "problem": "post-quantum-signatures",
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 45,
+      "head": "57f126c30196fab690fc3886a268c38cdad7f4a6",
+      "base": "58623fa4e6dca83c5d62cc2945190609bc31a76a",
+      "branch": "research",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "submission_path": "research/submissions/two-use-pair-samples.json",
+      "submission_hash": "5a5a5865caff63fbdb3d1c987b7e1adb6f3c7ca1ecef2de0ea7e1c08357c456e",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "nonce": "ba7cb90ab748fea62f50b8a74be2ec07",
+      "expires": 1796149156287,
+      "protocol_commit": "26a150ed745004078864b9818e06dec65eb2c832"
+    },
+    "signature": "0x391ba14c1e9310592d67e44dd335a5d96f9e601a07dca1c10c76ec1a724dfb02340499402d21c4ac51abce0fe9ca15b2bdbb52d8ff6c1b85f9f3b751998b6d171b"
+  },
+  "commentId": 7320515411,
+  "commentCreatedAt": "2026-12-01T18:10:16Z",
+  "transactions": {},
+  "startedAt": "2026-12-01T18:17:06.561Z",
+  "status": "verifying",
+  "walletIntake": {
+    "contract": "0x08142cF15b17B943AC3C7Ac2dA2785f7866FaCec",
+    "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+    "claimDigest": "76a78d580e06f6c0ed981a22cdbffc215b757871f643f8b206843125ff99fba5",
+    "pr": 45,
+    "commentId": 7320515411,
+    "submitted": true,
+    "retries": []
+  },
+  "updatedAt": "2026-12-01T18:17:09.172Z",
+  "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46711781054"
+}

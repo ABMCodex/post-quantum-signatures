@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Weighted own patterns for r-time hash-chain encodings: Füredi's bound without the w^t factor, and more than 65r + 1 chains for every r from 69",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-85-bcbbf2d8e754-dd2d6ae12496",
+        "pr-87-c756b3818979-387c0dd8c470"
+      ],
       "report": "reports/pr-88-56aa60588059-cee6f6070cb9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46997856533",
-      "updatedAt": "2026-12-02T23:58:43.191Z",
+      "updatedAt": "2026-12-02T23:58:49.474Z",
       "commentId": 7362439727,
       "needsResume": true
     },

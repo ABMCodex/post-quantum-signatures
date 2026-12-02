@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Füredi's r-time bound for hash-chain encodings in closed form, Ω(r² log N / log r) for all N, and more than 65r + 1 chains for every r from 108 to 2^32",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-85-bcbbf2d8e754-dd2d6ae12496"
       ],
       "report": "reports/pr-87-c756b3818979-387c0dd8c470.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46973088115",
-      "updatedAt": "2026-12-02T21:38:29.371Z",
+      "updatedAt": "2026-12-02T21:38:36.932Z",
       "commentId": 7359116201,
       "needsResume": true
     },

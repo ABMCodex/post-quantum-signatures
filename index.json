@@ -1,6 +1,37 @@
 {
   "entries": [
     {
+      "id": "pr-68-2ae357c83507-93fcc1ffe799",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 68,
+      "head": "2ae357c835079ec12e134af3654cdc9a27b59f26",
+      "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "26a150ed745004078864b9818e06dec65eb2c832",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "An explicit three-use encoder for all 2^256 digests on 3,136 radix-16 chains, by Kautz–Singleton over any prime field",
+      "status": "credited",
+      "points": "400",
+      "awardBudget": "500",
+      "initialPaid": "400",
+      "impactReserve": "100",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": null,
+      "dependencies": [
+        "pr-23-49fe380bcf66-dce8a55a095b",
+        "pr-50-d4a93b946213-c3ee7f3ed17e"
+      ],
+      "report": "reports/pr-68-2ae357c83507-93fcc1ffe799.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46865529794",
+      "updatedAt": "2026-12-02T10:55:32.776Z",
+      "commentId": 7322344632,
+      "needsResume": true
+    },
+    {
       "id": "pr-75-c81e701496d1-7bd4d5536054",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,
@@ -455,37 +486,6 @@
       "updatedAt": "2026-12-01T20:11:24.475Z",
       "commentId": 7323762938,
       "needsResume": false
-    },
-    {
-      "id": "pr-68-2ae357c83507-93fcc1ffe799",
-      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 68,
-      "head": "2ae357c835079ec12e134af3654cdc9a27b59f26",
-      "wallet": "0x495972dba6258A483490F69717a785982b810E3C",
-      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
-      "protocolCommit": "26a150ed745004078864b9818e06dec65eb2c832",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "An explicit three-use encoder for all 2^256 digests on 3,136 radix-16 chains, by Kautz–Singleton over any prime field",
-      "status": "credited",
-      "points": "400",
-      "awardBudget": "500",
-      "initialPaid": "400",
-      "impactReserve": "100",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": null,
-      "dependencies": [
-        "pr-23-49fe380bcf66-dce8a55a095b",
-        "pr-50-d4a93b946213-c3ee7f3ed17e"
-      ],
-      "report": "reports/pr-68-2ae357c83507-93fcc1ffe799.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46723387188",
-      "updatedAt": "2026-12-01T19:36:45.554Z",
-      "commentId": 7322344632,
-      "needsResume": true
     },
     {
       "id": "pr-45-57f126c30196-76a78d580e06",

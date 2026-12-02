@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Füredi own-pattern bound for r-time hash-chain encodings: quadratic in r, beating 65r+1 from r = 110 (≥ 12,845 chains at r = 150, ≥ 400,467 at r = 1000)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-85-bcbbf2d8e754-dd2d6ae12496.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46958330159",
-      "updatedAt": "2026-12-02T20:10:10.248Z",
+      "updatedAt": "2026-12-02T20:10:15.709Z",
       "commentId": 7357053403,
       "needsResume": true
     },

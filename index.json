@@ -20,14 +20,36 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-68-2ae357c83507-93fcc1ffe799",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-23-49fe380bcf66-dce8a55a095b",
+            "points": "33",
+            "reason": "Useful, replaceable infrastructure: coverFree_image uses the existing CoverFree and join model and le_of_le_join to connect the new encoder to the established security condition; family_join applies few_time.1 to prove incomparability of triple joins in the selected result. This is actual theorem reuse, not merely a shared definition or citation, but the elementary join implication does not justify a higher band."
+          },
+          {
+            "band": 1,
+            "id": "pr-50-d4a93b946213-c3ee7f3ed17e",
+            "points": "33",
+            "reason": "Useful, replaceable known infrastructure: ks_noForge applies two_time_code_lite.1 for the concatenation argument used at both encoding levels, while rs_agree uses roots, hor and hor_sub for the prime-field agreement bound. These artifacts substantively support the construction, but implement known Kautz–Singleton concatenation and polynomial root bounds; their centrality and repeated application do not create discovery credit or separate awards."
+          }
+        ],
+        "reason": "Award two bands total, paying 66 points from the existing 100-point reserve; return the remaining 34 points to the downstream contributor, leaving the 400-point upfront payout unchanged. The evidence supports two distinct infrastructure roles, not artificial splitting or circular attribution. The direct use of the cover-free implication is counted separately from concatenation and root bounds, without recursively rewarding dependencies or duplicating credit for repeated applications. No higher band is justified by the demonstrated use of known mathematics. Identity and account arrangements play no role."
+      },
       "dependencies": [
         "pr-23-49fe380bcf66-dce8a55a095b",
         "pr-50-d4a93b946213-c3ee7f3ed17e"
       ],
       "report": "reports/pr-68-2ae357c83507-93fcc1ffe799.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46865529794",
-      "updatedAt": "2026-12-02T10:56:20.763Z",
+      "updatedAt": "2026-12-02T10:56:26.787Z",
       "commentId": 7322344632,
       "needsResume": true
     },

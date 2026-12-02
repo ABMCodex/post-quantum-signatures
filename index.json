@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "id": "pr-57-e0959c15315e-a9b4363cb905",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 57,
+      "head": "e0959c15315e8087027bca5a3dd2150556dbc5c6",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+      "evidenceKind": "research-note",
+      "verification": "not-formal",
+      "title": "Bound verification and signing work for a fixed 559-chain two-use encoder",
+      "status": "credited",
+      "points": "300",
+      "awardBudget": "300",
+      "initialPaid": "300",
+      "impactReserve": "0",
+      "reserveReturned": "0",
+      "reserveSettled": true,
+      "impact": null,
+      "dependencies": [
+        "pr-53-dafcaaf6ebd4-98e7fd214553"
+      ],
+      "report": "reports/pr-57-e0959c15315e-a9b4363cb905.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46875075899",
+      "updatedAt": "2026-12-02T11:50:24.488Z",
+      "commentId": 7324925038,
+      "needsResume": true
+    },
+    {
       "id": "pr-76-9b4c1af8ca18-078879798511",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,
@@ -434,36 +464,6 @@
       "updatedAt": "2026-12-01T21:01:29.734Z",
       "commentId": 7325339228,
       "needsResume": false
-    },
-    {
-      "id": "pr-57-e0959c15315e-a9b4363cb905",
-      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 57,
-      "head": "e0959c15315e8087027bca5a3dd2150556dbc5c6",
-      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
-      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
-      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
-      "evidenceKind": "research-note",
-      "verification": "not-formal",
-      "title": "Bound verification and signing work for a fixed 559-chain two-use encoder",
-      "status": "credited",
-      "points": "300",
-      "awardBudget": "300",
-      "initialPaid": "300",
-      "impactReserve": "0",
-      "reserveReturned": "0",
-      "reserveSettled": true,
-      "impact": null,
-      "dependencies": [
-        "pr-53-dafcaaf6ebd4-98e7fd214553"
-      ],
-      "report": "reports/pr-57-e0959c15315e-a9b4363cb905.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46739464805",
-      "updatedAt": "2026-12-01T20:49:56.682Z",
-      "commentId": 7324925038,
-      "needsResume": true
     },
     {
       "id": "pr-56-5822f0bb8a57-0e8a8ba42f42",

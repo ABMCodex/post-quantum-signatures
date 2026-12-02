@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-87-c756b3818979-387c0dd8c470",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-85-bcbbf2d8e754-dd2d6ae12496",
+            "points": "80",
+            "reason": "The downstream proof applies the earlier chain-specific own-pattern bound through Fu.result.1 in both the general closed-form derivation and the uniform-range estimates; small_cube supplies the low-dimensional cases. The main bound encapsulates substantive greedy-covering, removal-rank and antichain-counting arguments, so replacing it would require reconstructing the central combinatorial machinery, not substituting routine infrastructure. This supports substantive reuse, without discovery credit for the classical Füredi argument."
+          }
+        ],
+        "reason": "The evidence supports one band2 award, totaling 80 points. The earlier artifact proves a standalone implicit chain bound and concrete instances; the downstream artifact adds closed-form conversion and uniform parameter ranges using additional counting and arithmetic arguments. Their close relationship does not by itself establish artificial splitting, and the demonstrated use is neither circular nor citation-only. Repeated applications and the small-cube helper are assessed together, not rewarded separately. The classical underlying mathematics and limited demonstrated downstream reach do not justify band3. The remaining 40 reserve points return to the downstream contributor; the existing 480-point upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-85-bcbbf2d8e754-dd2d6ae12496"
       ],
       "report": "reports/pr-87-c756b3818979-387c0dd8c470.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46973088115",
-      "updatedAt": "2026-12-02T21:40:55.415Z",
+      "updatedAt": "2026-12-02T21:41:01.841Z",
       "commentId": 7359116201,
       "needsResume": true
     },

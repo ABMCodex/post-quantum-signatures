@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Equality case of #14's average-cost bound: one full cost layer is the only incomparable encoding attaining it, and #66's chord is strict above s+1",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-14-0fe451f099e7-41005857ee53",
+        "pr-66-e58a0ba20cb7-f7fef0bca057"
+      ],
       "report": "reports/pr-76-9b4c1af8ca18-078879798511.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46871122327",
-      "updatedAt": "2026-12-02T11:33:10.043Z",
+      "updatedAt": "2026-12-02T11:33:16.368Z",
       "commentId": 7343908824,
       "needsResume": true
     },

@@ -20,14 +20,36 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-76-9b4c1af8ca18-078879798511",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-14-0fe451f099e7-41005857ee53",
+            "points": "20",
+            "reason": "Useful known mathematical infrastructure is substantively reused: layer_pos supplies positive denominators, layer_symm and cost_add_rank identify the full cost layer and its cardinality, and LYM and log-concavity support the strict chord summation through the imported wrappers. These are actual proof obligations, not citation-only use. Classical product-of-chains infrastructure is replaceable in principle and merits modest infrastructure impact, not discovery credit."
+          },
+          {
+            "band": 1,
+            "id": "pr-66-e58a0ba20cb7-f7fef0bca057",
+            "points": "20",
+            "reason": "The downstream proof uses the all-layer chord inequality to turn average-cost equality into chord equality, uses point for the weak bounds at every codeword, and uses up to initialize the strict upward induction. This is meaningful reuse of the supporting-line formalization, beyond merely restating its inequality. However, the strict induction and strict summation are supplied downstream, while the reused chord machinery is replaceable infrastructure derived from classical LYM and log-concavity; a higher band is not warranted."
+          }
+        ],
+        "reason": "Award two bands total, paying 40 points from the existing 60-point reserve. The remaining 20 points return to the downstream contributor; the upfront 240-point payout is unchanged. The two awards recognize distinct direct uses, without separately rewarding the same LYM/log-concavity content through both dependency paths. The evidence shows a genuine rigidity extension rather than citation-only duplication or a circular dependency, but does not establish unusually strong impact or justify spending the final band. No recursive propagation or discovery credit is assigned."
+      },
       "dependencies": [
         "pr-14-0fe451f099e7-41005857ee53",
         "pr-66-e58a0ba20cb7-f7fef0bca057"
       ],
       "report": "reports/pr-76-9b4c1af8ca18-078879798511.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46871122327",
-      "updatedAt": "2026-12-02T11:43:41.493Z",
+      "updatedAt": "2026-12-02T11:43:48.249Z",
       "commentId": 7343908824,
       "needsResume": true
     },

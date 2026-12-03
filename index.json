@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The sharp q-tolerant bound holds in the two middle layers: |F| <= C(n, n/2) + q(F)/(n/2+1), with mid+T tightness and the even-n equality case",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-96-72a43eaa8716-e231177cc9d6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47125376197",
-      "updatedAt": "2026-12-03T14:29:39.147Z",
+      "updatedAt": "2026-12-03T14:29:46.417Z",
       "commentId": 7381256754,
       "needsResume": true
     },

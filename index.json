@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-94-b7d7985a86d3-a88fd6144abf",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-19-7f6b880b763c-fd87900ebb67",
+            "points": "20",
+            "reason": "The settled downstream result pr-94-b7d7985a86d3-a88fd6144abf opens PR19's ChainTolerance namespace and uses its Code/q/level model, capacity_bound for the q = 0 case, and twoLevel_card/twoLevel_q for the equality case. This is verified proof-body reuse of useful formal infrastructure, but the model and pair-count lemmas are simple and replaceable, and the main inequality is known mathematics formalized by the downstream result, so only modest infrastructure credit is supported."
+          }
+        ],
+        "reason": "Only pr-19-7f6b880b763c-fd87900ebb67 is eligible and has verified proof-body use by the downstream result. The reuse is meaningful but replaceable and primarily provides the formal model and tight two-layer example, not the downstream result's main mathematical content."
+      },
       "dependencies": [
         "pr-19-7f6b880b763c-fd87900ebb67"
       ],
       "report": "reports/pr-94-b7d7985a86d3-a88fd6144abf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47108503423",
-      "updatedAt": "2026-12-03T13:02:02.753Z",
+      "updatedAt": "2026-12-03T13:02:08.871Z",
       "commentId": 7378751541,
       "needsResume": true
     },

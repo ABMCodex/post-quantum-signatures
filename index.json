@@ -20,14 +20,36 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-90-48c81a2c974e-6346fceb4626",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-68-2ae357c83507-93fcc1ffe799",
+            "points": "20",
+            "reason": "The downstream family proof directly applies the general concatenation theorem with the one-hot inner code, obtaining cover-freeness and cardinality p^t; its closed form and five finite instances depend on this application. This is meaningful reuse of a general interface, not merely reuse of the earlier three-use instance. The underlying construction is standard, replaceable mathematical infrastructure, so no discovery credit or higher band is warranted."
+          },
+          {
+            "band": 1,
+            "id": "pr-87-c756b3818979-387c0dd8c470",
+            "points": "20",
+            "reason": "The downstream lower-bound proof applies the earlier logarithmic bound and establishes 2^(n-1) <= |F| - (r-1), supplying a quantitative lower benchmark in the same variables as the constructions. This is useful infrastructure reuse for the upper/lower comparison. The specialization largely repeats the earlier bound and does not enable the upper constructions, limiting credit to one modest band rather than treating the restatement as a new discovery."
+          }
+        ],
+        "reason": "Award two bands total: 40 points from the existing 60-point reserve. Both artifacts have concrete mathematical uses, but those uses are standard instantiation and specialization, not unusually strong impact. The evidence shows distinct upper-construction and lower-benchmark roles, with no circular attribution demonstrated; repeated instances and restated conclusions receive no separate allocations. No recursive credit is assigned to dependencies of these artifacts. The remaining 20 points return to the downstream contributor, the 240-point upfront payout remains unchanged, and the fixed 300-point total is preserved. Identity and account arrangements play no role."
+      },
       "dependencies": [
         "pr-68-2ae357c83507-93fcc1ffe799",
         "pr-87-c756b3818979-387c0dd8c470"
       ],
       "report": "reports/pr-90-48c81a2c974e-6346fceb4626.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47020899393",
-      "updatedAt": "2026-12-03T03:17:01.854Z",
+      "updatedAt": "2026-12-03T03:17:09.959Z",
       "commentId": 7365630932,
       "needsResume": true
     },

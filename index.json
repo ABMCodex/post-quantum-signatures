@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-89-654969679ede-56bc57a6e239",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-87-c756b3818979-387c0dd8c470",
+            "points": "20",
+            "reason": "Concrete reuse occurs in two places: choose_mul_pow_le supplies the binomial estimate in choose_core and hence the power bound underlying downstream parts (i)–(iv); FuC.result's short-chain logarithmic bound supplies the first branch of the minimum in part (v). This is useful mathematical infrastructure, not merely an import or citation. However, the binomial estimate is replaceable known mathematics, and part (v) packages an existing bound rather than establishing the new all-chain-length estimates. The weighted counting argument is separately attributed and is not credited to this eligible artifact. These uses support one modest infrastructure band, not substantive discovery credit or a higher impact band."
+          }
+        ],
+        "reason": "Award one band, totaling 20 points from the existing 60-point reserve. The evidence establishes useful reuse but not unusually strong or beyond-routine impact attributable to the eligible artifact. The successive refinements and verbatim restatement of the weighted count do not justify duplicate credit, and no circular attribution is needed to support this allocation. No allocation is made to unlisted artifacts and no recursive propagation occurs. The remaining 40 reserve points return to the downstream contributor; the existing 240-point upfront payout and fixed 300-point total budget remain unchanged. Identity and account arrangements play no role."
+      },
       "dependencies": [
         "pr-87-c756b3818979-387c0dd8c470"
       ],
       "report": "reports/pr-89-654969679ede-56bc57a6e239.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47005048463",
-      "updatedAt": "2026-12-03T00:58:24.960Z",
+      "updatedAt": "2026-12-03T00:58:30.251Z",
       "commentId": 7363435887,
       "needsResume": true
     },

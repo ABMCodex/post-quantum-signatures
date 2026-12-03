@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Explicit r-use hash-chain encoders for every r: Kautz–Singleton with one-hot inner words, all 2^256 digests for r = 4 to 1000, bracketed by Füredi's bound",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-68-2ae357c83507-93fcc1ffe799",
+        "pr-87-c756b3818979-387c0dd8c470"
+      ],
       "report": "reports/pr-90-48c81a2c974e-6346fceb4626.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47020899393",
-      "updatedAt": "2026-12-03T02:52:52.048Z",
+      "updatedAt": "2026-12-03T02:52:57.678Z",
       "commentId": 7365630932,
       "needsResume": true
     },

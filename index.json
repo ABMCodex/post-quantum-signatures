@@ -20,14 +20,36 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-88-56aa60588059-cee6f6070cb9",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-85-bcbbf2d8e754-dd2d6ae12496",
+            "points": "120",
+            "reason": "Substantive chain-specific reuse supports both the central proof and a full parameter range: the weighted removal induction applies sq, sq_two, arA and arB, together with join bounds, while Fu.result part (ii) supplies the large-r branch beyond 2^32. Replacing this contribution would require rebuilding the removal framework and proving a structural cover-free bound, not merely replacing an import. The superseded middle-layer count receives no credit, and the classical own-subset method receives no discovery credit."
+          },
+          {
+            "band": 1,
+            "id": "pr-87-c756b3818979-387c0dd8c470",
+            "points": "60",
+            "reason": "Useful but replaceable infrastructure: choose_mul_pow_le is applied in the new closed-form estimate, and cl and cq establish conditions for the improved parameter ranges. These are concrete proof-body uses, but standard binomial estimates and elementary arithmetic could replace them. The invocation of the previous uniform-range theorem also saves proof work, but restating that established range does not constitute a separate mathematical advance or justify a higher band."
+          }
+        ],
+        "reason": "Award three bands total, paying 180 points from the existing reserve; the 720-point upfront payout and 900-point fixed total remain unchanged. The awards distinguish substantive reuse of the chain-removal framework and structural theorem from replaceable counting and range infrastructure. Shared foundations and previously established ranges are not counted twice. The evidence supports neither circular attribution nor an additional award for artificial splitting; identity arrangements play no role. No recursive propagation occurs."
+      },
       "dependencies": [
         "pr-85-bcbbf2d8e754-dd2d6ae12496",
         "pr-87-c756b3818979-387c0dd8c470"
       ],
       "report": "reports/pr-88-56aa60588059-cee6f6070cb9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/46997856533",
-      "updatedAt": "2026-12-03T00:09:25.591Z",
+      "updatedAt": "2026-12-03T00:09:32.989Z",
       "commentId": 7362439727,
       "needsResume": true
     },

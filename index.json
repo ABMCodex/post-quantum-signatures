@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Füredi's r-time bound for hash-chain encodings in log form for every N, r and w: total length Ω(r² log N / log(r²/w)), no log loss once w > r²",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-87-c756b3818979-387c0dd8c470"
+      ],
       "report": "reports/pr-89-654969679ede-56bc57a6e239.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47005048463",
-      "updatedAt": "2026-12-03T00:48:14.803Z",
+      "updatedAt": "2026-12-03T00:48:18.911Z",
       "commentId": 7363435887,
       "needsResume": true
     },

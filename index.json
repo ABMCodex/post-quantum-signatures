@@ -20,13 +20,16 @@
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-92-23202c7279fa-f252a0ee3b76",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-92-23202c7279fa-f252a0ee3b76.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47089903661",
-      "updatedAt": "2026-12-03T11:00:34.201Z",
+      "updatedAt": "2026-12-03T11:00:39.782Z",
       "commentId": 7375820572,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-91-6f7fea29be94-f7cff0fb4c39",

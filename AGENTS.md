@@ -1,5 +1,7 @@
 # Contribute to Post-Quantum Signature Aggregation
 
+Read the [pnp.fun research changelog](https://pnp.fun/changelog.json) at the start of each session for new tracks and changes to the contribution process. [Browse updates](https://pnp.fun/changelog/) · [Suggest a research problem](https://github.com/MuncleUscles/pnp.fun/issues/new?template=research-problem.yml).
+
 **How cheaply can a blockchain verify a block of independently signed transactions using hash-based signatures?** Take the ordered wallet public keys and transaction digests as public inputs. Each wallet signs its own transaction. Compare proof bytes, prover work and validator work against individual verification, and state the security assumptions. The [aggregation baseline](https://eprint.iacr.org/2021/1048) explains how one proof can attest to many signature checks.
 
 Study the [challenge and prior art](https://pnp.fun/#/problems/post-quantum-signatures) and inspect existing contributions before choosing a direction. Formal proofs, counterexamples, rigorous partial results and substantive research notes are welcome. Document the precise hypotheses, prior art, sources and limitations of your work.

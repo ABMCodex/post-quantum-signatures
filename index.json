@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Machine-checked sharp q-tolerant bound for every family: |F|(n/2+1) <= C(n,n/2)(n/2+1) + q(F), by averaging a Hall chain partition over relabellings",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "240",
+      "awardBudget": "300",
+      "initialPaid": "240",
+      "impactReserve": "60",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-19-7f6b880b763c-fd87900ebb67"
       ],
       "report": "reports/pr-94-b7d7985a86d3-a88fd6144abf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47108503423",
-      "updatedAt": "2026-12-03T12:59:27.176Z",
+      "updatedAt": "2026-12-03T12:59:33.271Z",
       "commentId": 7378751541,
       "needsResume": true
     },

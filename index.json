@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-125-682af5f70fdc-41b268c5d58a",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "80",
+            "reason": "Substantive reuse extends beyond the replaceable 450-hash baseline: the downstream proof transforms this artifact's exact conditional binomial sum into a whole-tuple-event lower bound and necessary entropy inequality, then uses its validity constraints and byte/hash formulas to derive the global verifier floors. Replacing that mathematical substrate would require reconstructing the model and its connection to those bounds, not merely substituting a citation. This is reuse credit, not discovery credit for the underlying known mathematics. Unused aggregation laws and open goals receive no credit."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The evidence supports substantive model-level reuse, but not unusually strong impact warranting band3. The baseline equality alone would merit only modest infrastructure credit; it is not counted separately. No artificial splitting, circular attribution or duplicate allocation is evidenced. The remaining 40 reserve points return to the downstream contributor, with the upfront payout unchanged and no recursive propagation."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-125-682af5f70fdc-41b268c5d58a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47444463524",
-      "updatedAt": "2026-12-04T23:37:07.200Z",
+      "updatedAt": "2026-12-04T23:37:12.095Z",
       "commentId": 7426770327,
       "needsResume": true
     },

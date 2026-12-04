@@ -89,7 +89,7 @@ def Goal1_GeneralSwapMin : Prop :=
 
 **Meaning:** States across every nontrivial alphabet size `b ≥ 2`, chain count `v ≥ 2`, and interior target sum `1 ≤ T ≤ v(b - 1) - 1` that `minSwapBound b v T` is both a universal lower bound on `(genSwapPairs x).card` (splitting on `(b - 1) ∣ T` vs `(b - 1) ∤ T`) and attained by an extremal concentrator codeword, generalizing `swapPairs_min_827` from `(4, 58, 106)`.
 
-### 2. Target — `Goal2_GeneralMinExposure` (Universal Minimum Two-Codeword Exposure)
+### 2. Target — `Goal2_GeneralMinExposure` (Universal Minimum Two-Codeword Exposure — **Cleared in [`pr-101`](https://github.com/MuncleUscles/post-quantum-signatures/pull/101)**)
 
 ```lean
 def Goal2_GeneralMinExposure : Prop :=

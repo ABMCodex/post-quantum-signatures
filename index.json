@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-99-5d73537ae831-8a773b1f1d9a",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-97-60c847219388-0d8d1ce6286c",
+            "points": "40",
+            "reason": "The downstream proof substantively uses the exact constant-sum word model, admissible-swap predicate, and minimum-bound specification throughout its general counting argument and witness construction. This is useful but readily replaceable mathematical infrastructure. The explicit return of the earlier 827 theorem does not justify a higher band: it isolates a specialization already covered by the general argument, which supplies its own profile identity, capacity bounds, comparison, and packed witness. No separate discovery credit or duplicated credit is awarded for that branch."
+          }
+        ],
+        "reason": "Award one band (40 points) from the existing 120-point reserve for demonstrated infrastructure reuse. The evidence does not establish substantive dependence on the earlier concrete theorem beyond an avoidable special-case branch, nor unusually strong impact. The remaining 80 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged."
+      },
       "dependencies": [
         "pr-97-60c847219388-0d8d1ce6286c"
       ],
       "report": "reports/pr-99-5d73537ae831-8a773b1f1d9a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47231415078",
-      "updatedAt": "2026-12-04T00:11:46.843Z",
+      "updatedAt": "2026-12-04T00:11:51.242Z",
       "commentId": 7396112847,
       "needsResume": true
     },

@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Push below pr-111: 3,208 signature bytes and 431 verifier hashes at 65,536 queries",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-124-3740a3171d07-6242ecab7231.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47435763002",
-      "updatedAt": "2026-12-04T22:36:02.724Z",
+      "updatedAt": "2026-12-04T22:36:07.802Z",
       "commentId": 7425629831,
       "needsResume": true
     },

@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Prove the sharp two-codeword exposure minimum for every interior constant-sum layer",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-97-60c847219388-0d8d1ce6286c",
+        "pr-99-5d73537ae831-8a773b1f1d9a"
+      ],
       "report": "reports/pr-101-0dc58b904017-89b75241dc07.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47238851451",
-      "updatedAt": "2026-12-04T00:58:37.522Z",
+      "updatedAt": "2026-12-04T00:58:43.370Z",
       "commentId": 7397079428,
       "needsResume": true
     },

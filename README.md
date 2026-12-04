@@ -78,7 +78,7 @@ Each goal is defined as a closed `Prop` in `LeanXmssCode` and registered in `Lea
 
 **Expected truth & verification status:** All three goals are **expected true** — checked exhaustively across all admissible `(b, v, T)` triples with `b^v ≤ 1.1M` (`5,889` triples for Goals 1 and 2; `2,317` triples for Goal 3) plus an exact `25,969`-profile scan at `(4, 58, 106)`, and supported by paper proofs, though none is formalized in Lean yet. In particular, `Goal3_GeneralJumpLaw` follows on paper from rank symmetry and rank unimodality of finite chain products (de Bruijn, van Ebbenhorst Tengbergen, and Kruyswijk 1951) combined with greedy profile optimization at `∑ min = T - 2`; the **`Frontier`** label reflects **Lean formalization and 30 KB proof-engineering difficulty** (since chain-product unimodality is not pre-packaged in Mathlib) rather than an open mathematical conjecture.
 
-### 1. Warm-up — `Goal1_GeneralSwapMin` (Universal Swap-Neighbor Minimum)
+### 1. Warm-up — `Goal1_GeneralSwapMin` (Universal Swap-Neighbor Minimum — **Cleared in [`pr-99`](https://github.com/MuncleUscles/post-quantum-signatures/pull/99)**)
 
 ```lean
 def Goal1_GeneralSwapMin : Prop :=

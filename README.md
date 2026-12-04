@@ -102,7 +102,7 @@ def Goal2_GeneralMinExposure : Prop :=
 
 **Meaning:** States across all nontrivial `(b, v, T)` constant-sum codes that any two distinct valid codewords `x ≠ x'` admit at least `minExposureBound b v T = v - min ((T - 1) / (b - 1)) (v - 2)` valid codewords dominating `min(x, x')` coordinatewise, and that equality is attained by some distinct codeword pair (recovering `23` at `(4, 58, 106)` and capturing the high-sum saturation regime `(T - 1) / (b - 1) ≥ v - 2` where the minimum stabilizes at `2`).
 
-### 3. Frontier — `Goal3_GeneralJumpLaw` (Universal Non-Adjacent Exposure Jump Law)
+### 3. Frontier — `Goal3_GeneralJumpLaw` (Universal Non-Adjacent Exposure Jump Law — **Cleared in [`pr-102`](https://github.com/MuncleUscles/post-quantum-signatures/pull/102)**)
 
 ```lean
 def Goal3_GeneralJumpLaw : Prop :=

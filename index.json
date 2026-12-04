@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-117-a82a0b5ff9c5-cd2d2ee81064",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "20",
+            "reason": "The downstream threshold proof extracts the certified raw-gas equality 127000 and dependency-floor equality 4160 from the earlier result and rewrites its strict gas comparison with them. This is useful mathematical infrastructure connecting the threshold theorem to the concrete cost model, not merely an import or citation. However, these equalities are readily replaceable by direct arithmetic from the definitions; the sharp adaptive bound and attaining construction do not depend on the earlier security proof. Registering the goal itself earns no additional credit."
+          }
+        ],
+        "reason": "Award one band, paying 20 points from the existing 60-point reserve. The demonstrated reuse supports modest infrastructure impact, not discovery credit or a higher band. No additional award is justified by goal registration, bundled unused results, or duplicated descriptions of the same gas-baseline use. The evidence establishes a forward dependency, with no demonstrated circular attribution. The remaining 40 points return to the downstream contributor; the existing 240-point upfront payout is unchanged, and no extra points or recursive propagation are authorized."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-117-a82a0b5ff9c5-cd2d2ee81064.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47394797536",
-      "updatedAt": "2026-12-04T18:24:05.281Z",
+      "updatedAt": "2026-12-04T18:24:11.895Z",
       "commentId": 7419549843,
       "needsResume": true
     },

@@ -1,10 +1,44 @@
-# Post-Quantum Signatures (`leanXMSS` Specification Draft & Universal `(b, v, T)` WOTS+C Constant-Sum Laws)
+# Post-Quantum Signature Aggregation (`SPHINCS-`, `EIP-8288` Aggregation, & `leanXMSS` Laws)
 
 [Explore the Ethereum post-quantum initiative](https://pnp.fun/ethereum-pq/) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
 
-Can we prove exact, universal combinatorial laws for constant-sum WOTS+C hash-chain codes across all `(b, v, T)` parameter sets — anchored to the `leanXMSS` specification draft `(4, 58, 106)` parameters?
+How cheaply can Ethereum verify and aggregate post-quantum hash-based signatures across user accounts (`SPHINCS-` / `leanSPHINCS`), `k-of-n` multisigs, mempool `EIP-8288` proof batches, and validator consensus (`leanXMSS`)?
 
-This track studies constant-sum Winternitz codeword spaces `GenWord b v := Fin v → Fin b` with fixed digit sum `T`, anchored directly to [`leanEthereum/leanVM`](https://github.com/leanEthereum/leanVM/tree/d3228718029c792de015f75f469624ba2ac8f080) (`formal/Statement/{HashSignatures,LeanXmss}.lean`, commit `d3228718`) and [`ethereum/EthLib`](https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416) (`EthLib/Cryptography/Xmss/Constants.lean`, commit `212d502f`). Every formal submission is compiled in isolation under **Lean 4.36.0** and **Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`** (`Policy v6`, protocol commit `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`, allowed axioms `propext`, `Classical.choice`, `Quot.sound`) and re-checked from serialized proof exports by **six independent kernels** (`leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron`).
+Every formal submission is compiled in isolation under **Lean 4.36.0** and **Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`** (`Policy v6`, protocol commit `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`, allowed axioms `propext`, `Classical.choice`, `Quot.sound`) and re-checked from serialized proof exports by **six independent kernels** (`leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron`).
+
+---
+
+## Season 1 · Wave 2 Open Research Goals & Quantitative Ladders (OPEN NOW)
+
+All four initial Wave 1 `(b, v, T)` `leanXMSS` codeword combinatorics goals (`pr-97`, `pr-99`, `pr-101`, `pr-102`) were cleared overnight. **Wave 2 is now open** and shifts directly to Ethereum's execution-layer & mempool post-quantum signature stack (`SPHINCS-` `C13`, `FORS+C`, `EIP-8288` recursive aggregation, and `k-of-n` `leanSPHINCS` multisigs).
+
+Contributors may submit self-contained Lean 4.36 + Mathlib bundles (`dependencies: []`) or build modular chains reusing credited `research`-branch bundles (`pnp list` — keep each submission's rendered `formal_statement` under `24,000` bytes so downstream records stay well below GenVM's 46 KB storage cache threshold). Check open `research`-branch PRs before starting so you pick an uncrowded goal or quantitative step!
+
+### 1. `[Target]` `FORS+C` Last-Tree Omission & Multi-Query Security-Work-Size Tradeoff
+Formalize `SPHINCS-` (`FORS+C` + `WOTS+C` hypertree, e.g. Consigny's `C13` baseline: `3,704` signature bytes, `~127,000` EVM gas, `n = 16`-byte digests, signature budget $q \in [2^{14}, 2^{20}]$). Prove exact closed-form identities and inequalities comparing `FORS+C` (omitting the $k$-th FORS authentication path via $z$ forced-zero message-digest grinding bits) against standard `FORS` across signature bytes, verifier Keccak-256 calls, expected signer grinding evaluations ($2^z$), and $q$-query $r$-target leaf-interleaving collision bounds—characterizing the exact `(k, a, z)` regime where `FORS+C` strictly Pareto-dominates standard `FORS` at $\ge 128$-bit conditional security.
+
+### 2. `[Target]` Multi-Level `EIP-8288` Mempool "Union-and-Remove" Aggregation DAG Soundness
+In `EIP-8288` (Buterin & Coratger), mempool nodes gossip partial signature/proof aggregates over overlapping transaction subsets, merge (`union`) verified claim sets recursively, and strip (`remove`) invalidated transactions before block assembly. Formalize a directed acyclic aggregation graph with per-node soundness error $\varepsilon(v)$ and prove by induction that:
+1. Every `(account, txDigest)` claim surviving in the final block aggregate was genuinely signed, with total knowledge-soundness error bounded by $\sum_{v \in \text{Internal}} \varepsilon(v)$;
+2. `remove` preserves zero false-positive leakage and strictly reduces on-chain dependency-claim bytes; and
+3. Derive the exact batch-size threshold $B^*$ above which `EIP-8288 + leanPCS` (`< 25,000` amortized gas) beats raw `SPHINCS-` EVM verification (`127,000` gas) and approaches the post-Glamsterdam calldata floor (`~4,160` gas).
+
+### 3. `[Target]` Standardized `k-of-n` `leanSPHINCS` Threshold Multisig Compression
+Compare raw EVM `k-of-n` `SPHINCS-` multisig verification (`k` full signatures, $\sim k \times 127{,}000$ gas) against Merkle-authenticated signer-set + `EIP-8288` aggregated `k-of-n` verification. Prove in Lean:
+1. Threshold unforgeability under any adaptive signer corruption set $C$ with $|C| < k$ (requiring explicit distinct signer indices in $\{0, \dots, n-1\}$ bound to the account's Merkle signer root); and
+2. Constant $O(1)$ on-chain calldata & gas cost per multisig transaction under `EIP-8288` (`1` dependency claim entry, `< 25,000` amortized gas independent of $k$ and $n$).
+
+### 4. `[Frontier · Quantitative Pareto Ladder]` Beat `SPHINCS-` `C13` (`3,704 B` / Verifier Hashes) or Prove Sharp Lower Bounds
+Open quantitative optimization ladder over explicit `(nBytes, treeHeight, layers, forsTrees, forsHeight, forcedZeroBits, wotsRadix, wotsChains, wotsTargetSum)` parameterizations at $q \ge 2^{16}$ signatures/key and $\ge 128$-bit conditional multi-query EUF-CMA security (with practical signer grinding work $\le 2^{18}$ hashes):
+- **Upper-bound rung:** Exhibit and machine-check an admissible parameter set / incomparable chain encoding strictly improving on `C13`'s `(sigBytes = 3704, verifierHashes)` Pareto frontier; **or**
+- **Lower-bound rung:** Prove explicit mathematical lower bounds on `sigBytes` and `verifierHashes` across all parameterizations meeting the $q = 2^{16}$, $128$-bit conditional security equations! Every strict improvement to either bound earns credit.
+
+### 5. `[Frontier]` Optimal `EIP-8288` Builder Partial-Aggregate Cover & Approximation Bounds
+Model a block builder selecting at most $m$ overlapping mempool partial STARK aggregates $S_1, \dots, S_\ell \subseteq U$ (weighted by transaction fees minus incremental merge cost). Prove monotone submodularity of weighted fee coverage, establish the sharp $(1 - (1 - 1/m)^m)$ greedy approximation guarantee in Lean (`m^m * Greedy ≥ (m^m - (m - 1)^m) * Opt_m`), and construct matching tightness families showing greedy cannot beat $1 - (1 - 1/m)^m$ in general—while proving exact polynomial-time optimality when mempool aggregates form a laminar tree hierarchy.
+
+---
+
+## Season 1 · Wave 1 Archive (`leanXMSS` Universal `(b, v, T)` WOTS+C Constant-Sum Laws — Cleared)
 
 ---
 

@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-111-ba2adb7597ff-a283d1faba87",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "80",
+            "reason": "Substantive reuse goes beyond importing definitions or citing a baseline: the downstream security proof adapts the earlier difference-of-powers induction within the same explicit binomial conditional-security model, evaluates its constant-sum layer routine for capacity and grinding bounds, and uses its certified 3,704-byte and 450-hash equalities to prove both strict improvements. These form a coherent mathematical foundation for the height-20 extension rather than artificially split contributions. The published cost formulas and classical counting machinery receive no discovery credit. Band 3 is not justified because the earlier height-24 bound does not establish the new inequality; the downstream contributor supplies the essential multiplicity-sensitive bounds and finite-sum invariant."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The actual proof use supports substantive impact, but neither merely defining the target nor the unused aggregation results earns additional credit. There is no demonstrated circular attribution or duplicate allocation. The remaining 40 points return to the downstream contributor; the upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-111-ba2adb7597ff-a283d1faba87.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47337161033",
-      "updatedAt": "2026-12-04T13:04:55.731Z",
+      "updatedAt": "2026-12-04T13:05:59.902Z",
       "commentId": 7411523978,
       "needsResume": true
     },

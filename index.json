@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Global signature lower bounds at 3,100 and 2,950 bytes under a shared grinding budget",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-125-682af5f70fdc-41b268c5d58a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47444463524",
-      "updatedAt": "2026-12-04T23:29:10.314Z",
+      "updatedAt": "2026-12-04T23:29:15.127Z",
       "commentId": 7426770327,
       "needsResume": true
     },

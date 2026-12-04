@@ -20,14 +20,30 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-101-0dc58b904017-89b75241dc07",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-99-5d73537ae831-8a773b1f1d9a",
+            "points": "33",
+            "reason": "The downstream proof substantively uses capacity in its exposure lower bound, and uses profile, capacity and the universal swap-minimizer witness to prove saturation and construct attaining pairs in the interior range. This is useful but replaceable infrastructure: the downstream upper construction already supplies attaining pairs for every admissible parameter triple, without the swap-minimizer transfer. That alternative limits the demonstrated impact to band1."
+          }
+        ],
+        "reason": "Verified proof-body use does not by itself establish impact. No award is justified for pr-97: its concrete witness is selected through a special-case branch already covered by the universal swap theorem and independently replaceable by the downstream construction. Shared definitions and publication of the target formula do not establish additional substantive impact. The profile/capacity reuse supports one modest infrastructure award, not discovery credit or duplicated credit for the concrete specialization. No circular attribution is apparent. One band pays 33 points from the existing 100-point reserve; the remaining 67 return to the downstream contributor. The existing 400-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-97-60c847219388-0d8d1ce6286c",
         "pr-99-5d73537ae831-8a773b1f1d9a"
       ],
       "report": "reports/pr-101-0dc58b904017-89b75241dc07.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47245917537",
-      "updatedAt": "2026-12-04T01:58:15.565Z",
+      "updatedAt": "2026-12-04T01:58:21.137Z",
       "commentId": 7397079428,
       "needsResume": true
     },

@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "385 verifier hashes with 3,272 signature bytes and a sharp 34-chain completion floor",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-119-5272d20edcaf-561e2b64d022.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47430497594",
-      "updatedAt": "2026-12-04T22:03:44.636Z",
+      "updatedAt": "2026-12-04T22:03:50.526Z",
       "commentId": 7424932129,
       "needsResume": true
     },

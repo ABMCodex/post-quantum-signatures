@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-119-5272d20edcaf-561e2b64d022",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "40",
+            "reason": "The downstream proof uses pr-109's Sphincs8288 bundle substantively, not merely as a citation. The entire statement of pr-119 is expressed in pr-109's definitions (SphincsMinusParams, ConditionalSec128, sigBytes, verifierHashes, fTerm, sumPos, c13Params), and the proof body directly invokes Sphincs8288.result.1 to discharge the two C13 improvement identities (sigBytes 3704 and verifierHashes 450). Moreover, the ConditionalSec128 portion of the downstream proof adapts pr-109's binomial term-bound machinery (ch_pow, rpow, bnat, the geometric-sum telescoping via gc13/sc13) to the new parameters, which is genuine mathematical technique transfer rather than routine import. This is well-supported, verified proof-body reuse that keeps both comparisons in a single cost model and is not replaceable by generic known mathematics, since the model and predicate are this track's own prior contribution. It falls short of band 3 because the downstream's core novelty (the 34-chain completion floor, stars-and-bars capacity bound, rankCode embedding, fewerSteps) is independent of pr-109, and the reused portion functions partly as the track's shared model infrastructure."
+          }
+        ],
+        "reason": "Only pr-109 is an eligible earlier artifact in the evidence set (pr-119 is the downstream result itself and pr-111 is not among allowed_evidence_refs, so no allocation is possible for it). pr-109 demonstrates meaningful, verified, non-circular proof-body reuse: the downstream statement, security predicate, cost model, and both C13 comparison baselines come from pr-109, and the security proof re-adapts its binomial bound and telescoping technique. A single band2 allocation (20 points) reflects substantive reuse beyond routine infrastructure; the remaining 40 points of the fixed reserve return to the downstream contributor per the fixed budget, and no further allocation is justified because the downstream's principal novel combinatorial content does not derive from any listed earlier artifact."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-119-5272d20edcaf-561e2b64d022.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47430497594",
-      "updatedAt": "2026-12-04T22:07:08.789Z",
+      "updatedAt": "2026-12-04T22:07:14.337Z",
       "commentId": 7424932129,
       "needsResume": true
     },

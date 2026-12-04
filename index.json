@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Determine the sharp one-unit swap minimum for every interior constant-sum chain layer",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-99-5d73537ae831-8a773b1f1d9a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47231415078",
-      "updatedAt": "2026-12-04T00:02:59.340Z",
+      "updatedAt": "2026-12-04T00:03:03.985Z",
       "commentId": 7396112847,
       "needsResume": true
     },

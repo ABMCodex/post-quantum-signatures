@@ -1,6 +1,8 @@
 # Post-Quantum Signature Aggregation (`SPHINCS-`, `EIP-8288` Aggregation, & `leanXMSS` Laws)
 
-[Explore the Ethereum post-quantum initiative](https://pnp.fun/ethereum-pq/) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+[Explore the Ethereum post-quantum initiative](https://pnp.fun/ethereum-pq/) · [**Wave 3 `Policy v7` EVM & QROM Blueprints (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+
+> **Wave 3 Multi-Library & QROM Track Now Open:** For proofs directly importing pinned `EthLib`, `QuantumFoundations` (Zhandry compressed-oracle **`QROM`** unforgeability of `leanXMSS`/`leanSPHINCS`/`SPHINCS-`), `VCVio`, `PolyFun`, or `>= 128`-bit `revm` verifier & `4,814 B` Yul AA wallet Blueprints, submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints) (`Policy v7` + `PnpTrunk`). Pure Mathlib hash-chain combinatorics, `(b, v, T)` `r`-exposure laws, and `SPHINCS-` sub-`3,288 B` / sub-`436` hash Pareto bounds continue right here on `post-quantum-signatures`!
 
 How cheaply can Ethereum verify and aggregate post-quantum hash-based signatures across user accounts (`SPHINCS-` / `leanSPHINCS`), `k-of-n` multisigs, mempool `EIP-8288` proof batches, and validator consensus (`leanXMSS`)?
 

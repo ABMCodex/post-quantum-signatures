@@ -20,14 +20,30 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-102-a3be23ee62aa-974aa640c67d",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-99-5d73537ae831-8a773b1f1d9a",
+            "points": "40",
+            "reason": "The downstream lower-bound proof uses the earlier capacity lemma to bound saturated coordinates in count_lower. Its optimal_full argument also uses the donor/recipient profile and capacity bounds to transfer lower-layer swap minimizers into attaining pairs. This is concrete mathematical reuse, not merely an import. However, these are replaceable counting ingredients, and the downstream packed_witness construction already supplies attainment throughout the admissible range without the swap-minimum transfer. Award 40 points for useful infrastructure, not discovery or unusually strong impact."
+          }
+        ],
+        "reason": "Proof-body use is accepted as verified, but its marginal mathematical value differs between the artifacts. The concrete minimizer from pr-97 is invoked through a specially separated parameter branch; the available general swap theorem covers that instance, and the downstream packed construction independently supplies the required jump witness. Shared definitions and the published target do not independently justify an award, so pr-97 receives none. The substantive infrastructure use from pr-99 warrants one band, without separately rewarding overlapping witness routes or propagating credit through its dependency. Allocate 40 of the existing 120-point reserve; return the remaining 80 to the downstream contributor. The 480-point upfront payout and fixed 600-point total remain unchanged."
+      },
       "dependencies": [
         "pr-97-60c847219388-0d8d1ce6286c",
         "pr-99-5d73537ae831-8a773b1f1d9a"
       ],
       "report": "reports/pr-102-a3be23ee62aa-974aa640c67d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47246836184",
-      "updatedAt": "2026-12-04T02:21:47.915Z",
+      "updatedAt": "2026-12-04T02:21:54.347Z",
       "commentId": 7398283040,
       "needsResume": true
     },

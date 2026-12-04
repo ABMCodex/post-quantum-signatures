@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Beat C13 at 65,536 queries with 3,288 signature bytes and 436 verifier hashes",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-109-5ff65687b88d-8cb8c4b00e52"
+      ],
       "report": "reports/pr-111-ba2adb7597ff-a283d1faba87.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47337161033",
-      "updatedAt": "2026-12-04T12:49:28.626Z",
+      "updatedAt": "2026-12-04T12:49:34.599Z",
       "commentId": 7411523978,
       "needsResume": true
     },

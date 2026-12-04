@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Close the C13 threshold-multisig goal and prove the sharp adaptive-corruption soundness law",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "240",
+      "awardBudget": "300",
+      "initialPaid": "240",
+      "impactReserve": "60",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-117-a82a0b5ff9c5-cd2d2ee81064.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47394797536",
-      "updatedAt": "2026-12-04T18:22:19.422Z",
+      "updatedAt": "2026-12-04T18:22:26.059Z",
       "commentId": 7419549843,
       "needsResume": true
     },

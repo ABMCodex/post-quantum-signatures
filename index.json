@@ -20,13 +20,29 @@
       "impactReserve": "140",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-136-6601394d311c-3a29554878c7",
+        "status": "provisional",
+        "budget": 140,
+        "band_points": 46,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-125-682af5f70fdc-41b268c5d58a",
+            "points": "92",
+            "reason": "Substantive reuse is demonstrated in two proof components: ladderFromCount applies the earlier global verifier theorem to the newly constructed exact-count encoder, obtaining the 425/565-hash bounds; costFloor applies the earlier general capacity inequality in its higher-radix argument for the new sharp 40-completion floor. Reconstructing the model-specific global verifier argument would require substantial work, beyond replacing routine infrastructure. The classical stars-and-bars machinery alone merits no discovery credit. The earlier result explicitly left the counting identity open, so discharging that premise is a meaningful extension rather than demonstrated artificial splitting or circular attribution. The repeated numerical thresholds are not counted as a separate discovery."
+          }
+        ],
+        "reason": "Award two bands for well-supported substantive reuse, not the maximum three: the evidence establishes important integration and extension, but not unusually strong impact warranting band3. This allocates 92 points from the existing 140-point reserve and returns 48 to the downstream contributor. The 560-point upfront payout remains unchanged; no additional points or recursive awards are created."
+      },
       "dependencies": [
         "pr-125-682af5f70fdc-41b268c5d58a"
       ],
       "report": "reports/pr-136-6601394d311c-3a29554878c7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47516826680",
-      "updatedAt": "2026-12-05T12:28:05.707Z",
+      "updatedAt": "2026-12-05T12:28:11.466Z",
       "commentId": 7437527869,
       "needsResume": true
     },

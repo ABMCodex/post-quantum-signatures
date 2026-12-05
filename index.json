@@ -13,15 +13,15 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Exact forgery bounds when one WOTS+C leaf signs r random digests: leanXMSS falls from 108 to 35.24 bits at r = 2",
-      "status": "registration-pending",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-123-805f7cf0777c-04eb25693ebf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47518246514",
-      "updatedAt": "2026-12-05T12:34:45.231Z",
+      "updatedAt": "2026-12-05T12:34:50.700Z",
       "commentId": 7427530482,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-136-6601394d311c-3a29554878c7",

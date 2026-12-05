@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Single-tree SPHINCS- at 3,204 bytes and 316 verifier hashes, with exact conditional-security boundaries",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "320",
+      "awardBudget": "400",
+      "initialPaid": "320",
+      "impactReserve": "80",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-132-342b6ea46752-a171af0214e9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47498293870",
-      "updatedAt": "2026-12-05T08:43:45.230Z",
+      "updatedAt": "2026-12-05T08:43:51.358Z",
       "commentId": 7434761274,
       "needsResume": true
     },

@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-132-342b6ea46752-a171af0214e9",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "26",
+            "reason": "The downstream proof substantively reuses the earlier parameter structure, finite conditional-risk sum, WOTS counting function and signature-cost definitions. Its equation equivalence explicitly connects the imported risk terms to the downstream occupancy model, and its final theorem uses the earlier certified 3,704-byte and 450-hash baseline to prove savings of 500 bytes and 134 hashes. This supports useful infrastructure impact beyond an import or citation. These known formulas and baseline arithmetic are readily replaceable; the downstream general weighted bound and exact lower certificates are developed separately. The earlier two-layer validity theorem does not establish validity of the downstream single-layer parameters. Band1 recognizes the actual infrastructure reuse without discovery credit or duplicate credit for unrelated aggregation results."
+          }
+        ],
+        "reason": "Award one band, paying 26 points from the existing 80-point reserve. The evidence supports modest infrastructure impact, but does not demonstrate substantive reuse beyond routine infrastructure sufficient for band2 or band3. The dependency is an earlier self-contained artifact, and the demonstrated use supplies no basis for additional awards through artificial splitting, circular attribution or duplicated component credit. Identity and account arrangements have no bearing on this assessment. The remaining 54 reserve points return to the downstream contributor; the existing 320-point upfront payout and fixed 400-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-132-342b6ea46752-a171af0214e9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47498293870",
-      "updatedAt": "2026-12-05T08:45:38.928Z",
+      "updatedAt": "2026-12-05T08:45:45.671Z",
       "commentId": 7434761274,
       "needsResume": true
     },

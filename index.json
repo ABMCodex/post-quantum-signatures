@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact WOTS+C layer counts and a sharp 40-step completion floor",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-136-6601394d311c-3a29554878c7.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47516826680",
-      "updatedAt": "2026-12-05T12:24:28.087Z",
+      "updatedAt": "2026-12-05T12:24:33.309Z",
       "commentId": 7437527869,
       "needsResume": true
     },
